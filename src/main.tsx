@@ -1,8 +1,12 @@
 import { StrictMode } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
+import { inject } from '@vercel/analytics';
 import './index.css';
 import App from './App';
 import { parsePath } from './router';
+
+// Vercel Web Analytics: sin cookies, solo en el navegador (no toca el pre-render). Mide visitas y referentes.
+inject();
 
 const container = document.getElementById('root')!;
 const path = window.location.pathname;
