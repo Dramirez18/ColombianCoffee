@@ -1,5 +1,5 @@
 import type { SiteContent } from '../content';
-import { IMG_GREEN, IMG_ROASTED } from './assets';
+import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
 
 // German — full translation of the English content in src/content.ts (same shape, same order).
 export const de: SiteContent = {
@@ -324,6 +324,24 @@ export const de: SiteContent = {
         flavorNotes: ['Karamell', 'Schokolade', 'Milde Zitrusnoten'],
         altitude: '1.300–1.900 m ü. M.',
         process: 'Vollständig gewaschen',
+      },
+      {
+        id: 'green-producto-colombia',
+        name: 'Producto de Colombia — Rohkaffee der Einstiegsklasse',
+        description:
+          'Unsere einfachste Exportqualität: gewaschener kolumbianischer Arabica unter der FNC-Referenz „Producto de Colombia“, unterhalb des Excelso-Standards. Gemischte Siebgrößen und mehr Defekte als Excelso, entsprechend bepreist — für Mischungen, Röstung in großen Mengen und preisorientierte Märkte. Es wird kein Cupping-Score angegeben: Das technische Datenblatt der Partie (Feuchte, Siebgröße, Defekte, Geschmacksnoten) wird vor dem Versand geschickt. Feuchte 10–12 %, Säcke à 70 kg. Per Schiff ab einem halben Container; Kurierpartien auf Anfrage.',
+        origin: 'Kolumbien · regionale Mischung',
+        roastLevel: 'green',
+        price: 0,
+        wholesaleDiscount: 0,
+        image: IMG_PDC[0],
+        images: IMG_PDC,
+        stock: 10000,
+        weight: 'Kurierpartien auf Anfrage · per Seefracht ab 10 t (halber 20\') · 19,25 t pro vollem 20\'-Container',
+        active: true,
+        flavorNotes: [],
+        altitude: 'Je nach Partie',
+        process: 'Gewaschen',
       },
       {
         id: 'roasted-medium',
