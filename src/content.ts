@@ -1,7 +1,7 @@
 import { Language, Product } from './types';
 import { PublicTab } from './router';
 import type { ContainerProductGroup, ContainerProductId, ShippingProductGroup, ShippingProductId } from './shipping';
-import { IMG_GREEN, IMG_ROASTED } from './content/assets';
+import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './content/assets';
 import { nl } from './content/nl';
 import { de } from './content/de';
 import { fr } from './content/fr';
@@ -682,6 +682,24 @@ const en: SiteContent = {
         flavorNotes: ['Caramel', 'Chocolate', 'Mild citrus'],
         altitude: '1,300–1,900 masl',
         process: 'Fully washed',
+      },
+      {
+        id: 'green-producto-colombia',
+        name: 'Producto de Colombia — entry-level green coffee',
+        description:
+          'Our most basic export grade: washed Colombian Arabica under the FNC "Producto de Colombia" reference, below the Excelso standard. Mixed screen sizes and more defects than Excelso, priced accordingly — for blends, volume roasting and price-driven markets. No cup score is claimed: the technical sheet of the lot (moisture, screen, defects, cup notes) is sent before shipment. Moisture 10–12%, 70 kg bags. By sea from a half container; courier lots on request.',
+        origin: 'Colombia · regional blend',
+        roastLevel: 'green',
+        price: 0,
+        wholesaleDiscount: 0,
+        image: IMG_PDC[0],
+        images: IMG_PDC,
+        stock: 10000,
+        weight: 'Courier lots on request · by sea from 10 t (half 20\') · 19.25 t per full 20\' container',
+        active: true,
+        flavorNotes: [],
+        altitude: 'Varies by lot',
+        process: 'Washed',
       },
       {
         id: 'roasted-medium',
@@ -1723,6 +1741,24 @@ const es: SiteContent = {
         active: true,
         flavorNotes: ['Caramelo', 'Chocolate', 'Cítrico suave'],
         altitude: '1.300–1.900 msnm',
+        process: 'Lavado',
+      },
+      {
+        id: 'green-producto-colombia',
+        name: 'Producto de Colombia — café verde de entrada',
+        description:
+          'Nuestra calidad de exportación más básica: arábica colombiano lavado bajo la referencia «Producto de Colombia» de la FNC, por debajo del estándar Excelso. Malla mixta y más defectos que el Excelso, con precio acorde: para mezclas, tostión en volumen y mercados que compran por precio. No se declara puntaje de taza: la ficha técnica del lote (humedad, malla, defectos, notas de taza) se envía antes del despacho. Humedad 10–12 %, sacos de 70 kg. Por mar desde medio contenedor; lotes courier bajo solicitud.',
+        origin: 'Colombia · mezcla regional',
+        roastLevel: 'green',
+        price: 0,
+        wholesaleDiscount: 0,
+        image: IMG_PDC[0],
+        images: IMG_PDC,
+        stock: 10000,
+        weight: 'Lotes courier bajo solicitud · por mar desde 10 t (medio 20\') · 19,25 t por contenedor de 20\' completo',
+        active: true,
+        flavorNotes: [],
+        altitude: 'Según el lote',
         process: 'Lavado',
       },
       {
