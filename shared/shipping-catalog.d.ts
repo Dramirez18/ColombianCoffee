@@ -1,4 +1,5 @@
 export type ShippingProductId =
+  | 'green-pdc'
   | 'green-basic'
   | 'green-excelso'
   | 'green-supremo'

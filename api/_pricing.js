@@ -8,6 +8,8 @@ import { KG_STEP, MIN_KG, PRODUCTS, DESTINATIONS, CONTAINER, CONTAINER_PRODUCTS 
 
 // Precios de VENTA en COP/kg (fijados por David el 28-oct-2026). Se convierten a USD con la TRM del día.
 export const PRICES_COP = {
+  // Producto de Colombia (4-dic-2026): costo de referencia × 1,05, la regla de ganancia de David.
+  'green-pdc': 21000,
   'green-basic': 28800,
   'green-excelso': 60000,
   'green-supremo': 99000,

@@ -891,6 +891,7 @@ const en: SiteContent = {
     productLabel: 'Coffee',
     groups: { green: 'Green coffee', roasted: 'Roasted coffee' },
     products: {
+      'green-pdc': { name: 'Producto de Colombia', detail: 'Most basic export grade · below Excelso · no cup score · lot sheet before shipment', inText: 'Producto de Colombia green coffee' },
       'green-basic': { name: 'Basic green coffee', detail: 'Nariño · entry-level lot · cupping sheet pending · see its cup profile', inText: 'basic green coffee' },
       'green-excelso': { name: 'Excelso green coffee', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'Excelso green coffee' },
       'green-supremo': { name: 'Supremo green coffee', detail: 'Huila · Acevedo, 1,580 masl · washed · SCA 86+', inText: 'Supremo green coffee' },
@@ -1951,6 +1952,7 @@ const es: SiteContent = {
     productLabel: 'Café',
     groups: { green: 'Café verde', roasted: 'Café tostado' },
     products: {
+      'green-pdc': { name: 'Producto de Colombia', detail: 'Calidad de exportación más básica · por debajo del Excelso · sin puntaje de taza · ficha del lote antes del despacho', inText: 'café verde Producto de Colombia' },
       'green-basic': { name: 'Café verde básico', detail: 'Nariño · lote básico · hoja de cata pendiente · vea su perfil de taza', inText: 'café verde básico' },
       'green-excelso': { name: 'Café verde Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'café verde Excelso' },
       'green-supremo': { name: 'Café verde Supremo', detail: 'Huila · Acevedo, 1.580 msnm · lavado · SCA 86+', inText: 'café verde Supremo' },

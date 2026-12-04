@@ -533,6 +533,7 @@ export const de: SiteContent = {
     productLabel: 'Kaffee',
     groups: { green: 'Rohkaffee', roasted: 'Röstkaffee' },
     products: {
+      'green-pdc': { name: 'Producto de Colombia', detail: 'Einfachste Exportqualität · unter Excelso · ohne Cupping-Score · Partiedatenblatt vor dem Versand', inText: 'Rohkaffee Producto de Colombia' },
       'green-basic': { name: 'Rohkaffee Basis', detail: 'Nariño · Einstiegspartie · Cupping-Protokoll ausstehend · siehe Geschmacksprofil', inText: 'Rohkaffee Basis' },
       'green-excelso': { name: 'Rohkaffee Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'Rohkaffee Excelso' },
       'green-supremo': { name: 'Rohkaffee Supremo', detail: 'Huila · Acevedo, 1.580 m ü. M. · gewaschen · SCA 86+', inText: 'Rohkaffee Supremo' },
