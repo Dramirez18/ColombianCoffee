@@ -44,7 +44,7 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-12">
-            {products.slice(0, 3).map((product) => (
+            {products.filter((p) => p.id !== 'green-producto-colombia').slice(0, 3).map((product) => (
               <ProductCard key={product.id} product={product} lang={lang} onZoom={onZoom} />
             ))}
           </div>

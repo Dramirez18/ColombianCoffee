@@ -1,5 +1,5 @@
 import type { SiteContent } from '../content';
-import { IMG_GREEN, IMG_ROASTED } from './assets';
+import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
 
 // Swedish — full translation of the English content in src/content.ts (same shape, same order).
 export const sv: SiteContent = {
@@ -324,6 +324,24 @@ export const sv: SiteContent = {
         flavorNotes: ['Karamell', 'Choklad', 'Mild citrus'],
         altitude: '1 300–1 900 m ö.h.',
         process: 'Helt tvättad',
+      },
+      {
+        id: 'green-producto-colombia',
+        name: 'Producto de Colombia — grönt kaffe på instegsnivå',
+        description:
+          'Vår mest grundläggande exportkvalitet: tvättad colombiansk arabica under FNC-referensen ”Producto de Colombia”, under Excelso-standarden. Blandad siktstorlek och fler defekter än Excelso, prissatt därefter — för blandningar, rostning i volym och prisdrivna marknader. Ingen cuppingpoäng anges: partiets tekniska blad (fukt, siktstorlek, defekter, smaknoter) skickas före avsändning. Fukt 10–12 %, säckar om 70 kg. Sjövägen från en halv container; kurirpartier på begäran.',
+        origin: 'Colombia · regional blandning',
+        roastLevel: 'green',
+        price: 0,
+        wholesaleDiscount: 0,
+        image: IMG_PDC[0],
+        images: IMG_PDC,
+        stock: 10000,
+        weight: 'Kurirpartier på begäran · sjöledes från 10 t (halv 20\') · 19,25 t per hel 20\'-container',
+        active: true,
+        flavorNotes: [],
+        altitude: 'Varierar per parti',
+        process: 'Tvättad',
       },
       {
         id: 'roasted-medium',

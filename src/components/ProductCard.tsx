@@ -26,6 +26,7 @@ const ROAST_KEY: Record<string, string> = {
 
 export default function ProductCard({ product, lang, onZoom }: ProductCardProps) {
   const c = content(lang).common;
+  const photos = product.images?.length ? product.images : [product.image];
   const withName = (template: string) => template.replaceAll('{name}', product.name);
 
   const inquirySubject = encodeURIComponent(withName(c.inquirySubject));
@@ -37,35 +38,42 @@ export default function ProductCard({ product, lang, onZoom }: ProductCardProps)
 
   return (
     <article className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group flex flex-col">
-      {/* Image — clickable for zoom */}
-      <button
-        type="button"
-        onClick={() => onZoom(product)}
-        aria-label={withName(c.zoomPhoto)}
-        className="relative h-56 overflow-hidden cursor-zoom-in"
-      >
-        <img
-          src={product.image}
-          alt={product.name}
-          loading="lazy"
-          decoding="async"
-          className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-        />
-        <div className="absolute inset-0 bg-coffee-900/0 group-hover:bg-coffee-900/15 transition-colors" />
-        <div className="absolute top-3 left-3">
+      {/* Image(s) — each photo opens in the lightbox */}
+      <div className="relative h-56 overflow-hidden">
+        <div className={`grid h-full ${photos.length > 1 ? 'grid-cols-2 gap-0.5' : 'grid-cols-1'}`}>
+          {photos.map((src) => (
+            <button
+              key={src}
+              type="button"
+              onClick={() => onZoom({ ...product, image: src })}
+              aria-label={withName(c.zoomPhoto)}
+              className="relative h-full overflow-hidden cursor-zoom-in"
+            >
+              <img
+                src={src}
+                alt={product.name}
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              />
+            </button>
+          ))}
+        </div>
+        <div className="pointer-events-none absolute inset-0 bg-coffee-900/0 group-hover:bg-coffee-900/15 transition-colors" />
+        <div className="pointer-events-none absolute top-3 left-3">
           <span className={`text-xs font-semibold px-3 py-1 rounded-full ${ROAST_COLORS[product.roastLevel]}`}>
             {t(lang, ROAST_KEY[product.roastLevel] as any)}
           </span>
         </div>
         {product.roastLevel === 'green' && (
-          <div className="absolute top-3 right-3">
+          <div className="pointer-events-none absolute top-3 right-3">
             <Leaf className="w-6 h-6 text-green-500 drop-shadow-md" />
           </div>
         )}
-        <div className="absolute bottom-3 right-3 bg-white/90 group-hover:bg-white p-2 rounded-full shadow-md transition-all">
+        <div className="pointer-events-none absolute bottom-3 right-3 bg-white/90 group-hover:bg-white p-2 rounded-full shadow-md transition-all">
           <ZoomIn className="w-5 h-5 text-coffee-700" />
         </div>
-      </button>
+      </div>
 
       {/* Content */}
       <div className="p-5 flex-1 flex flex-col">

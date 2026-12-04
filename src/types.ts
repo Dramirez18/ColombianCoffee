@@ -13,6 +13,8 @@ export interface Product {
   price: number; // EUR - retail price
   wholesaleDiscount: number; // percentage discount for wholesale (0.15 = 15%)
   image: string;
+  /** Several photos shown side by side on the card; image is the first one. */
+  images?: string[];
   stock: number;
   weight: string; // e.g., "250g", "1kg"
   active: boolean;

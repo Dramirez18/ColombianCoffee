@@ -1,5 +1,5 @@
 import type { SiteContent } from '../content';
-import { IMG_GREEN, IMG_ROASTED } from './assets';
+import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
 
 // French — full translation of the English content in src/content.ts (same shape, same order).
 export const fr: SiteContent = {
@@ -324,6 +324,24 @@ export const fr: SiteContent = {
         flavorNotes: ['Caramel', 'Chocolat', 'Agrumes doux'],
         altitude: '1 300–1 900 m d’altitude',
         process: 'Entièrement lavé',
+      },
+      {
+        id: 'green-producto-colombia',
+        name: 'Producto de Colombia — café vert d’entrée de gamme',
+        description:
+          'Notre qualité d’exportation la plus simple : arabica colombien lavé sous la référence FNC « Producto de Colombia », en dessous du standard Excelso. Calibre mixte et davantage de défauts que l’Excelso, avec un prix en conséquence — pour les assemblages, la torréfaction en volume et les marchés sensibles au prix. Aucun score en tasse n’est annoncé : la fiche technique du lot (humidité, calibre, défauts, notes en tasse) est envoyée avant l’expédition. Humidité 10–12 %, sacs de 70 kg. Par mer à partir d’un demi-conteneur ; lots express sur demande.',
+        origin: 'Colombie · assemblage régional',
+        roastLevel: 'green',
+        price: 0,
+        wholesaleDiscount: 0,
+        image: IMG_PDC[0],
+        images: IMG_PDC,
+        stock: 10000,
+        weight: 'Lots express sur demande · par mer dès 10 t (demi 20\') · 19,25 t par conteneur 20\' complet',
+        active: true,
+        flavorNotes: [],
+        altitude: 'Selon le lot',
+        process: 'Lavé',
       },
       {
         id: 'roasted-medium',

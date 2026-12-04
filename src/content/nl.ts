@@ -1,5 +1,5 @@
 import type { SiteContent } from '../content';
-import { IMG_GREEN, IMG_ROASTED } from './assets';
+import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
 
 // Dutch — full translation of the English content in src/content.ts (same shape, same order).
 export const nl: SiteContent = {
@@ -324,6 +324,24 @@ export const nl: SiteContent = {
         flavorNotes: ['Karamel', 'Chocolade', 'Milde citrus'],
         altitude: '1.300–1.900 m boven zeeniveau',
         process: 'Volledig gewassen',
+      },
+      {
+        id: 'green-producto-colombia',
+        name: 'Producto de Colombia — groene koffie van instapkwaliteit',
+        description:
+          'Onze meest eenvoudige exportkwaliteit: gewassen Colombiaanse arabica onder de FNC-referentie "Producto de Colombia", onder de Excelso-standaard. Gemengde zeefmaat en meer defecten dan Excelso, met een passende prijs — voor blends, grootschalig branden en prijsgedreven markten. Er wordt geen cupscore geclaimd: het technische blad van de partij (vocht, zeefmaat, defecten, smaaknotities) wordt vóór verzending gestuurd. Vocht 10–12%, zakken van 70 kg. Over zee vanaf een halve container; koerierspartijen op aanvraag.',
+        origin: 'Colombia · regionale blend',
+        roastLevel: 'green',
+        price: 0,
+        wholesaleDiscount: 0,
+        image: IMG_PDC[0],
+        images: IMG_PDC,
+        stock: 10000,
+        weight: 'Koerierspartijen op aanvraag · over zee vanaf 10 t (halve 20\') · 19,25 t per volle 20\'-container',
+        active: true,
+        flavorNotes: [],
+        altitude: 'Verschilt per partij',
+        process: 'Gewassen',
       },
       {
         id: 'roasted-medium',
