@@ -533,6 +533,7 @@ export const nl: SiteContent = {
     productLabel: 'Koffie',
     groups: { green: 'Groene koffie', roasted: 'Gebrande koffie' },
     products: {
+      'green-pdc': { name: 'Producto de Colombia', detail: 'Meest eenvoudige exportkwaliteit · onder Excelso · zonder cupscore · partijblad vóór verzending', inText: 'groene koffie Producto de Colombia' },
       'green-basic': { name: 'Groene koffie Basis', detail: 'Nariño · instappartij · cuppingformulier volgt · zie het smaakprofiel', inText: 'groene koffie Basis' },
       'green-excelso': { name: 'Groene koffie Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'groene koffie Excelso' },
       'green-supremo': { name: 'Groene koffie Supremo', detail: 'Huila · Acevedo, 1.580 m boven zeeniveau · gewassen · SCA 86+', inText: 'groene koffie Supremo' },

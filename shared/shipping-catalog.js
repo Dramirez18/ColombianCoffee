@@ -13,6 +13,7 @@ export const KG_STEP = 0.5;
  * Por encima, la exportación es ordinaria (pallet o contenedor) y se cotiza aparte.
  */
 export const PRODUCTS = [
+  { id: 'green-pdc', group: 'green', maxKg: 60 },
   { id: 'green-basic', group: 'green', maxKg: 60 },
   { id: 'green-excelso', group: 'green', maxKg: 60 },
   { id: 'green-supremo', group: 'green', maxKg: 60 },

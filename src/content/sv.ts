@@ -533,6 +533,7 @@ export const sv: SiteContent = {
     productLabel: 'Kaffe',
     groups: { green: 'Råkaffe', roasted: 'Rostat kaffe' },
     products: {
+      'green-pdc': { name: 'Producto de Colombia', detail: 'Enklaste exportkvalitet · under Excelso · utan cuppingpoäng · partiblad före avsändning', inText: 'råkaffe Producto de Colombia' },
       'green-basic': { name: 'Råkaffe Bas', detail: 'Nariño · instegsparti · cuppingprotokoll kommer · se smakprofilen', inText: 'råkaffe Bas' },
       'green-excelso': { name: 'Råkaffe Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'råkaffe Excelso' },
       'green-supremo': { name: 'Råkaffe Supremo', detail: 'Huila · Acevedo, 1 580 m ö.h. · tvättat · SCA 86+', inText: 'råkaffe Supremo' },

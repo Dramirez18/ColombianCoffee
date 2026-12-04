@@ -533,6 +533,7 @@ export const fr: SiteContent = {
     productLabel: 'Café',
     groups: { green: 'Café vert', roasted: 'Café torréfié' },
     products: {
+      'green-pdc': { name: 'Producto de Colombia', detail: 'Qualité d’exportation la plus simple · sous l’Excelso · sans score en tasse · fiche du lot avant l’expédition', inText: 'café vert Producto de Colombia' },
       'green-basic': { name: 'Café vert basique', detail: 'Nariño · lot d’entrée de gamme · fiche de dégustation à venir · voir son profil en tasse', inText: 'café vert basique' },
       'green-excelso': { name: 'Café vert Excelso', detail: 'Selecto : Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'café vert Excelso' },
       'green-supremo': { name: 'Café vert Supremo', detail: 'Huila · Acevedo, 1 580 m d’altitude · lavé · SCA 86+', inText: 'café vert Supremo' },
