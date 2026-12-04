@@ -266,6 +266,40 @@ const translations: Translations = {
     footer_export_markets: 'Exportmarknader',
     footer_export_markets_text: 'Levererat till Sverige; offerter i Europa, Mellanöstern, Afrika och Amerika — från kurirpaket till containrar.',
   },
+
+  ar: {
+    nav_home: 'الرئيسية',
+    nav_green: 'البن الأخضر',
+    nav_profiles: 'ملفات التذوق',
+    nav_products: 'المنتجات',
+    nav_export: 'التصدير والشحن',
+    nav_shipping: 'حاسبة الشحن',
+    nav_faq: 'الأسئلة الشائعة',
+    nav_about: 'من نحن',
+    nav_contact: 'اتصلوا بنا',
+    nav_admin: 'الإدارة',
+    nav_account: 'حسابي',
+    nav_privacy: 'سياسة الخصوصية',
+    nav_login: 'تسجيل الدخول',
+    nav_logout: 'تسجيل الخروج',
+
+    hero_title: CONTENT.ar.hero.title,
+    hero_subtitle: CONTENT.ar.hero.subtitle,
+    hero_cta: CONTENT.ar.hero.cta,
+    hero_badge: CONTENT.ar.hero.badge,
+
+    roast_green: 'أخضر (غير محمّص)',
+    roast_medium: 'تحميص متوسط',
+    roast_medium_high: 'تحميص متوسط إلى داكن',
+    roast_decaf: 'منزوع الكافيين',
+
+    footer_tagline: 'بن كولومبي أخضر ومحمّص من هويلا وكاوكا وفالي ديل كاوكا ونارينيو وكينديو — يُصدَّر مباشرة من بوغوتا.',
+    footer_contact: 'اتصلوا بنا',
+    footer_links: 'روابط سريعة',
+    footer_rights: 'جميع الحقوق محفوظة.',
+    footer_export_markets: 'أسواق التصدير',
+    footer_export_markets_text: 'شحنّا إلى السويد؛ ونقدّم عروض أسعار في أوروبا والشرق الأوسط وأفريقيا والأمريكتين — من طرود البريد السريع إلى الحاويات.',
+  },
 };
 
 export const LANGUAGE_NAMES: Record<Language, string> = {
@@ -275,6 +309,7 @@ export const LANGUAGE_NAMES: Record<Language, string> = {
   de: 'Deutsch',
   fr: 'Français',
   sv: 'Svenska',
+  ar: 'العربية',
 };
 
 export const LANGUAGE_FLAGS: Record<Language, string> = {
@@ -284,6 +319,7 @@ export const LANGUAGE_FLAGS: Record<Language, string> = {
   de: '🇩🇪',
   fr: '🇫🇷',
   sv: '🇸🇪',
+  ar: '🇦🇪',
 };
 
 export function t(lang: Language, key: keyof TranslationKeys): string {

@@ -1,6 +1,6 @@
 // 'en' and 'es' are fully translated and pre-rendered as static pages.
 // nl/de/fr/sv keep the original UI strings and fall back to English elsewhere.
-export type Language = 'en' | 'es' | 'nl' | 'de' | 'fr' | 'sv';
+export type Language = 'en' | 'es' | 'nl' | 'de' | 'fr' | 'sv' | 'ar';
 
 export type RoastLevel = 'green' | 'medium' | 'medium-high' | 'decaf';
 

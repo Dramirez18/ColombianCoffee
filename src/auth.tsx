@@ -123,6 +123,7 @@ const CLERK_LOCALIZATION: Record<Language, () => Promise<Tree | undefined>> = {
   de: () => import('clerk-localization-de').then((m) => m.deDE as unknown as Tree),
   fr: () => import('clerk-localization-fr').then((m) => m.frFR as unknown as Tree),
   sv: () => import('clerk-localization-sv').then((m) => m.svSE as unknown as Tree),
+  ar: () => import('clerk-localization-ar').then((m) => m.arSA as unknown as Tree),
 };
 
 function merge(base: Tree, extra: Tree): Tree {

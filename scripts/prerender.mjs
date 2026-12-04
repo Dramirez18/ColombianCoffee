@@ -29,7 +29,7 @@ for (const page of pages) {
   const html = mod.render(page.path, page.lang);
   const head = mod.head(page.tab, page.lang);
   const out = template
-    .replace('<html lang="en">', `<html lang="${page.lang}">`)
+    .replace('<html lang="en">', `<html lang="${page.lang}" dir="${page.lang === 'ar' ? 'rtl' : 'ltr'}">`)
     .replace('<!--app-head-->', head)
     .replace('<div id="root"></div>', `<div id="root">${html}</div>`);
 

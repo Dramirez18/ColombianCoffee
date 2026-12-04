@@ -106,4 +106,5 @@ Saudi Arabia.
 - Personal data protection policy (Law 1581 of 2012): https://www.entrecafescolombianos.coffee/privacy
 - Site translations (same pages): Spanish https://www.entrecafescolombianos.coffee/es · Dutch
   https://www.entrecafescolombianos.coffee/nl · German https://www.entrecafescolombianos.coffee/de ·
-  French https://www.entrecafescolombianos.coffee/fr · Swedish https://www.entrecafescolombianos.coffee/sv
+  French https://www.entrecafescolombianos.coffee/fr · Swedish https://www.entrecafescolombianos.coffee/sv ·
+  Arabic https://www.entrecafescolombianos.coffee/ar

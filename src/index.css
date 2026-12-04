@@ -41,6 +41,19 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
 }
 
+/* Arabic: Arabic-script fonts (Latin text keeps Inter / Playfair as fallback) and no
+   letter-spacing, which breaks the joining of Arabic letters. */
+html[lang="ar"] {
+  --font-display: 'Noto Kufi Arabic', 'Playfair Display', serif;
+  --font-body: 'Noto Sans Arabic', 'Inter', sans-serif;
+}
+html[lang="ar"] body {
+  line-height: 1.7;
+}
+html[lang="ar"] * {
+  letter-spacing: normal !important;
+}
+
 @keyframes fadeInUp {
   from {
     opacity: 0;
