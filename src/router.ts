@@ -17,16 +17,16 @@ export const SITE_URL = 'https://www.entrecafescolombianos.coffee';
 export const PRERENDER_LANGS: Language[] = LANGUAGES;
 
 export const ROUTES: ({ tab: PublicTab } & Record<Language, string>)[] = [
-  { tab: 'home', en: '', es: '', nl: '', de: '', fr: '', sv: '' },
-  { tab: 'green', en: 'green-coffee', es: 'cafe-verde', nl: 'groene-koffie', de: 'rohkaffee', fr: 'cafe-vert', sv: 'rakaffe' },
-  { tab: 'profiles', en: 'cup-profiles', es: 'perfiles-de-taza', nl: 'smaakprofielen', de: 'geschmacksprofile', fr: 'profils-en-tasse', sv: 'smakprofiler' },
-  { tab: 'products', en: 'products', es: 'productos', nl: 'producten', de: 'produkte', fr: 'produits', sv: 'produkter' },
-  { tab: 'export', en: 'export', es: 'exportacion', nl: 'export', de: 'export', fr: 'exportation', sv: 'export' },
-  { tab: 'shipping', en: 'shipping-estimate', es: 'cotizador-de-envio', nl: 'verzendcalculator', de: 'versandrechner', fr: 'devis-expedition', sv: 'fraktkalkylator' },
-  { tab: 'faq', en: 'faq', es: 'preguntas-frecuentes', nl: 'veelgestelde-vragen', de: 'haeufige-fragen', fr: 'questions-frequentes', sv: 'vanliga-fragor' },
-  { tab: 'about', en: 'about', es: 'nosotros', nl: 'over-ons', de: 'ueber-uns', fr: 'a-propos', sv: 'om-oss' },
-  { tab: 'contact', en: 'contact', es: 'contacto', nl: 'contact', de: 'kontakt', fr: 'contact', sv: 'kontakt' },
-  { tab: 'privacy', en: 'privacy', es: 'privacidad', nl: 'privacy', de: 'datenschutz', fr: 'confidentialite', sv: 'integritet' },
+  { tab: 'home', en: '', es: '', nl: '', de: '', fr: '', sv: '', ar: '' },
+  { tab: 'green', en: 'green-coffee', es: 'cafe-verde', nl: 'groene-koffie', de: 'rohkaffee', fr: 'cafe-vert', sv: 'rakaffe', ar: 'bun-akhdar' },
+  { tab: 'profiles', en: 'cup-profiles', es: 'perfiles-de-taza', nl: 'smaakprofielen', de: 'geschmacksprofile', fr: 'profils-en-tasse', sv: 'smakprofiler', ar: 'malafat-altadhawuq' },
+  { tab: 'products', en: 'products', es: 'productos', nl: 'producten', de: 'produkte', fr: 'produits', sv: 'produkter', ar: 'muntajat' },
+  { tab: 'export', en: 'export', es: 'exportacion', nl: 'export', de: 'export', fr: 'exportation', sv: 'export', ar: 'tasdir' },
+  { tab: 'shipping', en: 'shipping-estimate', es: 'cotizador-de-envio', nl: 'verzendcalculator', de: 'versandrechner', fr: 'devis-expedition', sv: 'fraktkalkylator', ar: 'hasibat-alshahn' },
+  { tab: 'faq', en: 'faq', es: 'preguntas-frecuentes', nl: 'veelgestelde-vragen', de: 'haeufige-fragen', fr: 'questions-frequentes', sv: 'vanliga-fragor', ar: 'asila-shaia' },
+  { tab: 'about', en: 'about', es: 'nosotros', nl: 'over-ons', de: 'ueber-uns', fr: 'a-propos', sv: 'om-oss', ar: 'man-nahnu' },
+  { tab: 'contact', en: 'contact', es: 'contacto', nl: 'contact', de: 'kontakt', fr: 'contact', sv: 'kontakt', ar: 'ittisal' },
+  { tab: 'privacy', en: 'privacy', es: 'privacidad', nl: 'privacy', de: 'datenschutz', fr: 'confidentialite', sv: 'integritet', ar: 'alkhususiya' },
 ];
 
 // Client-only views. /profile was the old (fake) account page: it now opens the real one.

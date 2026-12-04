@@ -6,6 +6,7 @@ import { nl } from './content/nl';
 import { de } from './content/de';
 import { fr } from './content/fr';
 import { sv } from './content/sv';
+import { ar } from './content/ar';
 
 /**
  * Everything a buyer (or a crawler) needs to know, as plain facts.
@@ -2478,7 +2479,7 @@ const es: SiteContent = {
   },
 };
 
-export const CONTENT: Record<Language, SiteContent> = { en, es, nl, de, fr, sv };
+export const CONTENT: Record<Language, SiteContent> = { en, es, nl, de, fr, sv, ar };
 
 export function content(lang: Language): SiteContent {
   return CONTENT[lang] ?? en;

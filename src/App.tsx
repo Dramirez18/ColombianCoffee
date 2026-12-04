@@ -1,7 +1,7 @@
 import { useState, useEffect, useCallback } from 'react';
 import { Language, Tab, Product } from './types';
 import { content } from './content';
-import { isLanguage } from './locale';
+import { isLanguage, dirFor } from './locale';
 import { parsePath, pathFor, PublicTab } from './router';
 import Navbar from './components/Navbar';
 import ImageLightbox from './components/ImageLightbox';
@@ -94,6 +94,7 @@ function App({ initialPath, initialLang }: AppProps) {
       document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
     }
     document.documentElement.lang = lang;
+    document.documentElement.dir = dirFor(lang);
   }, [activeTab, lang]);
 
   const activeProducts = products.filter((p) => p.active);

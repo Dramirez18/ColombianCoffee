@@ -19,3 +19,6 @@ declare module 'clerk-localization-fr' {
 declare module 'clerk-localization-sv' {
   export const svSE: Record<string, unknown>;
 }
+declare module 'clerk-localization-ar' {
+  export const arSA: Record<string, unknown>;
+}

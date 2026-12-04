@@ -55,6 +55,7 @@ export default defineConfig({
       'clerk-localization-de': fileURLToPath(new URL('./node_modules/@clerk/localizations/dist/de-DE.mjs', import.meta.url)),
       'clerk-localization-fr': fileURLToPath(new URL('./node_modules/@clerk/localizations/dist/fr-FR.mjs', import.meta.url)),
       'clerk-localization-sv': fileURLToPath(new URL('./node_modules/@clerk/localizations/dist/sv-SE.mjs', import.meta.url)),
+      'clerk-localization-ar': fileURLToPath(new URL('./node_modules/@clerk/localizations/dist/ar-SA.mjs', import.meta.url)),
       '@': new URL('./', import.meta.url).pathname,
     },
   },
