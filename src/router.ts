@@ -1,5 +1,6 @@
 import { Language, Tab } from './types';
 import { LANGUAGES } from './locale';
+import { REVIEWS_PUBLISHED, REVIEWS_SLUGS } from './reviews';
 
 /**
  * Minimal path router — no library.
@@ -27,6 +28,9 @@ export const ROUTES: ({ tab: PublicTab } & Record<Language, string>)[] = [
   { tab: 'about', en: 'about', es: 'nosotros', nl: 'over-ons', de: 'ueber-uns', fr: 'a-propos', sv: 'om-oss', ar: 'man-nahnu' },
   { tab: 'contact', en: 'contact', es: 'contacto', nl: 'contact', de: 'kontakt', fr: 'contact', sv: 'kontakt', ar: 'ittisal' },
   { tab: 'privacy', en: 'privacy', es: 'privacidad', nl: 'privacy', de: 'datenschutz', fr: 'confidentialite', sv: 'integritet', ar: 'alkhususiya' },
+  // Client reviews: the page (and its URLs, sitemap and menu entries) exists only once reviews.ts
+  // has at least one real review.
+  ...(REVIEWS_PUBLISHED ? [{ tab: 'reviews' as const, ...REVIEWS_SLUGS }] : []),
 ];
 
 // Client-only views. /profile was the old (fake) account page: it now opens the real one.

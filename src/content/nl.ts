@@ -1,13 +1,15 @@
 import type { SiteContent } from '../content';
+import { REVIEWS_TEXT } from '../reviews';
 import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
 
 // Dutch — full translation of the English content in src/content.ts (same shape, same order).
 export const nl: SiteContent = {
   meta: {
+    reviews: REVIEWS_TEXT.nl.meta,
     home: {
       title: 'Entre Cafés Colombianos | Exporteur van Colombiaanse groene koffie — Excelso EP, SCA 84+',
       description:
-        'Exporteur van Colombiaanse groene en gebrande koffie in Bogotá. Excelso EP screen 14+, SCA 84+ gecupt door een Q-Grader, volledig gewassen, uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Monsters via DHL, pallets en 20\'-containers FOB Cartagena / CIF. Engels en Spaans.',
+        'Exporteur van Colombiaanse groene en gebrande koffie in Bogotá. Excelso EP screen 14+, SCA 84+ gecupt door een Q-Grader, volledig gewassen, uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Monsters via DHL, pallets en 20\'-containers FOB Cartagena (Atlantische routes) of Buenaventura (Pacifische routes) / CIF. Engels en Spaans.',
     },
     green: {
       title: 'Colombiaanse groene koffie — Excelso EP, screen 14+, SCA 84+ | Entre Cafés Colombianos',
@@ -22,7 +24,7 @@ export const nl: SiteContent = {
     export: {
       title: 'Export en logistiek — monsters, pallets, containers, Incoterms, EUDR | Entre Cafés Colombianos',
       description:
-        'Hoe wij Colombiaanse koffie verzenden: DHL Express voor monsters en partijen tot 60 kg, luchtvrachtpallets, 20\'-containers (275 × 70 kg) FOB Cartagena of CIF. Documenten, kwaliteitscontrole door FNC/Almacafé, EU-invoerrechten en EUDR-traceerbaarheid uitgelegd.',
+        'Hoe wij Colombiaanse koffie verzenden: DHL Express voor monsters en partijen tot 60 kg, luchtvrachtpallets, 20\'-containers (275 × 70 kg) FOB Cartagena (Atlantisch) of Buenaventura (Pacifisch), of CIF. Documenten, kwaliteitscontrole door FNC/Almacafé, EU-invoerrechten en EUDR-traceerbaarheid uitgelegd.',
     },
     shipping: {
       title: 'Verzendcalculator — Colombiaanse koffie geleverd door DHL Express | Entre Cafés Colombianos',
@@ -60,7 +62,7 @@ export const nl: SiteContent = {
     badge: 'Rechtstreeks uit Colombia · Geregistreerde exporteur',
     title: 'Colombiaanse groene koffie, rechtstreeks geëxporteerd vanuit de oorsprong',
     subtitle:
-      'Excelso EP, screen 14+, SCA 84+ gecupt door een Q-Grader. Volledig gewassen Castillo, Colombia en Caturra uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Monsters per koerier, partijen per luchtvracht tot 60 kg en 20\'-containers FOB Cartagena of CIF uw haven.',
+      'Excelso EP, screen 14+, SCA 84+ gecupt door een Q-Grader. Volledig gewassen Castillo, Colombia en Caturra uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Monsters per koerier, partijen per luchtvracht tot 60 kg en 20\'-containers FOB Cartagena of Buenaventura, of CIF uw haven.',
     cta: 'Bekijk de specificaties van de groene koffie',
   },
 
@@ -194,7 +196,7 @@ export const nl: SiteContent = {
     ],
     pricingTitle: 'Hoe wij prijzen bepalen',
     pricingText:
-      'Containerhandel wordt geprijsd op basis van het New Yorkse "C"-contract plus een differentieel dat op de contractdatum wordt overeengekomen, FOB Cartagena of CIF uw haven — zoals Colombiaanse koffie wordt verhandeld. Koerierspartijen van 10–60 kg worden per kilogram geprijsd, met de vracht als aparte post, en onze online verzendcalculator geeft u direct de geleverde prijs. Voor een 20\'-container geeft de calculator een indicatieve prijs FOB Cartagena; omdat de markt dagelijks beweegt, komt de vaste prijs in een gedateerd offerteblad.',
+      'Containerhandel wordt geprijsd op basis van het New Yorkse "C"-contract plus een differentieel dat op de contractdatum wordt overeengekomen, FOB Cartagena (Atlantische routes) of FOB Buenaventura (Pacifische routes), of CIF uw haven — zoals Colombiaanse koffie wordt verhandeld. Koerierspartijen van 10–60 kg worden per kilogram geprijsd, met de vracht als aparte post, en onze online verzendcalculator geeft u direct de geleverde prijs. Voor een 20\'-container geeft de calculator een indicatieve prijs FOB Cartagena; omdat de markt dagelijks beweegt, komt de vaste prijs in een gedateerd offerteblad.',
   },
 
   products: {
@@ -312,7 +314,7 @@ export const nl: SiteContent = {
         id: 'green-commercial',
         name: 'Commerciële groene koffie — Excelso / UGQ, SCA 80–83',
         description:
-          'Schone, gezonde Colombiaanse groene koffie voor blends, private label en branden op volume. Excelso- of UGQ-bereiding, screen 14+, volledig gewassen, vochtgehalte 10–12%. Containers worden geprijsd op basis van het marktdifferentieel, FOB Cartagena of CIF; koerierspartijen op aanvraag. Over zee vanaf een halve container (10 t, 143 zakken) tot volle 20\'-containers (275 zakken × 70 kg).',
+          'Schone, gezonde Colombiaanse groene koffie voor blends, private label en branden op volume. Excelso- of UGQ-bereiding, screen 14+, volledig gewassen, vochtgehalte 10–12%. Containers worden geprijsd op basis van het marktdifferentieel, FOB Cartagena of Buenaventura (afhankelijk van de route) of CIF; koerierspartijen op aanvraag. Over zee vanaf een halve container (10 t, 143 zakken) tot volle 20\'-containers (275 zakken × 70 kg).',
         origin: 'Departementsblend — Huila, Cauca, Valle del Cauca, Quindío',
         roastLevel: 'green',
         price: 0,
@@ -401,8 +403,8 @@ export const nl: SiteContent = {
       {
         title: 'Voorwaarden en route',
         rows: [
-          { label: 'Incoterms 2020', value: 'DAP uw adres (koerierspartijen, DHL Express) · EXW / FCA Bogotá (koerier en luchtvracht) · FOB Cartagena of Santa Marta · CFR / CIF haven van bestemming.' },
-          { label: 'Laadhavens', value: 'Cartagena (Contecar) of Santa Marta aan de Caribische kust — directe diensten naar Noord-Europa en de Middellandse Zee.' },
+          { label: 'Incoterms 2020', value: 'DAP uw adres (koerierspartijen, DHL Express) · EXW / FCA Bogotá (koerier en luchtvracht) · FOB Cartagena (Atlantisch) of FOB Buenaventura (Pacifisch) · CFR / CIF haven van bestemming.' },
+          { label: 'Laadhavens', value: 'Cartagena (Contecar), aan de Caribische kust, voor Europa, het Midden-Oosten, Afrika, de oostkust van de VS en het Caribisch gebied · Buenaventura, aan de Stille Oceaan, voor Azië, Japan, Australië en de Pacifische kust van Amerika.' },
           { label: 'Geoffreerde bestemmingen', value: 'Onder andere Göteborg, Hamburg, Antwerpen, Rotterdam, Valencia, Kaapstad, Walvisbaai, Ashdod, Jebel Ali en de oostkust van de VS.' },
           { label: 'Transittijd', value: 'Koerier 5–8 werkdagen. Zeevracht 18–35 dagen, afhankelijk van route en overslag.' },
           { label: 'Levertijd', value: 'Koerierspartijen: 1–2 weken na betaling. Containers: doorgaans 4–6 weken van contract tot laden (droge verwerking, inspectie door Almacafé en boeking).' },
@@ -514,7 +516,7 @@ export const nl: SiteContent = {
         'Groene koffie in exportzakken van 70 kg (hermetische binnenzak op aanvraag)',
         'Colombiaans exportdossier: FNC-koffieheffing, kwaliteitscertificaat van Almacafé, douane-uitvoeraangifte en certificaat van oorsprong',
         'Binnenlands transport naar Cartagena, beladen van de container, havenafhandeling en cognossement',
-        'FOB Cartagena (Incoterms 2020): de koffie wordt in Cartagena aan boord geleverd',
+        'FOB Cartagena (Incoterms 2020): de koffie wordt in Cartagena aan boord geleverd. Azië, Australië en andere bestemmingen aan de Stille Oceaan offreren wij op aanvraag FOB Buenaventura',
       ],
       notIncluded: [
         'Zeevracht en verzekering — op aanvraag offreren wij CFR / CIF naar uw haven',
@@ -943,15 +945,15 @@ export const nl: SiteContent = {
       },
       {
         q: 'Hoe bepaalt u uw prijzen?',
-        a: 'Containers worden geprijsd op basis van het New Yorkse "C"-contract plus een differentieel dat op de contractdatum wordt overeengekomen, FOB Cartagena of CIF uw haven. Onze online calculator toont een indicatieve prijs FOB Cartagena voor een 20\'-container; omdat de markt dagelijks beweegt, komt de vaste prijs in een gedateerd offerteblad met een eigen geldigheidsduur. Koerierspartijen (10–60 kg groene of 10–50 kg gebrande koffie) worden per kilogram geprijsd, en u ziet direct een raming van de geleverde prijs (DAP) op https://www.entrecafescolombianos.coffee/nl/verzendcalculator.',
+        a: 'Containers worden geprijsd op basis van het New Yorkse "C"-contract plus een differentieel dat op de contractdatum wordt overeengekomen, FOB Cartagena (Atlantische routes) of FOB Buenaventura (Pacifische routes), of CIF uw haven. Onze online calculator toont een indicatieve prijs FOB Cartagena voor een 20\'-container; omdat de markt dagelijks beweegt, komt de vaste prijs in een gedateerd offerteblad met een eigen geldigheidsduur. Koerierspartijen (10–60 kg groene of 10–50 kg gebrande koffie) worden per kilogram geprijsd, en u ziet direct een raming van de geleverde prijs (DAP) op https://www.entrecafescolombianos.coffee/nl/verzendcalculator.',
       },
       {
         q: 'Met welke Incoterms werkt u?',
-        a: 'DAP uw adres voor koerierspartijen (DHL Express, van deur tot deur), EXW en FCA Bogotá voor koerier en luchtvracht op aanvraag, FOB Cartagena of Santa Marta voor zeevracht, en CFR of CIF naar uw haven wanneer u wilt dat wij vracht en verzekering verzorgen.',
+        a: 'DAP uw adres voor koerierspartijen (DHL Express, van deur tot deur), EXW en FCA Bogotá voor koerier en luchtvracht op aanvraag, FOB Cartagena (Atlantisch) of FOB Buenaventura (Pacifisch) voor zeevracht, en CFR of CIF naar uw haven wanneer u wilt dat wij vracht en verzekering verzorgen.',
       },
       {
         q: 'Vanuit en naar welke havens verscheept u?',
-        a: 'Wij laden in Cartagena of Santa Marta aan de Caribische kust. Wij hebben offertes gemaakt voor Göteborg, Hamburg, Antwerpen, Rotterdam, Valencia, Kaapstad, Walvisbaai, Ashdod, Jebel Ali en de oostkust van de VS; elke haven met een dienst vanuit Cartagena kan worden geoffreerd.',
+        a: 'Wij laden in Cartagena, aan de Caribische kust, voor Europa, het Midden-Oosten, Afrika, de oostkust van de VS en het Caribisch gebied, en in Buenaventura, aan de Stille Oceaan, voor Azië, Japan, Australië en de Pacifische kust van Amerika. Wij hebben offertes gemaakt voor Göteborg, Hamburg, Antwerpen, Rotterdam, Valencia, Kaapstad, Walvisbaai, Ashdod, Jebel Ali en de oostkust van de VS; elke haven met een dienst vanuit Cartagena of Buenaventura kan worden geoffreerd.',
       },
       {
         q: 'Hoe lang duurt de levering?',

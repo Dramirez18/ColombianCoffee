@@ -7,6 +7,7 @@ import { de } from './content/de';
 import { fr } from './content/fr';
 import { sv } from './content/sv';
 import { ar } from './content/ar';
+import { REVIEWS_TEXT } from './reviews';
 
 /**
  * Everything a buyer (or a crawler) needs to know, as plain facts.
@@ -363,10 +364,11 @@ export interface SiteContent {
 // ---------------------------------------------------------------------------
 const en: SiteContent = {
   meta: {
+    reviews: REVIEWS_TEXT.en.meta,
     home: {
       title: 'Entre Cafés Colombianos | Colombian Green Coffee Exporter — Excelso EP, SCA 84+',
       description:
-        'Colombian green and roasted coffee exporter in Bogotá. Excelso EP screen 14+, SCA 84+ cupped by Q-Grader, fully washed, from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Samples by DHL, pallets and 20\' containers FOB Cartagena / CIF. English & Spanish.',
+        'Colombian green and roasted coffee exporter in Bogotá. Excelso EP screen 14+, SCA 84+ cupped by Q-Grader, fully washed, from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Samples by DHL, pallets and 20\' containers FOB Cartagena (Atlantic routes) or Buenaventura (Pacific routes) / CIF. English & Spanish.',
     },
     green: {
       title: 'Colombian Green Coffee — Excelso EP, Screen 14+, SCA 84+ | Entre Cafés Colombianos',
@@ -381,7 +383,7 @@ const en: SiteContent = {
     export: {
       title: 'Export & Logistics — Samples, Pallets, Containers, Incoterms, EUDR | Entre Cafés Colombianos',
       description:
-        'How we ship Colombian coffee: DHL Express for samples and lots up to 60 kg, air cargo pallets, 20\' containers (275 × 70 kg) FOB Cartagena or CIF. Documents, FNC/Almacafé quality control, EU tariffs and EUDR traceability explained.',
+        'How we ship Colombian coffee: DHL Express for samples and lots up to 60 kg, air cargo pallets, 20\' containers (275 × 70 kg) FOB Cartagena (Atlantic) or Buenaventura (Pacific), or CIF. Documents, FNC/Almacafé quality control, EU tariffs and EUDR traceability explained.',
     },
     shipping: {
       title: 'Shipping Estimate — Colombian Coffee Delivered by DHL Express | Entre Cafés Colombianos',
@@ -419,7 +421,7 @@ const en: SiteContent = {
     badge: 'Direct from Colombia · Registered exporter',
     title: 'Colombian green coffee, exported directly from origin',
     subtitle:
-      'Excelso EP, screen 14+, SCA 84+ cupped by Q-Grader. Fully washed Castillo, Colombia and Caturra from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Samples by courier, air lots up to 60 kg, and 20\' containers FOB Cartagena or CIF your port.',
+      'Excelso EP, screen 14+, SCA 84+ cupped by Q-Grader. Fully washed Castillo, Colombia and Caturra from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Samples by courier, air lots up to 60 kg, and 20\' containers FOB Cartagena or Buenaventura, or CIF your port.',
     cta: 'See green coffee specs',
   },
 
@@ -553,7 +555,7 @@ const en: SiteContent = {
     ],
     pricingTitle: 'How we price',
     pricingText:
-      'Container business is priced against the New York "C" contract plus a differential agreed on the contract date, FOB Cartagena or CIF your port — the way Colombian coffee is traded. Courier lots of 10–60 kg are priced per kilogram, with freight as its own line, and our online shipping estimator gives you the delivered price instantly. For a 20\' container the estimator gives an indicative FOB Cartagena price; because the market moves daily, the firm price goes in a dated offer sheet.',
+      'Container business is priced against the New York "C" contract plus a differential agreed on the contract date, FOB Cartagena (Atlantic routes) or FOB Buenaventura (Pacific routes), or CIF your port — the way Colombian coffee is traded. Courier lots of 10–60 kg are priced per kilogram, with freight as its own line, and our online shipping estimator gives you the delivered price instantly. For a 20\' container the estimator gives an indicative FOB Cartagena price; because the market moves daily, the firm price goes in a dated offer sheet.',
   },
 
   products: {
@@ -671,7 +673,7 @@ const en: SiteContent = {
         id: 'green-commercial',
         name: 'Commercial green coffee — Excelso / UGQ, SCA 80–83',
         description:
-          'Clean, sound Colombian green coffee for blends, private label and volume roasting. Excelso or UGQ preparation, screen 14+, fully washed, moisture 10–12%. Containers are priced against the market differential, FOB Cartagena or CIF; courier lots on request. By sea, from a half container (10 t, 143 bags) to full 20\' containers (275 bags × 70 kg).',
+          'Clean, sound Colombian green coffee for blends, private label and volume roasting. Excelso or UGQ preparation, screen 14+, fully washed, moisture 10–12%. Containers are priced against the market differential, FOB Cartagena or Buenaventura (depending on the route) or CIF; courier lots on request. By sea, from a half container (10 t, 143 bags) to full 20\' containers (275 bags × 70 kg).',
         origin: 'Departmental blend — Huila, Cauca, Valle del Cauca, Quindío',
         roastLevel: 'green',
         price: 0,
@@ -760,8 +762,8 @@ const en: SiteContent = {
       {
         title: 'Terms and routing',
         rows: [
-          { label: 'Incoterms 2020', value: 'DAP your address (courier lots, DHL Express) · EXW / FCA Bogotá (courier and air) · FOB Cartagena or Santa Marta · CFR / CIF destination port.' },
-          { label: 'Ports of loading', value: 'Cartagena (Contecar) or Santa Marta on the Caribbean — direct services to northern Europe and the Mediterranean.' },
+          { label: 'Incoterms 2020', value: 'DAP your address (courier lots, DHL Express) · EXW / FCA Bogotá (courier and air) · FOB Cartagena (Atlantic) or FOB Buenaventura (Pacific) · CFR / CIF destination port.' },
+          { label: 'Ports of loading', value: 'Cartagena (Contecar), on the Caribbean, for Europe, the Middle East, Africa, the US East Coast and the Caribbean · Buenaventura, on the Pacific, for Asia, Japan, Australia and the Pacific coast of the Americas.' },
           { label: 'Destinations quoted', value: 'Gothenburg, Hamburg, Antwerp, Rotterdam, Valencia, Cape Town, Walvis Bay, Ashdod, Jebel Ali and US East Coast, among others.' },
           { label: 'Transit', value: 'Courier 5–8 business days. Sea freight 18–35 days depending on route and transhipment.' },
           { label: 'Lead time', value: 'Courier lots: 1–2 weeks from payment. Containers: typically 4–6 weeks from contract to loading (milling, Almacafé inspection and booking).' },
@@ -873,7 +875,7 @@ const en: SiteContent = {
         'Green coffee in 70 kg export bags (hermetic liner on request)',
         'Colombian export file: FNC coffee contribution, Almacafé quality certificate, customs export declaration and certificate of origin',
         'Inland transport to Cartagena, container stuffing, port handling and bill of lading',
-        'FOB Cartagena (Incoterms 2020): the coffee is delivered on board at Cartagena',
+        'FOB Cartagena (Incoterms 2020): the coffee is delivered on board at Cartagena. Asia, Australia and other Pacific destinations are quoted FOB Buenaventura on request',
       ],
       notIncluded: [
         'Ocean freight and insurance — we quote CFR / CIF to your port on request',
@@ -1302,15 +1304,15 @@ const en: SiteContent = {
       },
       {
         q: 'How do you set your prices?',
-        a: 'Containers are priced against the New York "C" contract plus a differential agreed on the contract date, FOB Cartagena or CIF your port. Our online estimator shows an indicative FOB Cartagena price for a 20\' container; because the market moves daily, the firm price goes in a dated offer sheet with its own validity. Courier lots (10–60 kg of green or 10–50 kg of roasted coffee) are priced per kilogram, and you can see an instant delivered (DAP) estimate at https://www.entrecafescolombianos.coffee/shipping-estimate.',
+        a: 'Containers are priced against the New York "C" contract plus a differential agreed on the contract date, FOB Cartagena (Atlantic routes) or FOB Buenaventura (Pacific routes), or CIF your port. Our online estimator shows an indicative FOB Cartagena price for a 20\' container; because the market moves daily, the firm price goes in a dated offer sheet with its own validity. Courier lots (10–60 kg of green or 10–50 kg of roasted coffee) are priced per kilogram, and you can see an instant delivered (DAP) estimate at https://www.entrecafescolombianos.coffee/shipping-estimate.',
       },
       {
         q: 'Which Incoterms do you work with?',
-        a: 'DAP your address for courier lots (DHL Express, door to door), EXW and FCA Bogotá for courier and air on request, FOB Cartagena or Santa Marta for sea, and CFR or CIF to your port when you want us to carry freight and insurance.',
+        a: 'DAP your address for courier lots (DHL Express, door to door), EXW and FCA Bogotá for courier and air on request, FOB Cartagena (Atlantic) or FOB Buenaventura (Pacific) for sea, and CFR or CIF to your port when you want us to carry freight and insurance.',
       },
       {
         q: 'Which ports do you ship from and to?',
-        a: 'We load at Cartagena or Santa Marta on the Caribbean coast. We have quoted Gothenburg, Hamburg, Antwerp, Rotterdam, Valencia, Cape Town, Walvis Bay, Ashdod, Jebel Ali and the US East Coast; any port with a service from Cartagena can be quoted.',
+        a: 'We load at Cartagena, on the Caribbean, for Europe, the Middle East, Africa, the US East Coast and the Caribbean, and at Buenaventura, on the Pacific, for Asia, Japan, Australia and the Pacific coast of the Americas. We have quoted Gothenburg, Hamburg, Antwerp, Rotterdam, Valencia, Cape Town, Walvis Bay, Ashdod, Jebel Ali and the US East Coast; any port with a service from Cartagena or Buenaventura can be quoted.',
       },
       {
         q: 'How long does delivery take?',
@@ -1424,10 +1426,11 @@ const en: SiteContent = {
 // ---------------------------------------------------------------------------
 const es: SiteContent = {
   meta: {
+    reviews: REVIEWS_TEXT.es.meta,
     home: {
       title: 'Entre Cafés Colombianos | Exportador de café verde colombiano — Excelso EP, SCA 84+',
       description:
-        'Exportador de café verde y tostado en Bogotá. Excelso EP malla 14+, SCA 84+ catado por Q-Grader, lavado, de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Muestras por DHL, pallets y contenedores de 20\' FOB Cartagena / CIF. Español e inglés.',
+        'Exportador de café verde y tostado en Bogotá. Excelso EP malla 14+, SCA 84+ catado por Q-Grader, lavado, de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Muestras por DHL, pallets y contenedores de 20\' FOB Cartagena (rutas del Atlántico) o Buenaventura (rutas del Pacífico) / CIF. Español e inglés.',
     },
     green: {
       title: 'Café verde colombiano — Excelso EP, malla 14+, SCA 84+ | Entre Cafés Colombianos',
@@ -1442,7 +1445,7 @@ const es: SiteContent = {
     export: {
       title: 'Exportación y logística — Muestras, pallets, contenedores, Incoterms, EUDR | Entre Cafés Colombianos',
       description:
-        'Cómo despachamos café colombiano: DHL Express para muestras y lotes hasta 60 kg, pallets por carga aérea, contenedores de 20\' (275 × 70 kg) FOB Cartagena o CIF. Documentos, control de calidad FNC/Almacafé, aranceles UE y trazabilidad EUDR.',
+        'Cómo despachamos café colombiano: DHL Express para muestras y lotes hasta 60 kg, pallets por carga aérea, contenedores de 20\' (275 × 70 kg) FOB Cartagena (Atlántico) o Buenaventura (Pacífico), o CIF. Documentos, control de calidad FNC/Almacafé, aranceles UE y trazabilidad EUDR.',
     },
     shipping: {
       title: 'Cotizador de envío — Café colombiano entregado por DHL Express | Entre Cafés Colombianos',
@@ -1480,7 +1483,7 @@ const es: SiteContent = {
     badge: 'Directo de Colombia · Exportador registrado',
     title: 'Café verde colombiano, exportado directamente desde el origen',
     subtitle:
-      'Excelso EP, malla 14+, SCA 84+ catado por Q-Grader. Castillo, Colombia y Caturra lavados de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Muestras por courier, lotes aéreos hasta 60 kg y contenedores de 20\' FOB Cartagena o CIF en su puerto.',
+      'Excelso EP, malla 14+, SCA 84+ catado por Q-Grader. Castillo, Colombia y Caturra lavados de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Muestras por courier, lotes aéreos hasta 60 kg y contenedores de 20\' FOB Cartagena o Buenaventura, o CIF en su puerto.',
     cta: 'Ver especificaciones del verde',
   },
 
@@ -1614,7 +1617,7 @@ const es: SiteContent = {
     ],
     pricingTitle: 'Cómo fijamos el precio',
     pricingText:
-      'El negocio de contenedores se cotiza sobre el contrato "C" de Nueva York más un diferencial acordado en la fecha del contrato, FOB Cartagena o CIF en su puerto — como se comercia el café colombiano. Los lotes courier de 10 a 60 kg se cotizan por kilogramo, con el flete como línea aparte, y puede ver al instante un estimado puesto en destino en nuestro cotizador de envío. Para un contenedor de 20\' el cotizador da un precio indicativo FOB Cartagena; como el mercado se mueve a diario, el precio en firme va en una hoja de oferta con fecha.',
+      'El negocio de contenedores se cotiza sobre el contrato "C" de Nueva York más un diferencial acordado en la fecha del contrato, FOB Cartagena (rutas del Atlántico) o FOB Buenaventura (rutas del Pacífico), o CIF en su puerto — como se comercia el café colombiano. Los lotes courier de 10 a 60 kg se cotizan por kilogramo, con el flete como línea aparte, y puede ver al instante un estimado puesto en destino en nuestro cotizador de envío. Para un contenedor de 20\' el cotizador da un precio indicativo FOB Cartagena; como el mercado se mueve a diario, el precio en firme va en una hoja de oferta con fecha.',
   },
 
   products: {
@@ -1732,7 +1735,7 @@ const es: SiteContent = {
         id: 'green-commercial',
         name: 'Café verde comercial — Excelso / UGQ, SCA 80–83',
         description:
-          'Café verde colombiano limpio y sano para mezclas, marca propia y tostión en volumen. Preparación Excelso o UGQ, malla 14+, lavado, humedad 10–12 %. Los contenedores se cotizan sobre el diferencial de mercado, FOB Cartagena o CIF; lotes courier bajo solicitud. Por mar, desde medio contenedor (10 t, 143 sacos) hasta contenedores de 20\' completos (275 sacos × 70 kg).',
+          'Café verde colombiano limpio y sano para mezclas, marca propia y tostión en volumen. Preparación Excelso o UGQ, malla 14+, lavado, humedad 10–12 %. Los contenedores se cotizan sobre el diferencial de mercado, FOB Cartagena o Buenaventura (según la ruta) o CIF; lotes courier bajo solicitud. Por mar, desde medio contenedor (10 t, 143 sacos) hasta contenedores de 20\' completos (275 sacos × 70 kg).',
         origin: 'Mezcla departamental — Huila, Cauca, Valle del Cauca, Quindío',
         roastLevel: 'green',
         price: 0,
@@ -1821,8 +1824,8 @@ const es: SiteContent = {
       {
         title: 'Términos y rutas',
         rows: [
-          { label: 'Incoterms 2020', value: 'DAP en su dirección (lotes courier, DHL Express) · EXW / FCA Bogotá (courier y aéreo) · FOB Cartagena o Santa Marta · CFR / CIF puerto de destino.' },
-          { label: 'Puertos de cargue', value: 'Cartagena (Contecar) o Santa Marta, en el Caribe — servicios directos al norte de Europa y al Mediterráneo.' },
+          { label: 'Incoterms 2020', value: 'DAP en su dirección (lotes courier, DHL Express) · EXW / FCA Bogotá (courier y aéreo) · FOB Cartagena (Atlántico) o FOB Buenaventura (Pacífico) · CFR / CIF puerto de destino.' },
+          { label: 'Puertos de cargue', value: 'Cartagena (Contecar), en el Caribe, para Europa, Medio Oriente, África, la costa este de Estados Unidos y el Caribe · Buenaventura, en el Pacífico, para Asia, Japón, Australia y la costa pacífica de América.' },
           { label: 'Destinos cotizados', value: 'Gotemburgo, Hamburgo, Amberes, Róterdam, Valencia, Ciudad del Cabo, Walvis Bay, Ashdod, Jebel Ali y costa este de EE. UU., entre otros.' },
           { label: 'Tránsito', value: 'Courier 5–8 días hábiles. Marítimo 18–35 días según ruta y transbordo.' },
           { label: 'Plazo de entrega', value: 'Lotes courier: 1–2 semanas desde el pago. Contenedores: normalmente 4–6 semanas de contrato a cargue (trilla, inspección de Almacafé y reserva).' },
@@ -1934,7 +1937,7 @@ const es: SiteContent = {
         'Café verde en sacos de exportación de 70 kg (bolsa hermética interna bajo solicitud)',
         'Trámite de exportación en Colombia: contribución cafetera FNC, certificado de calidad de Almacafé, declaración de exportación y certificado de origen',
         'Transporte terrestre a Cartagena, llenado del contenedor, manejo portuario y emisión del BL',
-        'FOB Cartagena (Incoterms 2020): el café se entrega a bordo en Cartagena',
+        'FOB Cartagena (Incoterms 2020): el café se entrega a bordo en Cartagena. Asia, Australia y los demás destinos del Pacífico se cotizan FOB Buenaventura bajo solicitud',
       ],
       notIncluded: [
         'Flete marítimo y seguro — cotizamos CFR / CIF a su puerto si lo pide',
@@ -2362,15 +2365,15 @@ const es: SiteContent = {
       },
       {
         q: '¿Cómo fijan los precios?',
-        a: 'Los contenedores se cotizan sobre el contrato "C" de Nueva York más un diferencial acordado en la fecha del contrato, FOB Cartagena o CIF en su puerto. Nuestro cotizador en línea muestra un precio indicativo FOB Cartagena para un contenedor de 20\'; como el mercado se mueve a diario, el precio en firme va en una hoja de oferta con fecha y vigencia propia. Los lotes courier (10 a 60 kg de verde o 10 a 50 kg de tostado) se cotizan por kilogramo, y puede ver al instante un estimado puesto en destino (DAP) en https://www.entrecafescolombianos.coffee/es/cotizador-de-envio.',
+        a: 'Los contenedores se cotizan sobre el contrato "C" de Nueva York más un diferencial acordado en la fecha del contrato, FOB Cartagena (rutas del Atlántico) o FOB Buenaventura (rutas del Pacífico), o CIF en su puerto. Nuestro cotizador en línea muestra un precio indicativo FOB Cartagena para un contenedor de 20\'; como el mercado se mueve a diario, el precio en firme va en una hoja de oferta con fecha y vigencia propia. Los lotes courier (10 a 60 kg de verde o 10 a 50 kg de tostado) se cotizan por kilogramo, y puede ver al instante un estimado puesto en destino (DAP) en https://www.entrecafescolombianos.coffee/es/cotizador-de-envio.',
       },
       {
         q: '¿Con qué Incoterms trabajan?',
-        a: 'DAP en su dirección para lotes courier (DHL Express, puerta a puerta), EXW y FCA Bogotá para courier y aéreo si lo pide, FOB Cartagena o Santa Marta para marítimo, y CFR o CIF hasta su puerto cuando quiere que nosotros llevemos flete y seguro.',
+        a: 'DAP en su dirección para lotes courier (DHL Express, puerta a puerta), EXW y FCA Bogotá para courier y aéreo si lo pide, FOB Cartagena (Atlántico) o FOB Buenaventura (Pacífico) para marítimo, y CFR o CIF hasta su puerto cuando quiere que nosotros llevemos flete y seguro.',
       },
       {
         q: '¿Desde y hacia qué puertos despachan?',
-        a: 'Cargamos en Cartagena o Santa Marta, en la costa Caribe. Hemos cotizado Gotemburgo, Hamburgo, Amberes, Róterdam, Valencia, Ciudad del Cabo, Walvis Bay, Ashdod, Jebel Ali y la costa este de Estados Unidos; cualquier puerto con servicio desde Cartagena se puede cotizar.',
+        a: 'Cargamos en Cartagena, en el Caribe, para Europa, Medio Oriente, África, la costa este de Estados Unidos y el Caribe, y en Buenaventura, en el Pacífico, para Asia, Japón, Australia y la costa pacífica de América. Hemos cotizado Gotemburgo, Hamburgo, Amberes, Róterdam, Valencia, Ciudad del Cabo, Walvis Bay, Ashdod, Jebel Ali y la costa este de Estados Unidos; cualquier puerto con servicio desde Cartagena o Buenaventura se puede cotizar.',
       },
       {
         q: '¿Cuánto tarda la entrega?',

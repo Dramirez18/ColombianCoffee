@@ -15,6 +15,7 @@ import Shipping from './pages/Shipping';
 import Faq from './pages/Faq';
 import About from './pages/About';
 import Contact from './pages/Contact';
+import Reviews from './pages/Reviews';
 import Privacy from './pages/Privacy';
 import Account from './pages/Account';
 import Admin from './pages/Admin';
@@ -124,6 +125,7 @@ function App({ initialPath, initialLang }: AppProps) {
         {activeTab === 'faq' && <Faq {...pageProps} />}
         {activeTab === 'about' && <About {...pageProps} />}
         {activeTab === 'contact' && <Contact {...pageProps} />}
+        {activeTab === 'reviews' && <Reviews {...pageProps} />}
 
         {activeTab === 'privacy' && <Privacy {...pageProps} />}
         {activeTab === 'account' && <Account {...pageProps} />}

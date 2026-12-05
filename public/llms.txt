@@ -50,16 +50,22 @@ Main harvest September–December, secondary (mitaca) April–June; Cauca peaks 
 - Containers: 20' FCL = 275 bags × 70 kg ≈ 19.25 t; half container = 10 t (143 bags).
   Mixed green/roasted loads possible.
 - Incoterms 2020: DAP your address (courier lots), EXW / FCA Bogotá, FOB Cartagena or
-  Santa Marta, CFR / CIF destination.
-- Ports of loading: Cartagena (Contecar) or Santa Marta. Sea transit 18–35 days.
+  FOB Buenaventura (by route), CFR / CIF destination.
+- Ports of loading, by route:
+  - Cartagena (Contecar, Caribbean) for Atlantic and Caribbean routes: Europe, the Middle East,
+    Africa, the US East Coast and the Caribbean.
+  - Buenaventura (Pacific) for Pacific routes: Asia (China, Japan, Korea, Southeast Asia),
+    Australia, New Zealand and the Pacific coast of the Americas.
+  Sea transit 18–35 days.
 - Lead time: courier lots 1–2 weeks from payment; containers typically 4–6 weeks.
 - Packaging: 70 kg fique/jute bags with GrainPro-type hermetic liner; 35 kg bags and
   1,000 kg big bags on request. Bags marked with lot, origin, net weight, crop year and ICO marks.
 
 ## Pricing and payment
 - Containers: New York "C" contract plus an agreed differential, fixed at contract date,
-  FOB Cartagena or CIF. Indicative FOB Cartagena price for a 20' container (100–275 bags of
-  70 kg) in the online estimator; firm price in a dated offer sheet.
+  FOB Cartagena (Atlantic routes) or FOB Buenaventura (Pacific routes), or CIF. Indicative
+  FOB Cartagena price for a 20' container (100–275 bags of 70 kg) in the online estimator;
+  Pacific destinations are quoted FOB Buenaventura on request. Firm price in a dated offer sheet.
 - Courier lots: per kilogram, freight as its own line. Instant indicative estimate (coffee +
   packing + DHL Express freight, DAP, in USD) for the United States, Spain, Germany, France,
   the Netherlands, Belgium, Sweden, Poland and the UAE at

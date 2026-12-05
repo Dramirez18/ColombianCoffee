@@ -1,13 +1,15 @@
 import type { SiteContent } from '../content';
+import { REVIEWS_TEXT } from '../reviews';
 import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
 
 // Swedish — full translation of the English content in src/content.ts (same shape, same order).
 export const sv: SiteContent = {
   meta: {
+    reviews: REVIEWS_TEXT.sv.meta,
     home: {
       title: 'Entre Cafés Colombianos | Colombiansk exportör av råkaffe — Excelso EP, SCA 84+',
       description:
-        'Exportör av colombianskt råkaffe och rostat kaffe i Bogotá. Excelso EP screen 14+, SCA 84+ cuppat av Q-Grader, helt tvättat, från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Prover med DHL, pallar och 20\'-containrar FOB Cartagena / CIF. Engelska och spanska.',
+        'Exportör av colombianskt råkaffe och rostat kaffe i Bogotá. Excelso EP screen 14+, SCA 84+ cuppat av Q-Grader, helt tvättat, från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Prover med DHL, pallar och 20\'-containrar FOB Cartagena (Atlantrutter) eller Buenaventura (Stillahavsrutter) / CIF. Engelska och spanska.',
     },
     green: {
       title: 'Colombianskt råkaffe — Excelso EP, screen 14+, SCA 84+ | Entre Cafés Colombianos',
@@ -22,7 +24,7 @@ export const sv: SiteContent = {
     export: {
       title: 'Export och logistik — prover, pallar, containrar, Incoterms, EUDR | Entre Cafés Colombianos',
       description:
-        'Så skickar vi colombianskt kaffe: DHL Express för prover och partier upp till 60 kg, pallar med flygfrakt, 20\'-containrar (275 × 70 kg) FOB Cartagena eller CIF. Dokument, kvalitetskontroll av FNC/Almacafé, EU-tullar och EUDR-spårbarhet förklarade.',
+        'Så skickar vi colombianskt kaffe: DHL Express för prover och partier upp till 60 kg, pallar med flygfrakt, 20\'-containrar (275 × 70 kg) FOB Cartagena (Atlanten) eller Buenaventura (Stilla havet), eller CIF. Dokument, kvalitetskontroll av FNC/Almacafé, EU-tullar och EUDR-spårbarhet förklarade.',
     },
     shipping: {
       title: 'Fraktkalkylator — colombianskt kaffe levererat med DHL Express | Entre Cafés Colombianos',
@@ -60,7 +62,7 @@ export const sv: SiteContent = {
     badge: 'Direkt från Colombia · Registrerad exportör',
     title: 'Colombianskt råkaffe, exporterat direkt från ursprunget',
     subtitle:
-      'Excelso EP, screen 14+, SCA 84+ cuppat av Q-Grader. Helt tvättad Castillo, Colombia och Caturra från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Prover med kurir, flygpartier upp till 60 kg och 20\'-containrar FOB Cartagena eller CIF till din hamn.',
+      'Excelso EP, screen 14+, SCA 84+ cuppat av Q-Grader. Helt tvättad Castillo, Colombia och Caturra från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Prover med kurir, flygpartier upp till 60 kg och 20\'-containrar FOB Cartagena eller Buenaventura, eller CIF till din hamn.',
     cta: 'Se specifikationerna för råkaffe',
   },
 
@@ -194,7 +196,7 @@ export const sv: SiteContent = {
     ],
     pricingTitle: 'Så prissätter vi',
     pricingText:
-      'Containeraffärer prissätts mot ”C”-kontraktet i New York plus en differential som avtalas på kontraktsdagen, FOB Cartagena eller CIF till din hamn — så som colombianskt kaffe handlas. Kurirpartier på 10–60 kg prissätts per kilo, med frakten som en egen rad, och vår fraktkalkylator online ger dig det levererade priset direkt. För en 20\'-container ger kalkylatorn ett indikativt pris FOB Cartagena; eftersom marknaden rör sig dagligen anges det fasta priset i ett daterat offertblad.',
+      'Containeraffärer prissätts mot ”C”-kontraktet i New York plus en differential som avtalas på kontraktsdagen, FOB Cartagena (Atlantrutter) eller FOB Buenaventura (Stillahavsrutter), eller CIF till din hamn — så som colombianskt kaffe handlas. Kurirpartier på 10–60 kg prissätts per kilo, med frakten som en egen rad, och vår fraktkalkylator online ger dig det levererade priset direkt. För en 20\'-container ger kalkylatorn ett indikativt pris FOB Cartagena; eftersom marknaden rör sig dagligen anges det fasta priset i ett daterat offertblad.',
   },
 
   products: {
@@ -312,7 +314,7 @@ export const sv: SiteContent = {
         id: 'green-commercial',
         name: 'Råkaffe av kommersiell kvalitet — Excelso / UGQ, SCA 80–83',
         description:
-          'Rent och sunt colombianskt råkaffe för blandningar, private label och volymrostning. Excelso- eller UGQ-beredning, screen 14+, helt tvättat, fukthalt 10–12 %. Containrar prissätts mot marknadens differential, FOB Cartagena eller CIF; kurirpartier på begäran. Sjöledes från en halv container (10 t, 143 säckar) till hela 20\'-containrar (275 säckar × 70 kg).',
+          'Rent och sunt colombianskt råkaffe för blandningar, private label och volymrostning. Excelso- eller UGQ-beredning, screen 14+, helt tvättat, fukthalt 10–12 %. Containrar prissätts mot marknadens differential, FOB Cartagena eller Buenaventura (beroende på rutt) eller CIF; kurirpartier på begäran. Sjöledes från en halv container (10 t, 143 säckar) till hela 20\'-containrar (275 säckar × 70 kg).',
         origin: 'Departementsblandning — Huila, Cauca, Valle del Cauca, Quindío',
         roastLevel: 'green',
         price: 0,
@@ -401,8 +403,8 @@ export const sv: SiteContent = {
       {
         title: 'Villkor och rutter',
         rows: [
-          { label: 'Incoterms 2020', value: 'DAP din adress (kurirpartier, DHL Express) · EXW / FCA Bogotá (kurir och flyg) · FOB Cartagena eller Santa Marta · CFR / CIF destinationshamn.' },
-          { label: 'Lastningshamnar', value: 'Cartagena (Contecar) eller Santa Marta vid Karibiska havet — direkta linjer till norra Europa och Medelhavet.' },
+          { label: 'Incoterms 2020', value: 'DAP din adress (kurirpartier, DHL Express) · EXW / FCA Bogotá (kurir och flyg) · FOB Cartagena (Atlanten) eller FOB Buenaventura (Stilla havet) · CFR / CIF destinationshamn.' },
+          { label: 'Lastningshamnar', value: 'Cartagena (Contecar) vid Karibiska havet för Europa, Mellanöstern, Afrika, USA:s östkust och Karibien · Buenaventura vid Stilla havet för Asien, Japan, Australien och Amerikas Stillahavskust.' },
           { label: 'Offererade destinationer', value: 'Göteborg, Hamburg, Antwerpen, Rotterdam, Valencia, Kapstaden, Walvis Bay, Ashdod, Jebel Ali och USA:s östkust, med flera.' },
           { label: 'Transittid', value: 'Kurir 5–8 arbetsdagar. Sjöfrakt 18–35 dagar beroende på rutt och omlastning.' },
           { label: 'Ledtid', value: 'Kurirpartier: 1–2 veckor från betalning. Containrar: normalt 4–6 veckor från kontrakt till lastning (torrbearbetning, inspektion av Almacafé och bokning).' },
@@ -514,7 +516,7 @@ export const sv: SiteContent = {
         'Råkaffe i 70 kg-exportsäckar (hermetisk innerpåse på begäran)',
         'Colombianskt exportärende: FNC:s kaffeavgift, kvalitetscertifikat från Almacafé, exportdeklaration och ursprungscertifikat',
         'Inrikes transport till Cartagena, stuffning av containern, hamnhantering och konossement',
-        'FOB Cartagena (Incoterms 2020): kaffet levereras ombord i Cartagena',
+        'FOB Cartagena (Incoterms 2020): kaffet levereras ombord i Cartagena. Asien, Australien och andra destinationer vid Stilla havet offereras FOB Buenaventura på begäran',
       ],
       notIncluded: [
         'Sjöfrakt och försäkring — vi offererar CFR / CIF till din hamn på begäran',
@@ -943,15 +945,15 @@ export const sv: SiteContent = {
       },
       {
         q: 'Hur sätter ni era priser?',
-        a: 'Containrar prissätts mot ”C”-kontraktet i New York plus en differential som avtalas på kontraktsdagen, FOB Cartagena eller CIF till din hamn. Vår kalkylator online visar ett indikativt pris FOB Cartagena för en 20\'-container; eftersom marknaden rör sig dagligen anges det fasta priset i ett daterat offertblad med egen giltighetstid. Kurirpartier (10–60 kg råkaffe eller 10–50 kg rostat kaffe) prissätts per kilo, och du kan direkt se en uppskattning av levererat pris (DAP) på https://www.entrecafescolombianos.coffee/sv/fraktkalkylator.',
+        a: 'Containrar prissätts mot ”C”-kontraktet i New York plus en differential som avtalas på kontraktsdagen, FOB Cartagena (Atlantrutter) eller FOB Buenaventura (Stillahavsrutter), eller CIF till din hamn. Vår kalkylator online visar ett indikativt pris FOB Cartagena för en 20\'-container; eftersom marknaden rör sig dagligen anges det fasta priset i ett daterat offertblad med egen giltighetstid. Kurirpartier (10–60 kg råkaffe eller 10–50 kg rostat kaffe) prissätts per kilo, och du kan direkt se en uppskattning av levererat pris (DAP) på https://www.entrecafescolombianos.coffee/sv/fraktkalkylator.',
       },
       {
         q: 'Vilka Incoterms arbetar ni med?',
-        a: 'DAP din adress för kurirpartier (DHL Express, dörr till dörr), EXW och FCA Bogotá för kurir och flyg på begäran, FOB Cartagena eller Santa Marta för sjöfrakt, och CFR eller CIF till din hamn när du vill att vi står för frakt och försäkring.',
+        a: 'DAP din adress för kurirpartier (DHL Express, dörr till dörr), EXW och FCA Bogotá för kurir och flyg på begäran, FOB Cartagena (Atlanten) eller FOB Buenaventura (Stilla havet) för sjöfrakt, och CFR eller CIF till din hamn när du vill att vi står för frakt och försäkring.',
       },
       {
         q: 'Från vilka hamnar skickar ni, och till vilka?',
-        a: 'Vi lastar i Cartagena eller Santa Marta vid den karibiska kusten. Vi har lämnat offerter till Göteborg, Hamburg, Antwerpen, Rotterdam, Valencia, Kapstaden, Walvis Bay, Ashdod, Jebel Ali och USA:s östkust; alla hamnar med en linje från Cartagena kan offereras.',
+        a: 'Vi lastar i Cartagena vid Karibiska havet för Europa, Mellanöstern, Afrika, USA:s östkust och Karibien, och i Buenaventura vid Stilla havet för Asien, Japan, Australien och Amerikas Stillahavskust. Vi har lämnat offerter till Göteborg, Hamburg, Antwerpen, Rotterdam, Valencia, Kapstaden, Walvis Bay, Ashdod, Jebel Ali och USA:s östkust; alla hamnar med en linje från Cartagena eller Buenaventura kan offereras.',
       },
       {
         q: 'Hur lång är leveranstiden?',

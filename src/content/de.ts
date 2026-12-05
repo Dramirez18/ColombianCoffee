@@ -1,13 +1,15 @@
 import type { SiteContent } from '../content';
+import { REVIEWS_TEXT } from '../reviews';
 import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
 
 // German — full translation of the English content in src/content.ts (same shape, same order).
 export const de: SiteContent = {
   meta: {
+    reviews: REVIEWS_TEXT.de.meta,
     home: {
       title: 'Entre Cafés Colombianos | Exporteur von kolumbianischem Rohkaffee – Excelso EP, SCA 84+',
       description:
-        'Exporteur von kolumbianischem Roh- und Röstkaffee in Bogotá. Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet, vollständig gewaschen, aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Muster per DHL, Paletten und 20\'-Container FOB Cartagena / CIF. Englisch und Spanisch.',
+        'Exporteur von kolumbianischem Roh- und Röstkaffee in Bogotá. Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet, vollständig gewaschen, aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Muster per DHL, Paletten und 20\'-Container FOB Cartagena (Atlantikrouten) oder Buenaventura (Pazifikrouten) / CIF. Englisch und Spanisch.',
     },
     green: {
       title: 'Kolumbianischer Rohkaffee – Excelso EP, Siebgröße 14+, SCA 84+ | Entre Cafés Colombianos',
@@ -22,7 +24,7 @@ export const de: SiteContent = {
     export: {
       title: 'Export & Logistik – Muster, Paletten, Container, Incoterms, EUDR | Entre Cafés Colombianos',
       description:
-        'So versenden wir kolumbianischen Kaffee: DHL Express für Muster und Partien bis 60 kg, Luftfrachtpaletten, 20\'-Container (275 × 70 kg) FOB Cartagena oder CIF. Dokumente, Qualitätskontrolle durch FNC/Almacafé, EU-Zölle und EUDR-Rückverfolgbarkeit erklärt.',
+        'So versenden wir kolumbianischen Kaffee: DHL Express für Muster und Partien bis 60 kg, Luftfrachtpaletten, 20\'-Container (275 × 70 kg) FOB Cartagena (Atlantik) oder Buenaventura (Pazifik) oder CIF. Dokumente, Qualitätskontrolle durch FNC/Almacafé, EU-Zölle und EUDR-Rückverfolgbarkeit erklärt.',
     },
     shipping: {
       title: 'Versandrechner – Kolumbianischer Kaffee per DHL Express geliefert | Entre Cafés Colombianos',
@@ -60,7 +62,7 @@ export const de: SiteContent = {
     badge: 'Direkt aus Kolumbien · Registrierter Exporteur',
     title: 'Kolumbianischer Rohkaffee, direkt aus dem Ursprung exportiert',
     subtitle:
-      'Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet. Vollständig gewaschener Castillo, Colombia und Caturra aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Muster per Kurier, Luftfrachtpartien bis 60 kg und 20\'-Container FOB Cartagena oder CIF Ihr Bestimmungshafen.',
+      'Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet. Vollständig gewaschener Castillo, Colombia und Caturra aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Muster per Kurier, Luftfrachtpartien bis 60 kg und 20\'-Container FOB Cartagena oder Buenaventura oder CIF Ihr Bestimmungshafen.',
     cta: 'Rohkaffee-Spezifikationen ansehen',
   },
 
@@ -194,7 +196,7 @@ export const de: SiteContent = {
     ],
     pricingTitle: 'So kalkulieren wir unsere Preise',
     pricingText:
-      'Containergeschäfte werden auf Basis des New Yorker „C“-Kontrakts plus eines am Vertragsdatum vereinbarten Differenzials kalkuliert, FOB Cartagena oder CIF Ihr Bestimmungshafen – so wird kolumbianischer Kaffee gehandelt. Kurierpartien von 10–60 kg werden pro Kilogramm berechnet, die Fracht als eigene Position, und unser Online-Versandrechner zeigt Ihnen sofort den Lieferpreis. Für einen 20\'-Container liefert der Rechner einen unverbindlichen Richtpreis FOB Cartagena; da sich der Markt täglich bewegt, steht der feste Preis in einem datierten Angebotsblatt.',
+      'Containergeschäfte werden auf Basis des New Yorker „C“-Kontrakts plus eines am Vertragsdatum vereinbarten Differenzials kalkuliert, FOB Cartagena (Atlantikrouten) oder FOB Buenaventura (Pazifikrouten) oder CIF Ihr Bestimmungshafen – so wird kolumbianischer Kaffee gehandelt. Kurierpartien von 10–60 kg werden pro Kilogramm berechnet, die Fracht als eigene Position, und unser Online-Versandrechner zeigt Ihnen sofort den Lieferpreis. Für einen 20\'-Container liefert der Rechner einen unverbindlichen Richtpreis FOB Cartagena; da sich der Markt täglich bewegt, steht der feste Preis in einem datierten Angebotsblatt.',
   },
 
   products: {
@@ -312,7 +314,7 @@ export const de: SiteContent = {
         id: 'green-commercial',
         name: 'Rohkaffee in Handelsqualität – Excelso / UGQ, SCA 80–83',
         description:
-          'Sauberer, einwandfreier kolumbianischer Rohkaffee für Blends, Private Label und Röstungen in großen Mengen. Excelso- oder UGQ-Sortierung, Siebgröße 14+, vollständig gewaschen, Feuchtigkeit 10–12 %. Container werden auf Basis des Marktdifferenzials kalkuliert, FOB Cartagena oder CIF; Kurierpartien auf Anfrage. Auf dem Seeweg vom halben Container (10 t, 143 Säcke) bis zu vollen 20\'-Containern (275 Säcke × 70 kg).',
+          'Sauberer, einwandfreier kolumbianischer Rohkaffee für Blends, Private Label und Röstungen in großen Mengen. Excelso- oder UGQ-Sortierung, Siebgröße 14+, vollständig gewaschen, Feuchtigkeit 10–12 %. Container werden auf Basis des Marktdifferenzials kalkuliert, FOB Cartagena oder Buenaventura (je nach Route) oder CIF; Kurierpartien auf Anfrage. Auf dem Seeweg vom halben Container (10 t, 143 Säcke) bis zu vollen 20\'-Containern (275 Säcke × 70 kg).',
         origin: 'Mischung aus Departamentos – Huila, Cauca, Valle del Cauca, Quindío',
         roastLevel: 'green',
         price: 0,
@@ -401,8 +403,8 @@ export const de: SiteContent = {
       {
         title: 'Konditionen und Routen',
         rows: [
-          { label: 'Incoterms 2020', value: 'DAP Ihre Adresse (Kurierpartien, DHL Express) · EXW / FCA Bogotá (Kurier und Luftfracht) · FOB Cartagena oder Santa Marta · CFR / CIF Bestimmungshafen.' },
-          { label: 'Verladehäfen', value: 'Cartagena (Contecar) oder Santa Marta an der Karibik – Direktdienste nach Nordeuropa und ins Mittelmeer.' },
+          { label: 'Incoterms 2020', value: 'DAP Ihre Adresse (Kurierpartien, DHL Express) · EXW / FCA Bogotá (Kurier und Luftfracht) · FOB Cartagena (Atlantik) oder FOB Buenaventura (Pazifik) · CFR / CIF Bestimmungshafen.' },
+          { label: 'Verladehäfen', value: 'Cartagena (Contecar) an der Karibik für Europa, den Nahen Osten, Afrika, die US-Ostküste und die Karibik · Buenaventura am Pazifik für Asien, Japan, Australien und die Pazifikküste Amerikas.' },
           { label: 'Angebotene Zielhäfen', value: 'Unter anderem Göteborg, Hamburg, Antwerpen, Rotterdam, Valencia, Kapstadt, Walvis Bay, Ashdod, Jebel Ali und die US-Ostküste.' },
           { label: 'Transitzeit', value: 'Kurier 5–8 Werktage. Seefracht 18–35 Tage, je nach Route und Umschlag.' },
           { label: 'Vorlaufzeit', value: 'Kurierpartien: 1–2 Wochen ab Zahlung. Container: in der Regel 4–6 Wochen vom Vertrag bis zur Verladung (Schälung, Almacafé-Inspektion und Buchung).' },
@@ -514,7 +516,7 @@ export const de: SiteContent = {
         'Rohkaffee in 70-kg-Exportsäcken (hermetischer Innensack auf Anfrage)',
         'Kolumbianische Exportakte: FNC-Kaffeeabgabe, Almacafé-Qualitätszertifikat, Ausfuhranmeldung und Ursprungszeugnis',
         'Inlandstransport nach Cartagena, Beladung des Containers, Hafenumschlag und Konnossement',
-        'FOB Cartagena (Incoterms 2020): Der Kaffee wird in Cartagena an Bord geliefert',
+        'FOB Cartagena (Incoterms 2020): Der Kaffee wird in Cartagena an Bord geliefert. Asien, Australien und andere Pazifikziele bieten wir auf Anfrage FOB Buenaventura an',
       ],
       notIncluded: [
         'Seefracht und Versicherung – CFR / CIF bis zu Ihrem Hafen kalkulieren wir auf Anfrage',
@@ -943,15 +945,15 @@ export const de: SiteContent = {
       },
       {
         q: 'Wie legen Sie Ihre Preise fest?',
-        a: 'Container werden auf Basis des New Yorker „C“-Kontrakts plus eines am Vertragsdatum vereinbarten Differenzials kalkuliert, FOB Cartagena oder CIF Ihr Bestimmungshafen. Unser Online-Rechner zeigt einen unverbindlichen Richtpreis FOB Cartagena für einen 20\'-Container; da sich der Markt täglich bewegt, steht der feste Preis in einem datierten Angebotsblatt mit eigener Gültigkeit. Kurierpartien (10–60 kg Rohkaffee oder 10–50 kg Röstkaffee) werden pro Kilogramm berechnet, und Sie sehen unter https://www.entrecafescolombianos.coffee/de/versandrechner sofort eine Schätzung des Lieferpreises (DAP).',
+        a: 'Container werden auf Basis des New Yorker „C“-Kontrakts plus eines am Vertragsdatum vereinbarten Differenzials kalkuliert, FOB Cartagena (Atlantikrouten) oder FOB Buenaventura (Pazifikrouten) oder CIF Ihr Bestimmungshafen. Unser Online-Rechner zeigt einen unverbindlichen Richtpreis FOB Cartagena für einen 20\'-Container; da sich der Markt täglich bewegt, steht der feste Preis in einem datierten Angebotsblatt mit eigener Gültigkeit. Kurierpartien (10–60 kg Rohkaffee oder 10–50 kg Röstkaffee) werden pro Kilogramm berechnet, und Sie sehen unter https://www.entrecafescolombianos.coffee/de/versandrechner sofort eine Schätzung des Lieferpreises (DAP).',
       },
       {
         q: 'Mit welchen Incoterms arbeiten Sie?',
-        a: 'DAP Ihre Adresse für Kurierpartien (DHL Express, von Tür zu Tür), EXW und FCA Bogotá für Kurier- und Luftfracht auf Anfrage, FOB Cartagena oder Santa Marta für Seefracht sowie CFR oder CIF bis zu Ihrem Hafen, wenn wir Fracht und Versicherung übernehmen sollen.',
+        a: 'DAP Ihre Adresse für Kurierpartien (DHL Express, von Tür zu Tür), EXW und FCA Bogotá für Kurier- und Luftfracht auf Anfrage, FOB Cartagena (Atlantik) oder FOB Buenaventura (Pazifik) für Seefracht sowie CFR oder CIF bis zu Ihrem Hafen, wenn wir Fracht und Versicherung übernehmen sollen.',
       },
       {
         q: 'Von welchen Häfen aus und wohin versenden Sie?',
-        a: 'Wir verladen in Cartagena oder Santa Marta an der Karibikküste. Angebote haben wir bereits für Göteborg, Hamburg, Antwerpen, Rotterdam, Valencia, Kapstadt, Walvis Bay, Ashdod, Jebel Ali und die US-Ostküste erstellt; jeder Hafen mit einer Verbindung ab Cartagena kann angeboten werden.',
+        a: 'Wir verladen in Cartagena an der Karibik für Europa, den Nahen Osten, Afrika, die US-Ostküste und die Karibik und in Buenaventura am Pazifik für Asien, Japan, Australien und die Pazifikküste Amerikas. Angebote haben wir bereits für Göteborg, Hamburg, Antwerpen, Rotterdam, Valencia, Kapstadt, Walvis Bay, Ashdod, Jebel Ali und die US-Ostküste erstellt; jeder Hafen mit einer Verbindung ab Cartagena oder Buenaventura kann angeboten werden.',
       },
       {
         q: 'Wie lange dauert die Lieferung?',

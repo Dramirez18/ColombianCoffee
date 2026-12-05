@@ -4,6 +4,7 @@ import { Language, Tab } from '../types';
 import { t } from '../i18n';
 import { COMPANY } from '../constants';
 import Link from './Link';
+import { REVIEWS_PUBLISHED, REVIEWS_TEXT } from '../reviews';
 
 interface FooterProps {
   lang: Language;
@@ -20,6 +21,7 @@ export default function Footer({ lang, navigate }: FooterProps) {
     { key: 'shipping', label: t(lang, 'nav_shipping') },
     { key: 'faq', label: t(lang, 'nav_faq') },
     { key: 'about', label: t(lang, 'nav_about') },
+    ...(REVIEWS_PUBLISHED ? [{ key: 'reviews' as Tab, label: REVIEWS_TEXT[lang].nav }] : []),
     { key: 'contact', label: t(lang, 'nav_contact') },
     { key: 'privacy', label: t(lang, 'nav_privacy') },
   ];

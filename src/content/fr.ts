@@ -1,13 +1,15 @@
 import type { SiteContent } from '../content';
+import { REVIEWS_TEXT } from '../reviews';
 import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
 
 // French — full translation of the English content in src/content.ts (same shape, same order).
 export const fr: SiteContent = {
   meta: {
+    reviews: REVIEWS_TEXT.fr.meta,
     home: {
       title: 'Entre Cafés Colombianos | Exportateur de café vert colombien — Excelso EP, SCA 84+',
       description:
-        'Exportateur de café vert et torréfié colombien basé à Bogotá. Excelso EP crible 14+, SCA 84+ évalué par un Q-Grader, entièrement lavé, du Huila, du Cauca, du Valle del Cauca, du Nariño et du Quindío. Échantillons par DHL, palettes et conteneurs 20\' FOB Cartagena / CIF. Service en anglais et en espagnol.',
+        'Exportateur de café vert et torréfié colombien basé à Bogotá. Excelso EP crible 14+, SCA 84+ évalué par un Q-Grader, entièrement lavé, du Huila, du Cauca, du Valle del Cauca, du Nariño et du Quindío. Échantillons par DHL, palettes et conteneurs 20\' FOB Cartagena (routes atlantiques) ou Buenaventura (routes pacifiques) / CIF. Service en anglais et en espagnol.',
     },
     green: {
       title: 'Café vert colombien — Excelso EP, crible 14+, SCA 84+ | Entre Cafés Colombianos',
@@ -22,7 +24,7 @@ export const fr: SiteContent = {
     export: {
       title: 'Export et logistique — échantillons, palettes, conteneurs, Incoterms, EUDR | Entre Cafés Colombianos',
       description:
-        'Comment nous expédions le café colombien : DHL Express pour les échantillons et les lots jusqu’à 60 kg, palettes en fret aérien, conteneurs 20\' (275 × 70 kg) FOB Cartagena ou CIF. Documents, contrôle qualité FNC/Almacafé, droits de douane de l’UE et traçabilité EUDR expliqués.',
+        'Comment nous expédions le café colombien : DHL Express pour les échantillons et les lots jusqu’à 60 kg, palettes en fret aérien, conteneurs 20\' (275 × 70 kg) FOB Cartagena (Atlantique) ou Buenaventura (Pacifique), ou CIF. Documents, contrôle qualité FNC/Almacafé, droits de douane de l’UE et traçabilité EUDR expliqués.',
     },
     shipping: {
       title: 'Devis d’expédition — café colombien livré par DHL Express | Entre Cafés Colombianos',
@@ -60,7 +62,7 @@ export const fr: SiteContent = {
     badge: 'En direct de Colombie · Exportateur enregistré',
     title: 'Café vert colombien, exporté directement depuis l’origine',
     subtitle:
-      'Excelso EP, crible 14+, SCA 84+ évalué par un Q-Grader. Castillo, Colombia et Caturra entièrement lavés, du Huila, du Cauca, du Valle del Cauca, du Nariño et du Quindío. Échantillons par messagerie express, lots aériens jusqu’à 60 kg et conteneurs 20\' FOB Cartagena ou CIF votre port.',
+      'Excelso EP, crible 14+, SCA 84+ évalué par un Q-Grader. Castillo, Colombia et Caturra entièrement lavés, du Huila, du Cauca, du Valle del Cauca, du Nariño et du Quindío. Échantillons par messagerie express, lots aériens jusqu’à 60 kg et conteneurs 20\' FOB Cartagena ou Buenaventura, ou CIF votre port.',
     cta: 'Voir les spécifications du café vert',
   },
 
@@ -194,7 +196,7 @@ export const fr: SiteContent = {
     ],
     pricingTitle: 'Comment nous fixons nos prix',
     pricingText:
-      'Les affaires en conteneur sont cotées sur le contrat « C » de New York plus un différentiel convenu à la date du contrat, FOB Cartagena ou CIF votre port — comme se négocie le café colombien. Les lots express de 10 à 60 kg sont facturés au kilogramme, avec le fret sur une ligne distincte, et notre simulateur de devis d’expédition en ligne vous donne instantanément le prix livré. Pour un conteneur 20\', le simulateur donne un prix indicatif FOB Cartagena ; le marché évoluant chaque jour, le prix ferme figure dans une fiche d’offre datée.',
+      'Les affaires en conteneur sont cotées sur le contrat « C » de New York plus un différentiel convenu à la date du contrat, FOB Cartagena (routes atlantiques) ou FOB Buenaventura (routes pacifiques), ou CIF votre port — comme se négocie le café colombien. Les lots express de 10 à 60 kg sont facturés au kilogramme, avec le fret sur une ligne distincte, et notre simulateur de devis d’expédition en ligne vous donne instantanément le prix livré. Pour un conteneur 20\', le simulateur donne un prix indicatif FOB Cartagena ; le marché évoluant chaque jour, le prix ferme figure dans une fiche d’offre datée.',
   },
 
   products: {
@@ -312,7 +314,7 @@ export const fr: SiteContent = {
         id: 'green-commercial',
         name: 'Café vert commercial — Excelso / UGQ, SCA 80–83',
         description:
-          'Café vert colombien propre et sain pour les assemblages, la marque blanche et la torréfaction en volume. Préparation Excelso ou UGQ, crible 14+, entièrement lavé, humidité 10–12 %. Les conteneurs sont cotés sur le différentiel du marché, FOB Cartagena ou CIF ; lots express sur demande. Par voie maritime, d’un demi-conteneur (10 t, 143 sacs) à des conteneurs 20\' complets (275 sacs × 70 kg).',
+          'Café vert colombien propre et sain pour les assemblages, la marque blanche et la torréfaction en volume. Préparation Excelso ou UGQ, crible 14+, entièrement lavé, humidité 10–12 %. Les conteneurs sont cotés sur le différentiel du marché, FOB Cartagena ou Buenaventura (selon la route) ou CIF ; lots express sur demande. Par voie maritime, d’un demi-conteneur (10 t, 143 sacs) à des conteneurs 20\' complets (275 sacs × 70 kg).',
         origin: 'Assemblage départemental — Huila, Cauca, Valle del Cauca, Quindío',
         roastLevel: 'green',
         price: 0,
@@ -401,8 +403,8 @@ export const fr: SiteContent = {
       {
         title: 'Conditions et acheminement',
         rows: [
-          { label: 'Incoterms 2020', value: 'DAP votre adresse (lots express, DHL Express) · EXW / FCA Bogotá (express et aérien) · FOB Cartagena ou Santa Marta · CFR / CIF port de destination.' },
-          { label: 'Ports de chargement', value: 'Cartagena (Contecar) ou Santa Marta, sur la côte caraïbe — services directs vers l’Europe du Nord et la Méditerranée.' },
+          { label: 'Incoterms 2020', value: 'DAP votre adresse (lots express, DHL Express) · EXW / FCA Bogotá (express et aérien) · FOB Cartagena (Atlantique) ou FOB Buenaventura (Pacifique) · CFR / CIF port de destination.' },
+          { label: 'Ports de chargement', value: 'Cartagena (Contecar), sur la côte caraïbe, pour l’Europe, le Moyen-Orient, l’Afrique, la côte Est des États-Unis et les Caraïbes · Buenaventura, sur le Pacifique, pour l’Asie, le Japon, l’Australie et la côte pacifique des Amériques.' },
           { label: 'Destinations déjà cotées', value: 'Göteborg, Hambourg, Anvers, Rotterdam, Valence (Espagne), Le Cap, Walvis Bay, Ashdod, Jebel Ali et la côte Est des États-Unis, entre autres.' },
           { label: 'Transit', value: 'Express : 5–8 jours ouvrés. Fret maritime : 18–35 jours selon la route et les transbordements.' },
           { label: 'Délai', value: 'Lots express : 1–2 semaines après paiement. Conteneurs : généralement 4–6 semaines entre le contrat et le chargement (usinage, inspection Almacafé et réservation).' },
@@ -514,7 +516,7 @@ export const fr: SiteContent = {
         'Café vert en sacs d’exportation de 70 kg (sac intérieur hermétique sur demande)',
         'Dossier d’exportation colombien : contribution caféière FNC, certificat de qualité Almacafé, déclaration d’exportation en douane et certificat d’origine',
         'Transport terrestre jusqu’à Cartagena, empotage du conteneur, manutention portuaire et connaissement',
-        'FOB Cartagena (Incoterms 2020) : le café est livré à bord à Cartagena',
+        'FOB Cartagena (Incoterms 2020) : le café est livré à bord à Cartagena. L’Asie, l’Australie et les autres destinations du Pacifique sont cotées FOB Buenaventura sur demande',
       ],
       notIncluded: [
         'Fret maritime et assurance — nous cotons en CFR / CIF jusqu’à votre port sur demande',
@@ -943,15 +945,15 @@ export const fr: SiteContent = {
       },
       {
         q: 'Comment fixez-vous vos prix ?',
-        a: 'Les conteneurs sont cotés sur le contrat « C » de New York plus un différentiel convenu à la date du contrat, FOB Cartagena ou CIF votre port. Notre simulateur en ligne affiche un prix indicatif FOB Cartagena pour un conteneur 20\' ; le marché évoluant chaque jour, le prix ferme figure dans une fiche d’offre datée, avec sa propre durée de validité. Les lots express (10–60 kg de café vert ou 10–50 kg de café torréfié) sont facturés au kilogramme et vous obtenez une estimation instantanée du prix livré (DAP) sur https://www.entrecafescolombianos.coffee/fr/devis-expedition.',
+        a: 'Les conteneurs sont cotés sur le contrat « C » de New York plus un différentiel convenu à la date du contrat, FOB Cartagena (routes atlantiques) ou FOB Buenaventura (routes pacifiques), ou CIF votre port. Notre simulateur en ligne affiche un prix indicatif FOB Cartagena pour un conteneur 20\' ; le marché évoluant chaque jour, le prix ferme figure dans une fiche d’offre datée, avec sa propre durée de validité. Les lots express (10–60 kg de café vert ou 10–50 kg de café torréfié) sont facturés au kilogramme et vous obtenez une estimation instantanée du prix livré (DAP) sur https://www.entrecafescolombianos.coffee/fr/devis-expedition.',
       },
       {
         q: 'Avec quels Incoterms travaillez-vous ?',
-        a: 'DAP votre adresse pour les lots express (DHL Express, de porte à porte), EXW et FCA Bogotá pour l’express et l’aérien sur demande, FOB Cartagena ou Santa Marta pour le maritime, et CFR ou CIF jusqu’à votre port si vous souhaitez que nous prenions en charge le fret et l’assurance.',
+        a: 'DAP votre adresse pour les lots express (DHL Express, de porte à porte), EXW et FCA Bogotá pour l’express et l’aérien sur demande, FOB Cartagena (Atlantique) ou FOB Buenaventura (Pacifique) pour le maritime, et CFR ou CIF jusqu’à votre port si vous souhaitez que nous prenions en charge le fret et l’assurance.',
       },
       {
         q: 'Depuis quels ports et vers quels ports expédiez-vous ?',
-        a: 'Nous chargeons à Cartagena ou à Santa Marta, sur la côte caraïbe. Nous avons déjà coté Göteborg, Hambourg, Anvers, Rotterdam, Valence (Espagne), Le Cap, Walvis Bay, Ashdod, Jebel Ali et la côte Est des États-Unis ; tout port desservi depuis Cartagena peut être coté.',
+        a: 'Nous chargeons à Cartagena, sur la côte caraïbe, pour l’Europe, le Moyen-Orient, l’Afrique, la côte Est des États-Unis et les Caraïbes, et à Buenaventura, sur le Pacifique, pour l’Asie, le Japon, l’Australie et la côte pacifique des Amériques. Nous avons déjà coté Göteborg, Hambourg, Anvers, Rotterdam, Valence (Espagne), Le Cap, Walvis Bay, Ashdod, Jebel Ali et la côte Est des États-Unis ; tout port desservi depuis Cartagena ou Buenaventura peut être coté.',
       },
       {
         q: 'Quel est le délai de livraison ?',

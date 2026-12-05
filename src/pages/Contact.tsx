@@ -3,13 +3,14 @@ import { Language, Tab } from '../types';
 import { content } from '../content';
 import { COMPANY } from '../constants';
 import { PageHeader } from '../components/ui';
+import LeadForm from '../components/LeadForm';
 
 interface Props {
   lang: Language;
   navigate: (tab: Tab) => void;
 }
 
-export default function Contact({ lang }: Props) {
+export default function Contact({ lang, navigate }: Props) {
   const c = content(lang);
   const k = c.contact;
   const message = k.whatsappMessage;
@@ -18,6 +19,8 @@ export default function Contact({ lang }: Props) {
     <section className="py-20 lg:py-24">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <PageHeader title={k.title} lead={k.lead} />
+
+        <LeadForm lang={lang} navigate={navigate} />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
           <a

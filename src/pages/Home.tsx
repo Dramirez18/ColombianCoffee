@@ -1,6 +1,7 @@
-import { ShieldCheck, Sprout, FileCheck2, Award, Container, Scale } from 'lucide-react';
+import { ShieldCheck, Sprout, FileCheck2, Award, Container, Scale, ClipboardList } from 'lucide-react';
 import { Language, Product, Tab } from '../types';
 import { content } from '../content';
+import { LEAD_FORM_TEXT } from '../leadForm';
 import { COMPANY } from '../constants';
 import HeroCarousel from '../components/HeroCarousel';
 import RoastVideo from '../components/RoastVideo';
@@ -138,6 +139,17 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
           </span>
           <h2 className="text-3xl md:text-4xl font-display font-bold text-coffee-900 mb-4">{c.home.contact.title}</h2>
           <p className="text-coffee-600 mb-8 max-w-xl mx-auto">{c.home.contact.text}</p>
+          <div className="mb-4">
+            <Link
+              tab="contact"
+              lang={lang}
+              navigate={navigate}
+              className="inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-coffee-900 px-6 py-3 rounded-full text-sm font-semibold transition-colors shadow-md"
+            >
+              <ClipboardList className="w-4 h-4" />
+              {LEAD_FORM_TEXT[lang].homeCta}
+            </Link>
+          </div>
           <ContactButtons whatsappLabel={c.common.whatsapp} emailLabel={c.common.email} />
           <p className="text-xs text-coffee-400 mt-4">
             {COMPANY.contact.role} · {COMPANY.contact.languages} · {COMPANY.contact.timezone}

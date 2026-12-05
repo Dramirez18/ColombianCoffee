@@ -6,6 +6,7 @@ import { useAuth } from '../auth';
 import { t, LANGUAGE_NAMES, LANGUAGE_FLAGS } from '../i18n';
 import { COMPANY } from '../constants';
 import Link from './Link';
+import { REVIEWS_PUBLISHED, REVIEWS_TEXT } from '../reviews';
 
 interface NavbarProps {
   lang: Language;
@@ -32,6 +33,7 @@ export default function Navbar({ lang, setLang, activeTab, navigate }: NavbarPro
     { key: 'shipping', label: t(lang, 'nav_shipping') },
     { key: 'faq', label: t(lang, 'nav_faq') },
     { key: 'profiles', label: t(lang, 'nav_profiles') },
+    ...(REVIEWS_PUBLISHED ? [{ key: 'reviews' as Tab, label: REVIEWS_TEXT[lang].nav }] : []),
     { key: 'contact', label: t(lang, 'nav_contact') },
   ];
 
