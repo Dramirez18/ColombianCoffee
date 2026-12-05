@@ -67,6 +67,18 @@ function organization(lang: Language) {
   };
 }
 
+/** "Label: value · Label: value" for the facts of a coffee; empty values are skipped. */
+function facts(pairs: Array<[string, string | number | undefined]>): string {
+  return pairs
+    .filter(([, value]) => value !== undefined && value !== '')
+    .map(([label, value]) => `${label}: ${value}`)
+    .join(' · ');
+}
+
+// The coffees below are deliberately NOT schema.org "Product": Google only accepts a Product with `offers`,
+// `review` or `aggregateRating` (Search Console reports it as a critical error without them), and the site
+// publishes no fixed prices or reviews. They are plain "Thing" items; the facts that used to be
+// `additionalProperty` now travel in the description, so assistants and crawlers still read them.
 function productList(lang: Language) {
   const c = content(lang);
   return {
@@ -75,26 +87,21 @@ function productList(lang: Language) {
       '@type': 'ListItem',
       position: i + 1,
       item: {
-        '@type': 'Product',
+        '@type': 'Thing',
         name: p.name,
-        description: p.description,
+        description: `${p.description} ${facts([
+          ['Origin', p.origin],
+          ['Altitude', p.altitude],
+          ['Process', p.process],
+          ['Sizes', p.weight],
+        ])}.`,
         image: `${SITE_URL}${p.image}`,
-        brand: { '@type': 'Brand', name: COMPANY.name },
-        manufacturer: { '@id': `${SITE_URL}/#organization` },
-        category: p.roastLevel === 'green' ? 'Green coffee beans' : 'Roasted coffee',
-        countryOfOrigin: 'CO',
-        additionalProperty: [
-          { '@type': 'PropertyValue', name: 'Origin', value: p.origin },
-          { '@type': 'PropertyValue', name: 'Altitude', value: p.altitude },
-          { '@type': 'PropertyValue', name: 'Process', value: p.process },
-          { '@type': 'PropertyValue', name: 'Sizes', value: p.weight },
-        ],
       },
     })),
   };
 }
 
-/** The cup-profile page: each coffee as a Product with its cup score, origin, process and notes. */
+/** The cup-profile page: each coffee as a list item with its cup score, origin, process and notes. */
 function cupProfiles(lang: Language) {
   const c = content(lang);
   return {
@@ -104,22 +111,17 @@ function cupProfiles(lang: Language) {
       '@type': 'ListItem',
       position: i + 1,
       item: {
-        '@type': 'Product',
+        '@type': 'Thing',
         name: `${p.name} — ${p.grade}`,
-        description: p.summary,
-        brand: { '@type': 'Brand', name: COMPANY.name },
-        manufacturer: { '@id': `${SITE_URL}/#organization` },
-        category: 'Green coffee beans',
-        countryOfOrigin: 'CO',
-        url: `${absoluteUrl('profiles', lang)}#${p.id}`,
-        additionalProperty: [
+        description: `${p.summary} ${facts([
           // A lot without its own cupping sheet publishes no score or notes.
-          ...(p.score ? [{ '@type': 'PropertyValue', name: c.profiles.compareLabels.score, value: p.score }] : []),
-          { '@type': 'PropertyValue', name: c.profiles.compareLabels.origin, value: p.origin },
-          { '@type': 'PropertyValue', name: c.profiles.compareLabels.process, value: p.process },
-          { '@type': 'PropertyValue', name: c.profiles.compareLabels.acidity, value: p.acidity },
-          ...(p.notes.length ? [{ '@type': 'PropertyValue', name: 'Cup notes', value: p.notes.join(', ') }] : []),
-        ],
+          [c.profiles.compareLabels.score, p.score || undefined],
+          [c.profiles.compareLabels.origin, p.origin],
+          [c.profiles.compareLabels.process, p.process],
+          [c.profiles.compareLabels.acidity, p.acidity],
+          ['Cup notes', p.notes.length ? p.notes.join(', ') : undefined],
+        ])}.`,
+        url: `${absoluteUrl('profiles', lang)}#${p.id}`,
       },
     })),
   };
