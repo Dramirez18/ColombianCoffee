@@ -8,28 +8,31 @@ import type { PageMeta } from './content';
  * RULES (David, 5-Dec-2026):
  * - Only real reviews from real clients, in their own words. Never invent, merge or "improve" one;
  *   a translation is shown as a translation, with the original one click away.
+ * - The writer appears ONLY by initials (e.g. "R. M."): no full name, company or city.
+ * - The review tells how the service went, and the client rates three things from 1 to 5: service,
+ *   flavor and bean quality — the scores the client gave, never estimated or rounded up.
  * - Each review needs the client's written permission (date and channel go in `permission`).
- * - The repository is PUBLIC: add a client's name, company or city only once they agreed to be
- *   published. Until then nothing about them goes in this file.
- * - No star ratings and no Review/AggregateRating structured data: Google ignores reviews a business
- *   publishes about itself and may flag them.
+ * - No Review/AggregateRating structured data: Google ignores reviews a business publishes about
+ *   itself and may flag them. The scores are shown on the page only.
  *
  * The page, its menu entries and its URLs appear by themselves once REVIEWS has at least one entry.
  */
+export type Score = 1 | 2 | 3 | 4 | 5;
+
 export interface Review {
-  /** Anchor on the page, e.g. 'client-city'. */
+  /** Anchor on the page, e.g. 'review-1'. */
   id: string;
-  /** How the client wants to appear (full name or initials). */
-  name: string;
-  role?: string;
-  company?: string;
-  /** "City, Country" as the client wants it. */
-  location: string;
+  /** Initials of the writer only, e.g. "R. M.". */
+  initials: string;
+  /** Country only (optional), e.g. "Lithuania". */
+  country?: string;
   /** What they bought, in English (e.g. "Specialty green coffee · 60 kg by DHL"). */
   product: string;
   /** Month of the purchase or of the review, 'YYYY-MM'. */
   date: string;
-  /** Exact words of the client. */
+  /** Scores given by the client, 1–5. */
+  ratings: { service: Score; flavor: Score; quality: Score };
+  /** Exact words of the client about how the service went. */
   quote: string;
   /** Language of the original quote (ISO 639-1, e.g. 'en', 'es', 'ar', 'lt'). */
   quoteLang: string;
@@ -42,13 +45,13 @@ export interface Review {
 export const REVIEWS: Review[] = [
   // Template — copy, fill in with the client's real text and permission, and remove the comment marks:
   // {
-  //   id: 'client-city',
-  //   name: 'Client name as they want it shown',
-  //   company: 'Company (optional)',
-  //   location: 'City, Country',
+  //   id: 'review-1',
+  //   initials: 'A. B.',
+  //   country: 'Country (optional)',
   //   product: 'What they bought, in English',
   //   date: '2026-12',
-  //   quote: 'The exact words of the client.',
+  //   ratings: { service: 5, flavor: 5, quality: 5 },
+  //   quote: 'The exact words of the client about how the service went.',
   //   quoteLang: 'en',
   //   translations: { es: 'Traducción fiel al español.' },
   //   permission: '2026-12-05 · WhatsApp',
@@ -76,6 +79,7 @@ export interface ReviewsText {
   note: string;
   translated: string;
   showOriginal: string;
+  ratings: { service: string; flavor: string; quality: string; outOf: string };
   ctaTitle: string;
   ctaText: string;
   ctaButton: string;
@@ -87,10 +91,11 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     nav: 'Reviews',
     eyebrow: 'Client reviews',
     title: 'What our clients say',
-    lead: 'Words from importers, roasters and brands who have bought from us. Every review is real, published with the client’s permission and in their own words.',
+    lead: 'How importers, roasters and brands rate our service, the flavor and the quality of the beans. Every review is real, published with the client’s permission and signed with their initials.',
     note: 'Published with each client’s written permission. Original wording; translations are marked.',
     translated: 'Translated',
     showOriginal: 'See original',
+    ratings: { service: 'Service', flavor: 'Flavor', quality: 'Bean quality', outOf: 'out of 5' },
     ctaTitle: 'Want to be next?',
     ctaText: 'Tell us what you need and we will send price, samples and the shipping option for your country.',
     ctaButton: 'Request a quote',
@@ -104,10 +109,11 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     nav: 'Reseñas',
     eyebrow: 'Reseñas de clientes',
     title: 'Lo que dicen nuestros clientes',
-    lead: 'Palabras de importadores, tostadores y marcas que nos han comprado. Cada reseña es real, se publica con permiso del cliente y con sus propias palabras.',
+    lead: 'Cómo califican importadores, tostadores y marcas nuestro servicio, el sabor y la calidad del grano. Cada reseña es real, se publica con permiso del cliente y va firmada con sus iniciales.',
     note: 'Publicadas con el permiso por escrito de cada cliente. Texto original; las traducciones van marcadas.',
     translated: 'Traducido',
     showOriginal: 'Ver original',
+    ratings: { service: 'Servicio', flavor: 'Sabor', quality: 'Calidad del grano', outOf: 'de 5' },
     ctaTitle: '¿Quiere ser el próximo?',
     ctaText: 'Cuéntenos qué necesita y le enviamos precio, muestras y la opción de envío para su país.',
     ctaButton: 'Pedir cotización',
@@ -121,10 +127,11 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     nav: 'Klantervaringen',
     eyebrow: 'Ervaringen van klanten',
     title: 'Wat onze klanten zeggen',
-    lead: 'Woorden van importeurs, branders en merken die bij ons hebben gekocht. Elke ervaring is echt, gepubliceerd met toestemming van de klant en in zijn eigen woorden.',
+    lead: 'Hoe importeurs, branders en merken onze service, de smaak en de kwaliteit van de bonen beoordelen. Elke ervaring is echt, gepubliceerd met toestemming van de klant en ondertekend met initialen.',
     note: 'Gepubliceerd met schriftelijke toestemming van elke klant. Originele tekst; vertalingen zijn aangegeven.',
     translated: 'Vertaald',
     showOriginal: 'Origineel bekijken',
+    ratings: { service: 'Service', flavor: 'Smaak', quality: 'Kwaliteit van de bonen', outOf: 'van 5' },
     ctaTitle: 'Wilt u de volgende zijn?',
     ctaText: 'Vertel ons wat u nodig hebt en wij sturen prijs, monsters en de verzendoptie voor uw land.',
     ctaButton: 'Offerte aanvragen',
@@ -138,10 +145,11 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     nav: 'Kundenstimmen',
     eyebrow: 'Kundenstimmen',
     title: 'Was unsere Kunden sagen',
-    lead: 'Worte von Importeuren, Röstereien und Marken, die bei uns gekauft haben. Jede Bewertung ist echt und wird mit Erlaubnis des Kunden in seinen eigenen Worten veröffentlicht.',
+    lead: 'Wie Importeure, Röstereien und Marken unseren Service, den Geschmack und die Qualität der Bohnen bewerten. Jede Bewertung ist echt, mit Erlaubnis des Kunden veröffentlicht und mit seinen Initialen gezeichnet.',
     note: 'Mit schriftlicher Erlaubnis jedes Kunden veröffentlicht. Originalwortlaut; Übersetzungen sind gekennzeichnet.',
     translated: 'Übersetzt',
     showOriginal: 'Original anzeigen',
+    ratings: { service: 'Service', flavor: 'Geschmack', quality: 'Bohnenqualität', outOf: 'von 5' },
     ctaTitle: 'Möchten Sie der Nächste sein?',
     ctaText: 'Sagen Sie uns, was Sie brauchen, und wir senden Ihnen Preis, Muster und die Versandoption für Ihr Land.',
     ctaButton: 'Angebot anfragen',
@@ -155,10 +163,11 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     nav: 'Avis clients',
     eyebrow: 'Avis clients',
     title: 'Ce que disent nos clients',
-    lead: 'Les mots d’importateurs, de torréfacteurs et de marques qui nous ont acheté du café. Chaque avis est réel, publié avec l’autorisation du client et dans ses propres mots.',
+    lead: 'Comment importateurs, torréfacteurs et marques notent notre service, la saveur et la qualité du grain. Chaque avis est réel, publié avec l’autorisation du client et signé de ses initiales.',
     note: 'Publiés avec l’autorisation écrite de chaque client. Texte original ; les traductions sont signalées.',
     translated: 'Traduit',
     showOriginal: 'Voir l’original',
+    ratings: { service: 'Service', flavor: 'Saveur', quality: 'Qualité du grain', outOf: 'sur 5' },
     ctaTitle: 'Vous voulez être le prochain ?',
     ctaText: 'Dites-nous ce dont vous avez besoin et nous vous enverrons le prix, des échantillons et l’option d’expédition pour votre pays.',
     ctaButton: 'Demander un devis',
@@ -172,10 +181,11 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     nav: 'Kundomdömen',
     eyebrow: 'Kundomdömen',
     title: 'Vad våra kunder säger',
-    lead: 'Ord från importörer, rosterier och varumärken som har köpt av oss. Varje omdöme är äkta och publiceras med kundens tillstånd, med kundens egna ord.',
+    lead: 'Hur importörer, rosterier och varumärken betygsätter vår service, smaken och bönornas kvalitet. Varje omdöme är äkta, publiceras med kundens tillstånd och undertecknas med initialer.',
     note: 'Publicerade med varje kunds skriftliga tillstånd. Originaltext; översättningar är markerade.',
     translated: 'Översatt',
     showOriginal: 'Visa original',
+    ratings: { service: 'Service', flavor: 'Smak', quality: 'Bönkvalitet', outOf: 'av 5' },
     ctaTitle: 'Vill du bli nästa?',
     ctaText: 'Berätta vad du behöver så skickar vi pris, prover och fraktalternativet för ditt land.',
     ctaButton: 'Begär offert',
@@ -189,10 +199,11 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     nav: 'آراء العملاء',
     eyebrow: 'آراء العملاء',
     title: 'ماذا يقول عملاؤنا',
-    lead: 'كلمات من مستوردين ومحامص وعلامات تجارية اشترت منا. كل رأي حقيقي، يُنشر بإذن العميل وبكلماته الخاصة.',
+    lead: 'كيف يقيّم المستوردون والمحامص والعلامات التجارية خدمتنا ونكهة البن وجودة الحبوب. كل رأي حقيقي، يُنشر بإذن العميل ويُوقَّع بالأحرف الأولى من اسمه.',
     note: 'تُنشر بإذن كتابي من كل عميل. النص الأصلي؛ والترجمات مُشار إليها.',
     translated: 'مترجم',
     showOriginal: 'عرض النص الأصلي',
+    ratings: { service: 'الخدمة', flavor: 'النكهة', quality: 'جودة الحبوب', outOf: 'من 5' },
     ctaTitle: 'هل تريدون أن تكونوا التالين؟',
     ctaText: 'أخبرونا بما تحتاجون وسنرسل لكم السعر والعينات وخيار الشحن المناسب لبلدكم.',
     ctaButton: 'اطلبوا عرض سعر',

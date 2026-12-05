@@ -1,4 +1,4 @@
-import { Quote, MapPin, Coffee, ShieldCheck, ClipboardList } from 'lucide-react';
+import { Quote, MapPin, Coffee, ShieldCheck, ClipboardList, Star } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { PageHeader } from '../components/ui';
 import Link from '../components/Link';
@@ -14,6 +14,17 @@ const monthYear = (date: string) => {
   const [y, m] = date.split('-');
   return m ? `${m}/${y}` : y;
 };
+
+/** Five stars, the first `score` filled (decorative: the number next to it is the accessible value). */
+function Stars({ score }: { score: number }) {
+  return (
+    <span className="flex" aria-hidden="true">
+      {[1, 2, 3, 4, 5].map((i) => (
+        <Star key={i} className={`w-4 h-4 ${i <= score ? 'fill-gold-400 text-gold-400' : 'text-coffee-200'}`} />
+      ))}
+    </span>
+  );
+}
 
 function ReviewCard({ review, lang }: { review: Review; lang: Language }) {
   const t = REVIEWS_TEXT[lang];
@@ -35,16 +46,29 @@ function ReviewCard({ review, lang }: { review: Review; lang: Language }) {
           </p>
         </details>
       )}
+      <dl className="mt-5 space-y-1.5 text-sm">
+        {(['service', 'flavor', 'quality'] as const).map((key) => (
+          <div key={key} className="flex items-center justify-between gap-3">
+            <dt className="text-coffee-600">{t.ratings[key]}</dt>
+            <dd className="flex items-center gap-1.5">
+              <Stars score={review.ratings[key]} />
+              <span className="text-xs text-coffee-500" dir="ltr">
+                {review.ratings[key]} {t.ratings.outOf}
+              </span>
+            </dd>
+          </div>
+        ))}
+      </dl>
       <figcaption className="mt-5 pt-4 border-t border-coffee-100 text-sm">
-        <p className="font-semibold text-coffee-900">
-          {review.name}
-          {review.role && <span className="font-normal text-coffee-500"> · {review.role}</span>}
-        </p>
-        {review.company && <p className="text-coffee-600">{review.company}</p>}
+        <p className="font-semibold text-coffee-900">{review.initials}</p>
         <p className="flex items-center gap-1.5 text-coffee-500 mt-1">
-          <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-          <span>{review.location}</span>
-          <span aria-hidden="true">·</span>
+          {review.country && (
+            <>
+              <MapPin className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+              <span>{review.country}</span>
+              <span aria-hidden="true">·</span>
+            </>
+          )}
           <span dir="ltr">{monthYear(review.date)}</span>
         </p>
         <p className="flex items-center gap-1.5 text-coffee-500 mt-1">
