@@ -32,10 +32,26 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
-/* In-page anchors (cup profiles) glide instead of jumping, unless the visitor prefers reduced motion. */
+/* Cup profiles: score bars grow from the reading-start edge; blocks rise into view as they enter. */
+.score-bar { transform-origin: left; }
+[dir='rtl'] .score-bar { transform-origin: right; }
+.score-tail { background-image: linear-gradient(to right, var(--bar), transparent); }
+[dir='rtl'] .score-tail { background-image: linear-gradient(to left, var(--bar), transparent); }
+
+@keyframes score-grow { from { transform: scaleX(0); } }
+@keyframes rise-in { from { opacity: 0; transform: translateY(20px); } }
+
 @media (prefers-reduced-motion: no-preference) {
-  html {
-    scroll-behavior: smooth;
+  /* In-page anchors glide instead of jumping. */
+  html { scroll-behavior: smooth; }
+
+  /* Strong ease-out so the bars settle instead of drifting. */
+  .score-bar { animation: score-grow 600ms cubic-bezier(0.23, 1, 0.32, 1) both; }
+
+  /* Where the browser supports scroll timelines, the page below the fold animates as it is reached. */
+  @supports (animation-timeline: view()) {
+    .score-bar-scroll { animation: score-grow linear both; animation-timeline: view(); animation-range: entry 10% entry 80%; }
+    .reveal { animation: rise-in linear both; animation-timeline: view(); animation-range: entry 0% entry 30%; }
   }
 }
 
