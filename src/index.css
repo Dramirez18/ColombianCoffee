@@ -32,6 +32,13 @@ html {
   -webkit-text-size-adjust: 100%;
 }
 
+/* In-page anchors (cup profiles) glide instead of jumping, unless the visitor prefers reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 body {
   margin: 0;
   font-family: var(--font-body);
