@@ -25,3 +25,6 @@ dist-ssr
 
 # PRIVATE — tarifario DHL y parámetros del cotizador (en Vercel: variable PRICING_CONFIG)
 config/*.local.json
+
+# Taste Skill (reportes y capturas locales)
+.taste-skill/

@@ -1,6 +1,6 @@
 import type { SiteContent } from '../content';
 import { REVIEWS_TEXT } from '../reviews';
-import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
+import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './assets';
 
 // German — full translation of the English content in src/content.ts (same shape, same order).
 export const de: SiteContent = {
@@ -9,12 +9,12 @@ export const de: SiteContent = {
     home: {
       title: 'Entre Cafés Colombianos | Exporteur von kolumbianischem Rohkaffee – Excelso EP, SCA 84+',
       description:
-        'Exporteur von kolumbianischem Roh- und Röstkaffee in Bogotá. Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet, vollständig gewaschen, aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Muster per DHL, Paletten und 20\'-Container FOB Cartagena (Atlantikrouten) oder Buenaventura (Pazifikrouten) / CIF. Englisch und Spanisch.',
+        'Exporteur von kolumbianischem Roh- und Röstkaffee in Bogotá. Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet, vollständig gewaschen, aus Huila. Muster per DHL, Paletten und 20\'-Container FOB Cartagena (Atlantikrouten) oder Buenaventura (Pazifikrouten) / CIF. Englisch und Spanisch.',
     },
     green: {
       title: 'Kolumbianischer Rohkaffee – Excelso EP, Siebgröße 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Spezifikationen unseres kolumbianischen Rohkaffees: Excelso European Preparation, Siebgröße 14+, Castillo/Colombia/Caturra, vollständig gewaschen, 10–12 % Feuchtigkeit, 750–800 g/L, 70-kg-Säcke mit GrainPro-Innensack. Regionen: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Spezifikationen unseres kolumbianischen Rohkaffees: Excelso European Preparation, Siebgröße 14+, Castillo/Colombia/Caturra, vollständig gewaschen, 10–12 % Feuchtigkeit, 750–800 g/L, 70-kg-Säcke mit GrainPro-Innensack. Region: Huila.',
     },
     products: {
       title: 'Produkte – Kolumbianischer Rohkaffee, Röstkaffee und gemahlener Kaffee | Entre Cafés Colombianos',
@@ -34,7 +34,7 @@ export const de: SiteContent = {
     profiles: {
       title: 'Geschmacksprofile – Kolumbianischer Rohkaffee: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Geschmacksprofile der kolumbianischen Rohkaffees, die wir anbieten: Huila (Acevedo) 86+, Selecto 84+ aus Huila, Cauca, Valle del Cauca und Quindío, Tolima Castillo 84,75 und eine Partie aus Nariño mit 84,5. Aromanoten, Cupping-Scores, Herkunft und Aufbereitung.',
+        'Geschmacksprofile der kolumbianischen Rohkaffees, die wir anbieten: Huila (Acevedo) 86+, Selecto 84+ aus Huila, Tolima Castillo 84,75 und eine Partie aus Nariño mit 84,5. Aromanoten, Cupping-Scores, Herkunft und Aufbereitung.',
     },
     privacy: {
       title: 'Richtlinie zum Schutz personenbezogener Daten | Entre Cafés Colombianos',
@@ -62,7 +62,7 @@ export const de: SiteContent = {
     badge: 'Direkt aus Kolumbien · Registrierter Exporteur',
     title: 'Kolumbianischer Rohkaffee, direkt aus dem Ursprung exportiert',
     subtitle:
-      'Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet. Vollständig gewaschener Castillo, Colombia und Caturra aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Muster per Kurier, Luftfrachtpartien bis 60 kg und 20\'-Container FOB Cartagena oder Buenaventura oder CIF Ihr Bestimmungshafen.',
+      'Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet. Vollständig gewaschener Castillo, Colombia und Caturra aus Huila. Muster per Kurier, Luftfrachtpartien bis 60 kg und 20\'-Container FOB Cartagena oder Buenaventura oder CIF Ihr Bestimmungshafen.',
     cta: 'Rohkaffee-Spezifikationen ansehen',
   },
 
@@ -141,7 +141,7 @@ export const de: SiteContent = {
       { label: 'Dichte', value: '750–800 g/L.' },
       { label: 'Defekte', value: 'Spezialitätensortierung: höchstens 5 Volldefekte pro 350 g (SCA-Rohkaffeebewertung). Vorverschiffungsmuster und Typmusterfreigabe vor der Verladung.' },
       { label: 'Höhenlage', value: '1.500–1.900+ Meter über dem Meeresspiegel (je nach Partie).' },
-      { label: 'Ernte', value: 'Aktuelle Ernte. Haupternte September–Dezember; Zwischenernte (Mitaca) April–Juni. In Cauca liegt der Höhepunkt zwischen April und Juli.' },
+      { label: 'Ernte', value: 'Aktuelle Ernte. Haupternte September–Dezember; Zwischenernte (Mitaca) April–Juni.' },
       { label: 'Verpackung', value: '70-kg-Säcke aus Fique / Jute mit hermetischem Innensack (Typ GrainPro). 35-kg-Säcke und 1.000-kg-Big-Bags auf Anfrage. Muster 250 g – 1 kg, vakuumverpackt.' },
       { label: 'Sackmarkierung', value: 'Partienummer, Herkunft, Nettogewicht, Erntejahr und die ICO-Kennzeichnung auf jeden Sack schabloniert.' },
       { label: 'Haltbarkeit', value: '12 Monate ab Verschiffung im hermetischen Innensack, trocken und kühl gelagert.' },
@@ -297,8 +297,8 @@ export const de: SiteContent = {
         id: 'green-specialty',
         name: 'Spezialitäten-Rohkaffee – Excelso EP, SCA 84+',
         description:
-          'Ungerösteter kolumbianischer Arabica, Excelso European Preparation, Siebgröße 14+, vollständig gewaschen, 84+ SCA-Punkte, von einem Q-Grader bewertet. Castillo, Colombia und Caturra aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Feuchtigkeit 10–12 %, Dichte 750–800 g/L. 70-kg-Säcke mit GrainPro-Innensack. Muster 250 g – 1 kg; Luftfrachtpartien bis 60 kg; Container ab 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Ungerösteter kolumbianischer Arabica, Excelso European Preparation, Siebgröße 14+, vollständig gewaschen, 84+ SCA-Punkte, von einem Q-Grader bewertet. Castillo, Colombia und Caturra aus Huila. Feuchtigkeit 10–12 %, Dichte 750–800 g/L. 70-kg-Säcke mit GrainPro-Innensack. Muster 250 g – 1 kg; Luftfrachtpartien bis 60 kg; Container ab 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -312,20 +312,20 @@ export const de: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Rohkaffee in Handelsqualität – Excelso / UGQ, SCA 80–83',
+        name: 'Rohkaffee in Handelsqualität – Producto de Colombia',
         description:
-          'Sauberer, einwandfreier kolumbianischer Rohkaffee für Blends, Private Label und Röstungen in großen Mengen. Excelso- oder UGQ-Sortierung, Siebgröße 14+, vollständig gewaschen, Feuchtigkeit 10–12 %. Container werden auf Basis des Marktdifferenzials kalkuliert, FOB Cartagena oder Buenaventura (je nach Route) oder CIF; Kurierpartien auf Anfrage. Auf dem Seeweg vom halben Container (10 t, 143 Säcke) bis zu vollen 20\'-Containern (275 Säcke × 70 kg).',
-        origin: 'Mischung aus Departamentos – Huila, Cauca, Valle del Cauca, Quindío',
+          'Gewaschener kolumbianischer Arabica, überwiegend Castillo aus Huila und Tolima, exportiert unter der FNC-Referenz „Producto de Colombia“: der Exportkategorie für Rohkaffee außerhalb des Excelso-Standards. Die FNC zertifiziert diese Qualität nicht, daher geben wir keinen Cupping-Score an: Das technische Datenblatt jeder Partie (Feuchte, Siebgröße, Defekte, Geschmacksnoten) erhalten Sie vor dem Versand, und die Säcke tragen die Kennzeichnung „Producto de Colombia“ und die OIC-Partienummer. Feuchte 10–12 %, Säcke à 70 kg. Per Schiff ab einem halben Container (10 t, 143 Säcke) bis zum vollen 20\'-Container (275 Säcke × 70 kg), FOB Cartagena oder Buenaventura oder CIF; Kurierpartien auf Anfrage. Für Mischungen, Private Label und Röstung in großen Mengen.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Kurierpartien auf Anfrage · per Seefracht ab 10 t (halber 20\') · 19,25 t pro vollem 20\'-Container',
         active: true,
-        flavorNotes: ['Karamell', 'Schokolade', 'Milde Zitrusnoten'],
-        altitude: '1.300–1.900 m ü. M.',
-        process: 'Vollständig gewaschen',
+        flavorNotes: [],
+        altitude: 'Je nach Partie',
+        process: 'Gewaschen',
       },
       {
         id: 'green-producto-colombia',
@@ -536,8 +536,8 @@ export const de: SiteContent = {
     groups: { green: 'Rohkaffee', roasted: 'Röstkaffee' },
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Einfachste Exportqualität · unter Excelso · ohne Cupping-Score · Partiedatenblatt vor dem Versand', inText: 'Rohkaffee Producto de Colombia' },
-      'green-basic': { name: 'Rohkaffee Basis', detail: 'Nariño · Einstiegspartie · Cupping-Protokoll ausstehend · siehe Geschmacksprofil', inText: 'Rohkaffee Basis' },
-      'green-excelso': { name: 'Rohkaffee Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'Rohkaffee Excelso' },
+      'green-basic': { name: 'Rohkaffee Basis', detail: 'Huila · Konsumqualität · mehr Defekte, kolumbianischer Tassencharakter · ohne Cupping-Score · siehe Geschmacksprofil', inText: 'Rohkaffee Basis' },
+      'green-excelso': { name: 'Rohkaffee Excelso', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'Rohkaffee Excelso' },
       'green-supremo': { name: 'Rohkaffee Supremo', detail: 'Huila · Acevedo, 1.580 m ü. M. · gewaschen · SCA 86+', inText: 'Rohkaffee Supremo' },
       'roasted-castillo': { name: 'Röstkaffee Castillo', detail: 'Ganze Bohne · mittlere Röstung · 1-kg-Ventilbeutel, neutral', inText: 'Röstkaffee Castillo' },
       'roasted-bourbon': { name: 'Röstkaffee Bourbon', detail: 'Bourbon-Varietäten · ganze Bohne · 1-kg-Ventilbeutel, neutral', inText: 'Röstkaffee Bourbon' },
@@ -669,18 +669,18 @@ export const de: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Zuckerrohr', 'Panela', 'Mandarine', 'Orange', 'Cremiger Körper', 'Aromatisch', 'Floral'],
         summary:
           'Eine süße, aromatische Tasse: Zuckerrohr und Panela, Zitrussäure mit Noten von Mandarine oder Orange, cremiger Körper und florale Noten. Sauber, ausgewogen und lang anhaltend. Bewertet von einem Q-Grader.',
         facts: ['Rohkaffee · überwiegend Castillo', 'Bohnen über Siebgröße 14', 'Elektronische Defektsortierung'],
-        origin: 'Huila, Cauca, Valle del Cauca und Quindío',
+        origin: 'Huila',
         acidity: 'Zitrisch, mit Noten von Mandarine oder Orange',
         process: 'Gewaschen',
         specsTitle: 'Herkunft und Spezifikation',
         specs: [
-          { label: 'Herkunft', value: 'Huila, Cauca, Valle del Cauca und Quindío, je nach Ernte gemischt' },
+          { label: 'Herkunft', value: 'Huila' },
           { label: 'Varietät', value: 'Überwiegend Castillo' },
           { label: 'Lieferform', value: 'Rohkaffee (ungeröstet), 100 % Arabica' },
           { label: 'Bohnengröße', value: 'Über Siebgröße 14' },
@@ -764,20 +764,22 @@ export const de: SiteContent = {
       {
         id: 'basico',
         name: 'Basis',
-        grade: 'Einstiegspartie aus Nariño',
-        subtitle: 'Nariño · für Blends',
+        grade: 'Konsumqualität',
+        subtitle: 'Huila · für Blends und Volumen',
         notes: [],
         summary:
-          'Unser Einstiegs-Rohkaffee aus Nariño, kalkuliert für Blends und Volumen. Für diese Partie liegt noch kein eigenes Cupping-Protokoll vor; deshalb veröffentlichen wir weder Score noch Aromen, bis sie verkostet ist. Ein Muster gibt es auf Anfrage.',
-        facts: ['Rohkaffee · Nariño', 'Cupping-Protokoll ausstehend'],
-        origin: 'Nariño',
-        acidity: 'Verkostung ausstehend',
-        process: 'Noch zu bestätigen',
+          'Rohkaffee in Konsumqualität aus Huila. Er hat mehr Defekte als unsere Specialty-Partien, behält aber in der Tasse den Charakter kolumbianischen Kaffees. Kalkuliert für Blends, Volumenröstung und preisgetriebene Märkte. Einen Cupping-Score geben wir nicht an: Das technische Datenblatt der Partie (Feuchte, Defekte, Tassennotizen) erhalten Sie vor dem Versand, ein Muster gibt es auf Anfrage.',
+        facts: ['Rohkaffee · Huila', 'Producto de Colombia'],
+        origin: 'Huila',
+        acidity: 'Ohne Score',
+        process: 'Gewaschen',
         specsTitle: 'Herkunft und Aufbereitung',
         specs: [
-          { label: 'Departamento', value: 'Nariño' },
+          { label: 'Departamento', value: 'Huila' },
+          { label: 'Qualität', value: 'Konsumqualität · Producto de Colombia' },
+          { label: 'Aufbereitung', value: 'Gewaschen' },
           { label: 'Lieferform', value: 'Rohkaffee (ungeröstet)' },
-          { label: 'Cupping-Protokoll', value: 'Ausstehend' },
+          { label: 'Cupping-Score', value: 'Nicht angegeben · Partiedatenblatt vor dem Versand' },
         ],
         estimator: 'Rohkaffee Basis',
       },

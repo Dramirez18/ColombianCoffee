@@ -67,7 +67,7 @@ export default function About({ lang, navigate }: Props) {
           <p className="text-coffee-600 mb-6">{a.marketsText}</p>
           <div className="space-y-4">
             <div>
-              <p className="text-xs uppercase tracking-wider text-coffee-400 font-semibold mb-2">{a.shippedLabel}</p>
+              <p className="text-xs uppercase tracking-wider text-coffee-500 font-semibold mb-2">{a.shippedLabel}</p>
               <div className="flex flex-wrap gap-2">
                 {a.shipped.map((m) => (
                   <span key={m} className="bg-gold-500/15 text-coffee-900 rounded-lg px-3 py-1.5 text-sm font-medium">{m}</span>
@@ -75,7 +75,7 @@ export default function About({ lang, navigate }: Props) {
               </div>
             </div>
             <div>
-              <p className="text-xs uppercase tracking-wider text-coffee-400 font-semibold mb-2">{a.quotingLabel}</p>
+              <p className="text-xs uppercase tracking-wider text-coffee-500 font-semibold mb-2">{a.quotingLabel}</p>
               <div className="flex flex-wrap gap-2">
                 {a.quoting.map((m) => (
                   <span key={m} className="bg-coffee-50 text-coffee-700 rounded-lg px-3 py-1.5 text-sm font-medium">{m}</span>

@@ -1,6 +1,6 @@
 import type { SiteContent } from '../content';
 import { REVIEWS_TEXT } from '../reviews';
-import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
+import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './assets';
 
 // Swedish — full translation of the English content in src/content.ts (same shape, same order).
 export const sv: SiteContent = {
@@ -9,12 +9,12 @@ export const sv: SiteContent = {
     home: {
       title: 'Entre Cafés Colombianos | Colombiansk exportör av råkaffe — Excelso EP, SCA 84+',
       description:
-        'Exportör av colombianskt råkaffe och rostat kaffe i Bogotá. Excelso EP screen 14+, SCA 84+ cuppat av Q-Grader, helt tvättat, från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Prover med DHL, pallar och 20\'-containrar FOB Cartagena (Atlantrutter) eller Buenaventura (Stillahavsrutter) / CIF. Engelska och spanska.',
+        'Exportör av colombianskt råkaffe och rostat kaffe i Bogotá. Excelso EP screen 14+, SCA 84+ cuppat av Q-Grader, helt tvättat, från Huila. Prover med DHL, pallar och 20\'-containrar FOB Cartagena (Atlantrutter) eller Buenaventura (Stillahavsrutter) / CIF. Engelska och spanska.',
     },
     green: {
       title: 'Colombianskt råkaffe — Excelso EP, screen 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Specifikationer för vårt colombianska råkaffe: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, helt tvättat, 10–12 % fukthalt, 750–800 g/L, 70 kg-säckar med GrainPro-innerpåse. Regioner: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Specifikationer för vårt colombianska råkaffe: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, helt tvättat, 10–12 % fukthalt, 750–800 g/L, 70 kg-säckar med GrainPro-innerpåse. Region: Huila.',
     },
     products: {
       title: 'Produkter — colombianskt råkaffe, rostat och malet kaffe | Entre Cafés Colombianos',
@@ -34,7 +34,7 @@ export const sv: SiteContent = {
     profiles: {
       title: 'Smakprofiler — colombianskt råkaffe: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Smakprofiler för det colombianska råkaffe vi erbjuder: Huila (Acevedo) 86+, Selecto 84+ från Huila, Cauca, Valle del Cauca och Quindío, Tolima Castillo 84,75 och ett parti från Nariño på 84,5. Smaknoter, cuppingpoäng, ursprung och process.',
+        'Smakprofiler för det colombianska råkaffe vi erbjuder: Huila (Acevedo) 86+, Selecto 84+ från Huila, Tolima Castillo 84,75 och ett parti från Nariño på 84,5. Smaknoter, cuppingpoäng, ursprung och process.',
     },
     privacy: {
       title: 'Policy för skydd av personuppgifter | Entre Cafés Colombianos',
@@ -62,7 +62,7 @@ export const sv: SiteContent = {
     badge: 'Direkt från Colombia · Registrerad exportör',
     title: 'Colombianskt råkaffe, exporterat direkt från ursprunget',
     subtitle:
-      'Excelso EP, screen 14+, SCA 84+ cuppat av Q-Grader. Helt tvättad Castillo, Colombia och Caturra från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Prover med kurir, flygpartier upp till 60 kg och 20\'-containrar FOB Cartagena eller Buenaventura, eller CIF till din hamn.',
+      'Excelso EP, screen 14+, SCA 84+ cuppat av Q-Grader. Helt tvättad Castillo, Colombia och Caturra från Huila. Prover med kurir, flygpartier upp till 60 kg och 20\'-containrar FOB Cartagena eller Buenaventura, eller CIF till din hamn.',
     cta: 'Se specifikationerna för råkaffe',
   },
 
@@ -141,7 +141,7 @@ export const sv: SiteContent = {
       { label: 'Densitet', value: '750–800 g/L.' },
       { label: 'Defekter', value: 'Specialkaffeberedning: högst 5 fulla defekter per 350 g (SCA:s gradering av råkaffe). Förskeppningsprov och typgodkännande före lastning.' },
       { label: 'Höjd', value: '1 500–1 900+ meter över havet (beroende på parti).' },
-      { label: 'Skörd', value: 'Aktuell skörd. Huvudskörd september–december; sekundär skörd (mitaca) april–juni. Cauca har sin topp april–juli.' },
+      { label: 'Skörd', value: 'Aktuell skörd. Huvudskörd september–december; sekundär skörd (mitaca) april–juni.' },
       { label: 'Förpackning', value: '70 kg-säckar av fique/jute med hermetisk innerpåse av GrainPro-typ. 35 kg-säckar och storsäckar (big bags) på 1 000 kg på begäran. Prover på 250 g – 1 kg vakuumförpackade.' },
       { label: 'Säckmärkning', value: 'Partinummer, ursprung, nettovikt, skördeår och ICO-märkningen schablonmålade på varje säck.' },
       { label: 'Hållbarhet', value: '12 månader från avskeppning i hermetisk innerpåse, vid torr och sval förvaring.' },
@@ -297,8 +297,8 @@ export const sv: SiteContent = {
         id: 'green-specialty',
         name: 'Råkaffe av specialkvalitet — Excelso EP, SCA 84+',
         description:
-          'Orostad colombiansk arabica, Excelso European Preparation, screen 14+, helt tvättad, 84+ SCA-poäng cuppat av Q-Grader. Castillo, Colombia och Caturra från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Fukthalt 10–12 %, densitet 750–800 g/L. 70 kg-säckar med GrainPro-innerpåse. Prover 250 g – 1 kg; flygpartier upp till 60 kg; containrar från 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Orostad colombiansk arabica, Excelso European Preparation, screen 14+, helt tvättad, 84+ SCA-poäng cuppat av Q-Grader. Castillo, Colombia och Caturra från Huila. Fukthalt 10–12 %, densitet 750–800 g/L. 70 kg-säckar med GrainPro-innerpåse. Prover 250 g – 1 kg; flygpartier upp till 60 kg; containrar från 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -312,20 +312,20 @@ export const sv: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Råkaffe av kommersiell kvalitet — Excelso / UGQ, SCA 80–83',
+        name: 'Råkaffe av kommersiell kvalitet — Producto de Colombia',
         description:
-          'Rent och sunt colombianskt råkaffe för blandningar, private label och volymrostning. Excelso- eller UGQ-beredning, screen 14+, helt tvättat, fukthalt 10–12 %. Containrar prissätts mot marknadens differential, FOB Cartagena eller Buenaventura (beroende på rutt) eller CIF; kurirpartier på begäran. Sjöledes från en halv container (10 t, 143 säckar) till hela 20\'-containrar (275 säckar × 70 kg).',
-        origin: 'Departementsblandning — Huila, Cauca, Valle del Cauca, Quindío',
+          'Tvättad colombiansk arabica, mest Castillo från Huila och Tolima, exporterad under FNC-referensen ”Producto de Colombia”: exportkategorin för råkaffe utanför Excelso-standarden. FNC certifierar inte denna kvalitet, så vi anger ingen cuppingpoäng: varje partis tekniska blad (fukt, siktstorlek, defekter, smaknoter) skickas till er före avsändning, och säckarna märks ”Producto de Colombia” med OIC-partinummer. Fukt 10–12 %, säckar om 70 kg. Sjövägen från en halv container (10 t, 143 säckar) till fulla 20\'-containrar (275 säckar × 70 kg), FOB Cartagena eller Buenaventura eller CIF; kurirpartier på begäran. För blandningar, private label och volymrostning.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Kurirpartier på begäran · sjöledes från 10 t (halv 20\') · 19,25 t per hel 20\'-container',
         active: true,
-        flavorNotes: ['Karamell', 'Choklad', 'Mild citrus'],
-        altitude: '1 300–1 900 m ö.h.',
-        process: 'Helt tvättad',
+        flavorNotes: [],
+        altitude: 'Varierar per parti',
+        process: 'Tvättad',
       },
       {
         id: 'green-producto-colombia',
@@ -536,8 +536,8 @@ export const sv: SiteContent = {
     groups: { green: 'Råkaffe', roasted: 'Rostat kaffe' },
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Enklaste exportkvalitet · under Excelso · utan cuppingpoäng · partiblad före avsändning', inText: 'råkaffe Producto de Colombia' },
-      'green-basic': { name: 'Råkaffe Bas', detail: 'Nariño · instegsparti · cuppingprotokoll kommer · se smakprofilen', inText: 'råkaffe Bas' },
-      'green-excelso': { name: 'Råkaffe Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'råkaffe Excelso' },
+      'green-basic': { name: 'Råkaffe Bas', detail: 'Huila · konsumtionskvalitet · fler defekter, colombiansk koppkaraktär · utan cuppingpoäng · se smakprofilen', inText: 'råkaffe Bas' },
+      'green-excelso': { name: 'Råkaffe Excelso', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'råkaffe Excelso' },
       'green-supremo': { name: 'Råkaffe Supremo', detail: 'Huila · Acevedo, 1 580 m ö.h. · tvättat · SCA 86+', inText: 'råkaffe Supremo' },
       'roasted-castillo': { name: 'Rostat kaffe Castillo', detail: 'Hela bönor · medelrostat · 1 kg-påsar med ventil, omärkta', inText: 'rostat kaffe Castillo' },
       'roasted-bourbon': { name: 'Rostat kaffe Bourbon', detail: 'Bourbon-varieteter · hela bönor · 1 kg-påsar med ventil, omärkta', inText: 'rostat kaffe Bourbon' },
@@ -669,18 +669,18 @@ export const sv: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Sockerrör', 'Panela', 'Mandarin', 'Apelsin', 'Krämig kropp', 'Aromatisk', 'Blommig'],
         summary:
           'En söt, aromatisk kopp: sockerrör och panela, citrussyrlighet med toner av mandarin eller apelsin, krämig kropp och blommiga toner. Ren, balanserad och med lång eftersmak. Bedömd av en Q-Grader.',
         facts: ['Råkaffe · huvudsakligen Castillo', 'Bönor över screen 14', 'Elektronisk sortering av defekter'],
-        origin: 'Huila, Cauca, Valle del Cauca och Quindío',
+        origin: 'Huila',
         acidity: 'Citrus, med toner av mandarin eller apelsin',
         process: 'Tvättad',
         specsTitle: 'Ursprung och specifikation',
         specs: [
-          { label: 'Ursprung', value: 'Huila, Cauca, Valle del Cauca och Quindío, blandat efter skörd' },
+          { label: 'Ursprung', value: 'Huila' },
           { label: 'Varietet', value: 'Huvudsakligen Castillo' },
           { label: 'Leveransform', value: 'Råkaffe (orostat), 100 % arabica' },
           { label: 'Bönstorlek', value: 'Över screen 14' },
@@ -764,20 +764,22 @@ export const sv: SiteContent = {
       {
         id: 'basico',
         name: 'Bas',
-        grade: 'Instegsparti från Nariño',
-        subtitle: 'Nariño · för blandningar',
+        grade: 'Konsumtionskvalitet',
+        subtitle: 'Huila · för blandningar och volym',
         notes: [],
         summary:
-          'Vårt instegsråkaffe från Nariño, prissatt för blandningar och volym. Partiet har ännu inget eget cuppingprotokoll, så vi publicerar varken poäng eller smaknoter förrän det är cuppat. Prov finns på begäran.',
-        facts: ['Råkaffe · Nariño', 'Cuppingprotokoll kommer'],
-        origin: 'Nariño',
-        acidity: 'Cupping återstår',
-        process: 'Bekräftas senare',
+          'Råkaffe i konsumtionskvalitet från Huila. Det har fler defekter än våra specialpartier men behåller det colombianska kaffets karaktär i koppen. Prissatt för blandningar, volymrostning och marknader som köper på pris. Vi anger ingen cuppingpoäng: partiets tekniska blad (fukt, defekter, smaknoter) skickas före leverans, och prov finns på begäran.',
+        facts: ['Råkaffe · Huila', 'Producto de Colombia'],
+        origin: 'Huila',
+        acidity: 'Utan poäng',
+        process: 'Tvättat',
         specsTitle: 'Ursprung och process',
         specs: [
-          { label: 'Departement', value: 'Nariño' },
+          { label: 'Departement', value: 'Huila' },
+          { label: 'Kvalitet', value: 'Konsumtionskvalitet · Producto de Colombia' },
+          { label: 'Process', value: 'Tvättat' },
           { label: 'Leveransform', value: 'Råkaffe (orostat)' },
-          { label: 'Cuppingprotokoll', value: 'Kommer' },
+          { label: 'Cuppingpoäng', value: 'Anges inte · partiblad före leverans' },
         ],
         estimator: 'Råkaffe Bas',
       },

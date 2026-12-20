@@ -2,7 +2,7 @@ import { Language, Product } from './types';
 import { PublicTab } from './router';
 import type { LotTab } from './lots';
 import type { ContainerProductGroup, ContainerProductId, ShippingProductGroup, ShippingProductId } from './shipping';
-import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './content/assets';
+import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './content/assets';
 import { nl } from './content/nl';
 import { de } from './content/de';
 import { fr } from './content/fr';
@@ -372,12 +372,12 @@ const en: SiteContent = {
     home: {
       title: 'Entre Cafés Colombianos | Colombian Green Coffee Exporter — Excelso EP, SCA 84+',
       description:
-        'Colombian green and roasted coffee exporter in Bogotá. Excelso EP screen 14+, SCA 84+ cupped by Q-Grader, fully washed, from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Samples by DHL, pallets and 20\' containers FOB Cartagena (Atlantic routes) or Buenaventura (Pacific routes) / CIF. English & Spanish.',
+        'Colombian green and roasted coffee exporter in Bogotá. Excelso EP screen 14+, SCA 84+ cupped by Q-Grader, fully washed, from Huila. Samples by DHL, pallets and 20\' containers FOB Cartagena (Atlantic routes) or Buenaventura (Pacific routes) / CIF. English & Spanish.',
     },
     green: {
       title: 'Colombian Green Coffee — Excelso EP, Screen 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Specifications of our Colombian green coffee: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, fully washed, 10–12% moisture, 750–800 g/L, 70 kg bags with GrainPro liner. Regions: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Specifications of our Colombian green coffee: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, fully washed, 10–12% moisture, 750–800 g/L, 70 kg bags with GrainPro liner. Region: Huila.',
     },
     products: {
       title: 'Products — Green, Roasted & Ground Colombian Coffee | Entre Cafés Colombianos',
@@ -397,7 +397,7 @@ const en: SiteContent = {
     profiles: {
       title: 'Cup Profiles — Colombian Green Coffee: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Cup profiles of the Colombian green coffees we offer: Huila (Acevedo) 86+, Selecto 84+ from Huila, Cauca, Valle del Cauca and Quindío, Tolima Castillo 84.75 and a Nariño lot at 84.5. Flavour notes, cupping scores, origin and process.',
+        'Cup profiles of the Colombian green coffees we offer: Huila (Acevedo) 86+, Selecto 84+ from Huila, Tolima Castillo 84.75 and a Nariño lot at 84.5. Flavour notes, cupping scores, origin and process.',
     },
     privacy: {
       title: 'Personal Data Protection Policy | Entre Cafés Colombianos',
@@ -425,7 +425,7 @@ const en: SiteContent = {
     badge: 'Direct from Colombia · Registered exporter',
     title: 'Colombian green coffee, exported directly from origin',
     subtitle:
-      'Excelso EP, screen 14+, SCA 84+ cupped by Q-Grader. Fully washed Castillo, Colombia and Caturra from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Samples by courier, air lots up to 60 kg, and 20\' containers FOB Cartagena or Buenaventura, or CIF your port.',
+      'Excelso EP, screen 14+, SCA 84+ cupped by Q-Grader. Fully washed Castillo, Colombia and Caturra from Huila. Samples by courier, air lots up to 60 kg, and 20\' containers FOB Cartagena or Buenaventura, or CIF your port.',
     cta: 'See green coffee specs',
   },
 
@@ -504,7 +504,7 @@ const en: SiteContent = {
       { label: 'Density', value: '750–800 g/L.' },
       { label: 'Defects', value: 'Specialty preparation: maximum 5 full defects per 350 g (SCA green grading). Pre-shipment sample and type approval before loading.' },
       { label: 'Altitude', value: '1,500–1,900+ metres above sea level (lot-dependent).' },
-      { label: 'Crop', value: 'Current crop. Main harvest September–December; secondary (mitaca) April–June. Cauca peaks April–July.' },
+      { label: 'Crop', value: 'Current crop. Main harvest September–December; secondary (mitaca) April–June.' },
       { label: 'Packaging', value: '70 kg fique / jute bags with GrainPro-type hermetic liner. 35 kg bags and 1,000 kg big bags on request. Samples 250 g – 1 kg vacuum-sealed.' },
       { label: 'Bag marking', value: 'Lot number, origin, net weight, crop year and the ICO marks stencilled on every bag.' },
       { label: 'Shelf life', value: '12 months from shipment in hermetic liner, stored dry and cool.' },
@@ -660,8 +660,8 @@ const en: SiteContent = {
         id: 'green-specialty',
         name: 'Specialty green coffee — Excelso EP, SCA 84+',
         description:
-          'Unroasted Colombian Arabica, Excelso European Preparation, screen 14+, fully washed, 84+ SCA points cupped by Q-Grader. Castillo, Colombia and Caturra from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Moisture 10–12%, density 750–800 g/L. 70 kg bags with GrainPro liner. Samples 250 g – 1 kg; air lots up to 60 kg; containers from 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Unroasted Colombian Arabica, Excelso European Preparation, screen 14+, fully washed, 84+ SCA points cupped by Q-Grader. Castillo, Colombia and Caturra from Huila. Moisture 10–12%, density 750–800 g/L. 70 kg bags with GrainPro liner. Samples 250 g – 1 kg; air lots up to 60 kg; containers from 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -675,20 +675,20 @@ const en: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Commercial green coffee — Excelso / UGQ, SCA 80–83',
+        name: 'Commercial green coffee — Producto de Colombia',
         description:
-          'Clean, sound Colombian green coffee for blends, private label and volume roasting. Excelso or UGQ preparation, screen 14+, fully washed, moisture 10–12%. Containers are priced against the market differential, FOB Cartagena or Buenaventura (depending on the route) or CIF; courier lots on request. By sea, from a half container (10 t, 143 bags) to full 20\' containers (275 bags × 70 kg).',
-        origin: 'Departmental blend — Huila, Cauca, Valle del Cauca, Quindío',
+          'Washed Colombian Arabica, mostly Castillo from Huila and Tolima, exported under the FNC reference "Producto de Colombia": the export category for green coffee outside the Excelso standard. The FNC does not certify this grade, so no cup score is claimed: the technical sheet of each lot (moisture, screen, defects, cup notes) reaches you before shipment, and the bags carry the "Producto de Colombia" mark and the OIC lot number. Moisture 10–12%, 70 kg bags. By sea from a half container (10 t, 143 bags) to full 20\' containers (275 bags × 70 kg), FOB Cartagena or Buenaventura or CIF; courier lots on request. For blends, private label and volume roasting.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Courier lots on request · by sea from 10 t (half 20\') · 19.25 t per full 20\' container',
         active: true,
-        flavorNotes: ['Caramel', 'Chocolate', 'Mild citrus'],
-        altitude: '1,300–1,900 masl',
-        process: 'Fully washed',
+        flavorNotes: [],
+        altitude: 'Varies by lot',
+        process: 'Washed',
       },
       {
         id: 'green-producto-colombia',
@@ -899,8 +899,8 @@ const en: SiteContent = {
     groups: { green: 'Green coffee', roasted: 'Roasted coffee' },
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Most basic export grade · below Excelso · no cup score · lot sheet before shipment', inText: 'Producto de Colombia green coffee' },
-      'green-basic': { name: 'Basic green coffee', detail: 'Nariño · entry-level lot · cupping sheet pending · see its cup profile', inText: 'basic green coffee' },
-      'green-excelso': { name: 'Excelso green coffee', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'Excelso green coffee' },
+      'green-basic': { name: 'Basic green coffee', detail: 'Huila · consumption grade · more defects, Colombian cup character · no cup score · see its cup profile', inText: 'basic green coffee' },
+      'green-excelso': { name: 'Excelso green coffee', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'Excelso green coffee' },
       'green-supremo': { name: 'Supremo green coffee', detail: 'Huila · Acevedo, 1,580 masl · washed · SCA 86+', inText: 'Supremo green coffee' },
       'roasted-castillo': { name: 'Castillo roasted coffee', detail: 'Whole bean · medium roast · 1 kg valve bags, unbranded', inText: 'Castillo roasted coffee' },
       'roasted-bourbon': { name: 'Bourbon roasted coffee', detail: 'Bourbon varieties · whole bean · 1 kg valve bags, unbranded', inText: 'Bourbon roasted coffee' },
@@ -1032,18 +1032,18 @@ const en: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Sugarcane', 'Panela', 'Mandarin', 'Orange', 'Creamy body', 'Aromatic', 'Floral'],
         summary:
           'A sweet, aromatic cup: sugarcane and panela, citrus acidity with mandarin or orange notes, creamy body and floral notes. Clean, balanced and long-lasting. Scored by a Q-Grader cupper.',
         facts: ['Green coffee · mainly Castillo', 'Beans above screen 14', 'Electronic defect sorting'],
-        origin: 'Huila, Cauca, Valle del Cauca and Quindío',
+        origin: 'Huila',
         acidity: 'Citrus, with mandarin or orange notes',
         process: 'Washed',
         specsTitle: 'Origin and specification',
         specs: [
-          { label: 'Origin', value: 'Huila, Cauca, Valle del Cauca and Quindío, blended according to the harvest' },
+          { label: 'Origin', value: 'Huila' },
           { label: 'Variety', value: 'Mainly Castillo' },
           { label: 'Presentation', value: 'Green coffee (unroasted), 100% Arabica' },
           { label: 'Bean size', value: 'Above screen 14' },
@@ -1127,20 +1127,22 @@ const en: SiteContent = {
       {
         id: 'basico',
         name: 'Basic',
-        grade: 'Entry-level Nariño lot',
-        subtitle: 'Nariño · for blends',
+        grade: 'Consumption grade',
+        subtitle: 'Huila · for blends and volume',
         notes: [],
         summary:
-          'Our entry-level green coffee from Nariño, priced for blends and volume. This lot does not have its own cupping sheet yet, so we publish no score or tasting notes until it has been cupped; a sample is available on request.',
-        facts: ['Green coffee · Nariño', 'Cupping sheet pending'],
-        origin: 'Nariño',
-        acidity: 'Pending cupping',
-        process: 'To be confirmed',
+          'Consumption-grade green coffee from Huila. It carries more defects than our specialty lots, but keeps the character of Colombian coffee in the cup. Priced for blends, volume roasting and price-driven markets. No cup score is claimed: the technical sheet of the lot (moisture, defects, cup notes) is sent before shipment, and a sample is available on request.',
+        facts: ['Green coffee · Huila', 'Producto de Colombia'],
+        origin: 'Huila',
+        acidity: 'Not rated',
+        process: 'Washed',
         specsTitle: 'Origin and process',
         specs: [
-          { label: 'Department', value: 'Nariño' },
+          { label: 'Department', value: 'Huila' },
+          { label: 'Grade', value: 'Consumption grade · Producto de Colombia' },
+          { label: 'Process', value: 'Washed' },
           { label: 'Presentation', value: 'Green coffee (unroasted)' },
-          { label: 'Cupping sheet', value: 'Pending' },
+          { label: 'Cup score', value: 'Not claimed · lot sheet before shipment' },
         ],
         estimator: 'Basic green coffee',
       },
@@ -1439,7 +1441,7 @@ const es: SiteContent = {
     green: {
       title: 'Café verde colombiano — Excelso EP, malla 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Especificaciones de nuestro café verde: Excelso preparación europea, malla 14+, Castillo/Colombia/Caturra, lavado, humedad 10–12 %, 750–800 g/L, sacos de 70 kg con GrainPro. Regiones: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Especificaciones de nuestro café verde: Excelso preparación europea, malla 14+, Castillo/Colombia/Caturra, lavado, humedad 10–12 %, 750–800 g/L, sacos de 70 kg con GrainPro. Región: Huila.',
     },
     products: {
       title: 'Café colombiano al por mayor: verde, tostado y marca propia | Entre Cafés Colombianos',
@@ -1459,7 +1461,7 @@ const es: SiteContent = {
     profiles: {
       title: 'Perfiles de taza — Café verde colombiano: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Perfiles de taza de los cafés verdes colombianos que ofrecemos: Huila (Acevedo) 86+, Selecto 84+ de Huila, Cauca, Valle del Cauca y Quindío, Tolima Castillo 84,75 y un lote de Nariño de 84,5. Notas en taza, puntaje de cata, origen y proceso.',
+        'Perfiles de taza de los cafés verdes colombianos que ofrecemos: Huila (Acevedo) 86+, Selecto 84+ de Huila, Tolima Castillo 84,75 y un lote de Nariño de 84,5. Notas en taza, puntaje de cata, origen y proceso.',
     },
     privacy: {
       title: 'Política de tratamiento de datos personales | Entre Cafés Colombianos',
@@ -1487,7 +1489,7 @@ const es: SiteContent = {
     badge: 'Directo de Colombia · Exportador registrado',
     title: 'Café verde colombiano, exportado directamente desde el origen',
     subtitle:
-      'Excelso EP, malla 14+, SCA 84+ catado por Q-Grader. Castillo, Colombia y Caturra lavados de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Muestras por courier, lotes aéreos hasta 60 kg y contenedores de 20\' FOB Cartagena o Buenaventura, o CIF en su puerto.',
+      'Excelso EP, malla 14+, SCA 84+ catado por Q-Grader. Castillo, Colombia y Caturra lavados de Huila. Muestras por courier, lotes aéreos hasta 60 kg y contenedores de 20\' FOB Cartagena o Buenaventura, o CIF en su puerto.',
     cta: 'Ver especificaciones del verde',
   },
 
@@ -1566,7 +1568,7 @@ const es: SiteContent = {
       { label: 'Densidad', value: '750–800 g/L.' },
       { label: 'Defectos', value: 'Preparación de especialidad: máximo 5 defectos plenos por 350 g (clasificación SCA de verde). Muestra de pre-embarque y aprobación de tipo antes del cargue.' },
       { label: 'Altura', value: '1.500–1.900+ metros sobre el nivel del mar (según lote).' },
-      { label: 'Cosecha', value: 'Cosecha vigente. Principal septiembre–diciembre; mitaca abril–junio. Cauca tiene su pico en abril–julio.' },
+      { label: 'Cosecha', value: 'Cosecha vigente. Principal septiembre–diciembre; mitaca abril–junio.' },
       { label: 'Empaque', value: 'Sacos de fique / yute de 70 kg con bolsa hermética tipo GrainPro. Sacos de 35 kg y big bags de 1.000 kg bajo pedido. Muestras de 250 g – 1 kg al vacío.' },
       { label: 'Marcación', value: 'Número de lote, origen, peso neto, año de cosecha y marcas OIC estarcidos en cada saco.' },
       { label: 'Vida útil', value: '12 meses desde el embarque en bolsa hermética, almacenado seco y fresco.' },
@@ -1722,8 +1724,8 @@ const es: SiteContent = {
         id: 'green-specialty',
         name: 'Café verde de especialidad — Excelso EP, SCA 84+',
         description:
-          'Arábica colombiano sin tostar, Excelso preparación europea, malla 14+, lavado, 84+ puntos SCA catados por Q-Grader. Castillo, Colombia y Caturra de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Humedad 10–12 %, densidad 750–800 g/L. Sacos de 70 kg con GrainPro. Muestras de 250 g – 1 kg; lotes aéreos hasta 60 kg; contenedores desde 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Arábica colombiano sin tostar, Excelso preparación europea, malla 14+, lavado, 84+ puntos SCA catados por Q-Grader. Castillo, Colombia y Caturra de Huila. Humedad 10–12 %, densidad 750–800 g/L. Sacos de 70 kg con GrainPro. Muestras de 250 g – 1 kg; lotes aéreos hasta 60 kg; contenedores desde 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -1737,19 +1739,19 @@ const es: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Café verde comercial — Excelso / UGQ, SCA 80–83',
+        name: 'Café verde comercial — Producto de Colombia',
         description:
-          'Café verde colombiano limpio y sano para mezclas, marca propia y tostión en volumen. Preparación Excelso o UGQ, malla 14+, lavado, humedad 10–12 %. Los contenedores se cotizan sobre el diferencial de mercado, FOB Cartagena o Buenaventura (según la ruta) o CIF; lotes courier bajo solicitud. Por mar, desde medio contenedor (10 t, 143 sacos) hasta contenedores de 20\' completos (275 sacos × 70 kg).',
-        origin: 'Mezcla departamental — Huila, Cauca, Valle del Cauca, Quindío',
+          'Arábica colombiano lavado, en su mayoría Castillo de Huila y Tolima, exportado bajo la referencia «Producto de Colombia» de la FNC: la categoría de exportación para el café verde fuera del estándar Excelso. La FNC no certifica esta calidad, por eso no declaramos puntaje de taza: la ficha técnica de cada lote (humedad, malla, defectos, notas de taza) se envía antes del despacho, y los sacos llevan la marcación «Producto de Colombia» y el número de lote OIC. Humedad 10–12 %, sacos de 70 kg. Por mar desde medio contenedor (10 t, 143 sacos) hasta contenedores de 20\' completos (275 sacos × 70 kg), FOB Cartagena o Buenaventura o CIF; lotes courier bajo solicitud. Para mezclas, marca propia y tostión en volumen.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Lotes courier bajo solicitud · por mar desde 10 t (medio 20\') · 19,25 t por contenedor de 20\' completo',
         active: true,
-        flavorNotes: ['Caramelo', 'Chocolate', 'Cítrico suave'],
-        altitude: '1.300–1.900 msnm',
+        flavorNotes: [],
+        altitude: 'Según el lote',
         process: 'Lavado',
       },
       {
@@ -1961,8 +1963,8 @@ const es: SiteContent = {
     groups: { green: 'Café verde', roasted: 'Café tostado' },
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Calidad de exportación más básica · por debajo del Excelso · sin puntaje de taza · ficha del lote antes del despacho', inText: 'café verde Producto de Colombia' },
-      'green-basic': { name: 'Café verde básico', detail: 'Nariño · lote básico · hoja de cata pendiente · vea su perfil de taza', inText: 'café verde básico' },
-      'green-excelso': { name: 'Café verde Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'café verde Excelso' },
+      'green-basic': { name: 'Café verde básico', detail: 'Huila · café de consumo · más defectos, sabor de taza colombiano · sin puntaje de taza · vea su perfil de taza', inText: 'café verde básico' },
+      'green-excelso': { name: 'Café verde Excelso', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'café verde Excelso' },
       'green-supremo': { name: 'Café verde Supremo', detail: 'Huila · Acevedo, 1.580 msnm · lavado · SCA 86+', inText: 'café verde Supremo' },
       'roasted-castillo': { name: 'Café tostado Castillo', detail: 'En grano · tostión media · bolsas de 1 kg con válvula, sin marca', inText: 'café tostado Castillo' },
       'roasted-bourbon': { name: 'Café tostado Bourbon', detail: 'Variedades Bourbon · en grano · bolsas de 1 kg con válvula, sin marca', inText: 'café tostado Bourbon' },
@@ -2094,18 +2096,18 @@ const es: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Caña de azúcar', 'Panela', 'Mandarina', 'Naranja', 'Cuerpo cremoso', 'Aromático', 'Floral'],
         summary:
           'Una taza dulce y aromática: caña de azúcar y panela, acidez cítrica con matices de mandarina o naranja, cuerpo cremoso y notas florales. Limpia, balanceada y de alta persistencia. Evaluada por catador Q-Grader.',
         facts: ['Café verde · principalmente Castillo', 'Grano superior a malla 14', 'Selección electrónica de defectos'],
-        origin: 'Huila, Cauca, Valle del Cauca y Quindío',
+        origin: 'Huila',
         acidity: 'Cítrica, con matices de mandarina o naranja',
         process: 'Lavado',
         specsTitle: 'Origen y especificación',
         specs: [
-          { label: 'Origen', value: 'Huila, Cauca, Valle del Cauca y Quindío, en blends según la cosecha' },
+          { label: 'Origen', value: 'Huila' },
           { label: 'Variedad', value: 'Principalmente Castillo' },
           { label: 'Presentación', value: 'Café verde en almendra, 100 % arábica' },
           { label: 'Tamaño de grano', value: 'Superior a malla 14' },
@@ -2189,20 +2191,22 @@ const es: SiteContent = {
       {
         id: 'basico',
         name: 'Básico',
-        grade: 'Lote básico de Nariño',
-        subtitle: 'Nariño · para mezclas',
+        grade: 'Café de consumo',
+        subtitle: 'Huila · para mezclas y volumen',
         notes: [],
         summary:
-          'Nuestro café verde básico de Nariño, con precio pensado para mezclas y volumen. Este lote todavía no tiene hoja de cata propia, así que no publicamos puntaje ni notas en taza hasta catarlo; hay muestra disponible bajo solicitud.',
-        facts: ['Café verde · Nariño', 'Hoja de cata pendiente'],
-        origin: 'Nariño',
-        acidity: 'Pendiente de cata',
-        process: 'Por confirmar',
+          'Café verde de consumo del Huila. Tiene más defectos que nuestros lotes especiales, pero conserva en taza el sabor del café de Colombia. Con precio pensado para mezclas, tostión por volumen y mercados que compran por precio. No declaramos puntaje de taza: la ficha técnica del lote (humedad, defectos, notas de taza) llega antes del despacho y hay muestra disponible bajo solicitud.',
+        facts: ['Café verde · Huila', 'Producto de Colombia'],
+        origin: 'Huila',
+        acidity: 'Sin puntaje',
+        process: 'Lavado',
         specsTitle: 'Origen y proceso',
         specs: [
-          { label: 'Departamento', value: 'Nariño' },
+          { label: 'Departamento', value: 'Huila' },
+          { label: 'Calidad', value: 'Café de consumo · Producto de Colombia' },
+          { label: 'Proceso', value: 'Lavado' },
           { label: 'Presentación', value: 'Café verde (sin tostar)' },
-          { label: 'Hoja de cata', value: 'Pendiente' },
+          { label: 'Puntaje de taza', value: 'No declarado · ficha del lote antes del despacho' },
         ],
         estimator: 'Café verde básico',
       },

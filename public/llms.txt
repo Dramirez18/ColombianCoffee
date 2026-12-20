@@ -25,7 +25,7 @@
 ## Current cup profiles (8 November 2026, green coffee)
 - Huila (Acevedo, 1,580 masl), Supremo, SCA 86+: citrus, panela, floral, aromatic; washed,
   48 h fermentation in the cherry and 48 h after pulping, dried 10–12 days.
-- Selecto (Huila, Cauca, Valle del Cauca, Quindío blend), Excelso EP, SCA 84+ by Q-Grader:
+- Selecto (Huila), Excelso EP, SCA 84+ by Q-Grader:
   sugarcane, panela, mandarin, orange, creamy body, floral; mainly Castillo, screen 14+.
 - Tolima (Valle de San Juan), washed Castillo, UGQ export grade, cup score 84.75 (cupping
   sheet of 9 Jun 2026): fruity, sugarcane, caramel, chocolate, liquorice, citrus aftertaste;
@@ -33,13 +33,13 @@
 - Nariño (1,650–1,800 masl), Castillo, Colombia and Caturra, washed, cup score 84.5 (cupping
   sheet of 10 Sep 2026): mandarin, rose honey, jasmine, red fruits, figs, lemongrass,
   green-grape acidity, caramel finish.
-- Basic (Nariño), entry-level lot for blends: cupping sheet pending, no score published yet.
+- Basic (Huila), consumption-grade green coffee for blends and volume: more defects than the specialty lots, Colombian cup character, no cup score claimed.
 - Full profiles: https://www.entrecafescolombianos.coffee/cup-profiles
 
 ## Where the coffee comes from
 Huila (reference profile), Cauca, Valle del Cauca, Nariño, Quindío; also Tolima, Risaralda
 (Pereira) and the Sierra Nevada de Santa Marta (seasonal). Altitude 1,500–1,900+ masl.
-Main harvest September–December, secondary (mitaca) April–June; Cauca peaks April–July.
+Main harvest September–December, secondary (mitaca) April–June.
 
 ## Shipment sizes and logistics
 - Samples: 250 g – 1 kg per profile by DHL Express. Samples are charged: a small per-kilogram price

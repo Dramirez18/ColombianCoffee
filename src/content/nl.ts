@@ -1,6 +1,6 @@
 import type { SiteContent } from '../content';
 import { REVIEWS_TEXT } from '../reviews';
-import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
+import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './assets';
 
 // Dutch — full translation of the English content in src/content.ts (same shape, same order).
 export const nl: SiteContent = {
@@ -9,12 +9,12 @@ export const nl: SiteContent = {
     home: {
       title: 'Entre Cafés Colombianos | Exporteur van Colombiaanse groene koffie — Excelso EP, SCA 84+',
       description:
-        'Exporteur van Colombiaanse groene en gebrande koffie in Bogotá. Excelso EP screen 14+, SCA 84+ gecupt door een Q-Grader, volledig gewassen, uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Monsters via DHL, pallets en 20\'-containers FOB Cartagena (Atlantische routes) of Buenaventura (Pacifische routes) / CIF. Engels en Spaans.',
+        'Exporteur van Colombiaanse groene en gebrande koffie in Bogotá. Excelso EP screen 14+, SCA 84+ gecupt door een Q-Grader, volledig gewassen, uit Huila. Monsters via DHL, pallets en 20\'-containers FOB Cartagena (Atlantische routes) of Buenaventura (Pacifische routes) / CIF. Engels en Spaans.',
     },
     green: {
       title: 'Colombiaanse groene koffie — Excelso EP, screen 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Specificaties van onze Colombiaanse groene koffie: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, volledig gewassen, 10–12% vocht, 750–800 g/L, zakken van 70 kg met GrainPro-binnenzak. Regio’s: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Specificaties van onze Colombiaanse groene koffie: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, volledig gewassen, 10–12% vocht, 750–800 g/L, zakken van 70 kg met GrainPro-binnenzak. Regio: Huila.',
     },
     products: {
       title: 'Producten — groene, gebrande en gemalen Colombiaanse koffie | Entre Cafés Colombianos',
@@ -34,7 +34,7 @@ export const nl: SiteContent = {
     profiles: {
       title: 'Smaakprofielen — Colombiaanse groene koffie: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Smaakprofielen van de Colombiaanse groene koffies die wij aanbieden: Huila (Acevedo) 86+, Selecto 84+ uit Huila, Cauca, Valle del Cauca en Quindío, Tolima Castillo 84,75 en een partij uit Nariño met 84,5. Smaaknoten, cuppingscores, herkomst en proces.',
+        'Smaakprofielen van de Colombiaanse groene koffies die wij aanbieden: Huila (Acevedo) 86+, Selecto 84+ uit Huila, Tolima Castillo 84,75 en een partij uit Nariño met 84,5. Smaaknoten, cuppingscores, herkomst en proces.',
     },
     privacy: {
       title: 'Beleid voor de bescherming van persoonsgegevens | Entre Cafés Colombianos',
@@ -62,7 +62,7 @@ export const nl: SiteContent = {
     badge: 'Rechtstreeks uit Colombia · Geregistreerde exporteur',
     title: 'Colombiaanse groene koffie, rechtstreeks geëxporteerd vanuit de oorsprong',
     subtitle:
-      'Excelso EP, screen 14+, SCA 84+ gecupt door een Q-Grader. Volledig gewassen Castillo, Colombia en Caturra uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Monsters per koerier, partijen per luchtvracht tot 60 kg en 20\'-containers FOB Cartagena of Buenaventura, of CIF uw haven.',
+      'Excelso EP, screen 14+, SCA 84+ gecupt door een Q-Grader. Volledig gewassen Castillo, Colombia en Caturra uit Huila. Monsters per koerier, partijen per luchtvracht tot 60 kg en 20\'-containers FOB Cartagena of Buenaventura, of CIF uw haven.',
     cta: 'Bekijk de specificaties van de groene koffie',
   },
 
@@ -141,7 +141,7 @@ export const nl: SiteContent = {
       { label: 'Dichtheid', value: '750–800 g/L.' },
       { label: 'Defecten', value: 'Specialty bereiding: maximaal 5 volledige defecten per 350 g (SCA-beoordeling van groene koffie). Pre-shipmentmonster en typegoedkeuring vóór het laden.' },
       { label: 'Hoogte', value: '1.500–1.900+ meter boven zeeniveau (afhankelijk van de partij).' },
-      { label: 'Oogst', value: 'Lopende oogst. Hoofdoogst september–december; tussenoogst (mitaca) april–juni. In Cauca ligt de piek in april–juli.' },
+      { label: 'Oogst', value: 'Lopende oogst. Hoofdoogst september–december; tussenoogst (mitaca) april–juni.' },
       { label: 'Verpakking', value: 'Zakken van 70 kg van fique / jute met hermetische binnenzak van het type GrainPro. Zakken van 35 kg en big bags van 1.000 kg op aanvraag. Monsters van 250 g – 1 kg, vacuümverpakt.' },
       { label: 'Zakmarkering', value: 'Partijnummer, herkomst, nettogewicht, oogstjaar en de ICO-markeringen op elke zak gestencild.' },
       { label: 'Houdbaarheid', value: '12 maanden vanaf verscheping in hermetische binnenzak, droog en koel opgeslagen.' },
@@ -297,8 +297,8 @@ export const nl: SiteContent = {
         id: 'green-specialty',
         name: 'Specialty groene koffie — Excelso EP, SCA 84+',
         description:
-          'Ongebrande Colombiaanse arabica, Excelso European Preparation, screen 14+, volledig gewassen, 84+ SCA-punten gecupt door een Q-Grader. Castillo, Colombia en Caturra uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Vochtgehalte 10–12%, dichtheid 750–800 g/L. Zakken van 70 kg met GrainPro-binnenzak. Monsters van 250 g – 1 kg; partijen per luchtvracht tot 60 kg; containers vanaf 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Ongebrande Colombiaanse arabica, Excelso European Preparation, screen 14+, volledig gewassen, 84+ SCA-punten gecupt door een Q-Grader. Castillo, Colombia en Caturra uit Huila. Vochtgehalte 10–12%, dichtheid 750–800 g/L. Zakken van 70 kg met GrainPro-binnenzak. Monsters van 250 g – 1 kg; partijen per luchtvracht tot 60 kg; containers vanaf 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -312,20 +312,20 @@ export const nl: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Commerciële groene koffie — Excelso / UGQ, SCA 80–83',
+        name: 'Commerciële groene koffie — Producto de Colombia',
         description:
-          'Schone, gezonde Colombiaanse groene koffie voor blends, private label en branden op volume. Excelso- of UGQ-bereiding, screen 14+, volledig gewassen, vochtgehalte 10–12%. Containers worden geprijsd op basis van het marktdifferentieel, FOB Cartagena of Buenaventura (afhankelijk van de route) of CIF; koerierspartijen op aanvraag. Over zee vanaf een halve container (10 t, 143 zakken) tot volle 20\'-containers (275 zakken × 70 kg).',
-        origin: 'Departementsblend — Huila, Cauca, Valle del Cauca, Quindío',
+          'Gewassen Colombiaanse arabica, vooral Castillo uit Huila en Tolima, geëxporteerd onder de FNC-referentie "Producto de Colombia": de exportcategorie voor groene koffie buiten de Excelso-standaard. De FNC certificeert deze kwaliteit niet, dus claimen we geen cupscore: het technische blad van elke partij (vocht, zeefmaat, defecten, smaaknotities) ontvangt u vóór verzending, en de zakken dragen de markering "Producto de Colombia" en het OIC-partijnummer. Vocht 10–12%, zakken van 70 kg. Over zee vanaf een halve container (10 t, 143 zakken) tot volle 20\'-containers (275 zakken × 70 kg), FOB Cartagena of Buenaventura of CIF; koerierspartijen op aanvraag. Voor blends, private label en branden op volume.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Koerierspartijen op aanvraag · over zee vanaf 10 t (halve 20\') · 19,25 t per volle 20\'-container',
         active: true,
-        flavorNotes: ['Karamel', 'Chocolade', 'Milde citrus'],
-        altitude: '1.300–1.900 m boven zeeniveau',
-        process: 'Volledig gewassen',
+        flavorNotes: [],
+        altitude: 'Verschilt per partij',
+        process: 'Gewassen',
       },
       {
         id: 'green-producto-colombia',
@@ -536,8 +536,8 @@ export const nl: SiteContent = {
     groups: { green: 'Groene koffie', roasted: 'Gebrande koffie' },
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Meest eenvoudige exportkwaliteit · onder Excelso · zonder cupscore · partijblad vóór verzending', inText: 'groene koffie Producto de Colombia' },
-      'green-basic': { name: 'Groene koffie Basis', detail: 'Nariño · instappartij · cuppingformulier volgt · zie het smaakprofiel', inText: 'groene koffie Basis' },
-      'green-excelso': { name: 'Groene koffie Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'groene koffie Excelso' },
+      'green-basic': { name: 'Groene koffie Basis', detail: 'Huila · consumptiekwaliteit · meer defecten, Colombiaans kopkarakter · zonder cupscore · zie het smaakprofiel', inText: 'groene koffie Basis' },
+      'green-excelso': { name: 'Groene koffie Excelso', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'groene koffie Excelso' },
       'green-supremo': { name: 'Groene koffie Supremo', detail: 'Huila · Acevedo, 1.580 m boven zeeniveau · gewassen · SCA 86+', inText: 'groene koffie Supremo' },
       'roasted-castillo': { name: 'Gebrande koffie Castillo', detail: 'Hele bonen · medium branding · zakken van 1 kg met ventiel, zonder merk', inText: 'gebrande koffie Castillo' },
       'roasted-bourbon': { name: 'Gebrande koffie Bourbon', detail: 'Bourbon-variëteiten · hele bonen · zakken van 1 kg met ventiel, zonder merk', inText: 'gebrande koffie Bourbon' },
@@ -669,18 +669,18 @@ export const nl: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Suikerriet', 'Panela', 'Mandarijn', 'Sinaasappel', 'Romige body', 'Aromatisch', 'Bloemig'],
         summary:
           'Een zoete, aromatische kop: suikerriet en panela, citrusachtige aciditeit met tonen van mandarijn of sinaasappel, romige body en bloemige tonen. Schoon, gebalanceerd en lang aanhoudend. Beoordeeld door een Q-Grader.',
         facts: ['Groene koffie · voornamelijk Castillo', 'Bonen boven screen 14', 'Elektronische sortering op defecten'],
-        origin: 'Huila, Cauca, Valle del Cauca en Quindío',
+        origin: 'Huila',
         acidity: 'Citrus, met tonen van mandarijn of sinaasappel',
         process: 'Gewassen',
         specsTitle: 'Herkomst en specificatie',
         specs: [
-          { label: 'Herkomst', value: 'Huila, Cauca, Valle del Cauca en Quindío, samengesteld naargelang de oogst' },
+          { label: 'Herkomst', value: 'Huila' },
           { label: 'Variëteit', value: 'Voornamelijk Castillo' },
           { label: 'Productvorm', value: 'Groene koffie (ongebrand), 100% arabica' },
           { label: 'Boongrootte', value: 'Boven screen 14' },
@@ -764,20 +764,22 @@ export const nl: SiteContent = {
       {
         id: 'basico',
         name: 'Basis',
-        grade: 'Instappartij uit Nariño',
-        subtitle: 'Nariño · voor blends',
+        grade: 'Consumptiekwaliteit',
+        subtitle: 'Huila · voor blends en volume',
         notes: [],
         summary:
-          'Onze instapkoffie uit Nariño, geprijsd voor blends en volume. Deze partij heeft nog geen eigen cuppingformulier; daarom publiceren we geen score of smaaknotities tot ze gecupt is. Een monster is op aanvraag beschikbaar.',
-        facts: ['Groene koffie · Nariño', 'Cuppingformulier volgt'],
-        origin: 'Nariño',
-        acidity: 'Nog te cuppen',
-        process: 'Nog te bevestigen',
+          'Groene koffie in consumptiekwaliteit uit Huila. Ze heeft meer defecten dan onze specialty-partijen, maar behoudt in de kop het karakter van Colombiaanse koffie. Geprijsd voor blends, volumebranding en markten die op prijs kopen. We claimen geen cupscore: het technische blad van de partij (vocht, defecten, cupnotities) ontvangt u vóór verscheping, en een monster is op aanvraag beschikbaar.',
+        facts: ['Groene koffie · Huila', 'Producto de Colombia'],
+        origin: 'Huila',
+        acidity: 'Zonder score',
+        process: 'Gewassen',
         specsTitle: 'Herkomst en proces',
         specs: [
-          { label: 'Departement', value: 'Nariño' },
+          { label: 'Departement', value: 'Huila' },
+          { label: 'Kwaliteit', value: 'Consumptiekwaliteit · Producto de Colombia' },
+          { label: 'Proces', value: 'Gewassen' },
           { label: 'Productvorm', value: 'Groene koffie (ongebrand)' },
-          { label: 'Cuppingformulier', value: 'Volgt' },
+          { label: 'Cupscore', value: 'Niet geclaimd · partijblad vóór verscheping' },
         ],
         estimator: 'Groene koffie Basis',
       },

@@ -55,11 +55,11 @@ export default function Navbar({ lang, setLang, activeTab, navigate }: NavbarPro
         <div className="flex items-center justify-between h-16 gap-4">
           {/* Logo */}
           <Link tab="home" lang={lang} navigate={navigate} className="flex items-center gap-3 group shrink-0" ariaLabel={COMPANY.name}>
-            <img src="/logo-entre.webp" alt="Entre Cafés Colombianos" width={56} height={56} fetchPriority="high" className="w-12 h-12 sm:w-14 sm:h-14 object-contain rounded-full bg-cream/95 p-0.5 shadow-md group-hover:shadow-lg group-hover:scale-105 transition-all" />
+            <img src="/logo-entre.webp" alt="Entre Cafés Colombianos" width={56} height={56} fetchPriority="high" className="w-12 h-12 sm:w-14 sm:h-14 object-contain rounded-full bg-cream/95 p-0.5 shadow-md group-hover:shadow-lg motion-safe:group-hover:scale-105 transition-[box-shadow,transform]" />
             <span className="flex flex-col leading-none">
               <span className="text-[10px] uppercase tracking-[0.25em] text-gold-300 font-medium">Entre Cafés</span>
               <span className="text-base font-display font-bold text-gold-400 -mt-0.5">Colombianos</span>
-              <span className="text-[9px] uppercase tracking-[0.2em] text-coffee-200 font-medium -mt-0.5">Green Coffee Exporters</span>
+              <span className="max-[359px]:hidden text-[9px] uppercase tracking-[0.2em] text-coffee-200 font-medium -mt-0.5">Green Coffee Exporters</span>
             </span>
           </Link>
 

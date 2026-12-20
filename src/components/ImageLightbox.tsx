@@ -73,7 +73,7 @@ export default function ImageLightbox({ src, alt, caption, onClose, previewLabel
             zoomed ? 'cursor-zoom-out' : 'cursor-zoom-in'
           }`}
           onClick={() => setZoomed((z) => !z)}
-          style={{ maxHeight: 'calc(100vh - 6rem)' }}
+          style={{ maxHeight: 'calc(100dvh - 6rem)' }}
         >
           <img
             src={src}
@@ -83,7 +83,7 @@ export default function ImageLightbox({ src, alt, caption, onClose, previewLabel
             }`}
             style={{
               maxWidth: zoomed ? 'none' : '100%',
-              maxHeight: zoomed ? 'none' : 'calc(100vh - 6rem)',
+              maxHeight: zoomed ? 'none' : 'calc(100dvh - 6rem)',
               objectFit: 'contain',
             }}
             draggable={false}

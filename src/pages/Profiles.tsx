@@ -1,9 +1,10 @@
+import type { CSSProperties } from 'react';
 import { LOCALES } from '../locale';
-import { CheckCircle2, ArrowDown, Calculator, MessageCircle } from 'lucide-react';
+import { Calculator, MessageCircle } from 'lucide-react';
 import { Language, Tab } from '../types';
-import { content, CupProfile } from '../content';
+import { content, CupProfile, SpecRow } from '../content';
 import { COMPANY } from '../constants';
-import { PageHeader, SectionTitle, SpecTable, ContactButtons } from '../components/ui';
+import { ContactButtons } from '../components/ui';
 import Link from '../components/Link';
 import RadarChart from '../components/RadarChart';
 
@@ -12,25 +13,117 @@ interface Props {
   navigate: (tab: Tab) => void;
 }
 
-/** Accent colour per coffee — the same ones used in the printed cup-profile sheet. */
-const COLORS: Record<CupProfile['id'], string> = {
-  huila: '#4A7C3F',
-  selecto: '#2C5F7C',
-  tolima: '#A0522D',
-  narino: '#6B3E5E',
-  basico: '#7A6A55',
+/**
+ * One tone per coffee, the same ones as the printed cup-profile sheet.
+ * `ink` reads on cream; `glow` is the same hue lifted so it reads on espresso.
+ */
+const TONES: Record<CupProfile['id'], { ink: string; glow: string }> = {
+  huila: { ink: '#4A7C3F', glow: '#8FBF7F' },
+  selecto: { ink: '#2C5F7C', glow: '#6FB0D6' },
+  tolima: { ink: '#A0522D', glow: '#E0956A' },
+  narino: { ink: '#6B3E5E', glow: '#C58FB6' },
+  basico: { ink: '#7A6A55', glow: '#BFAE92' },
+};
+
+/** Real sample photos. Only lots whose photo is certain are shown. */
+const PHOTOS: Partial<Record<CupProfile['id'], { src: string; width: number; height: number }>> = {
+  selecto: { src: '/profiles/selecto.webp', width: 661, height: 496 },
+  basico: { src: '/profiles/basico.webp', width: 1000, height: 750 },
 };
 
 /**
  * Attribute scores for the radar (SCA order: fragrance, flavour, aftertaste,
  * acidity, body, uniformity, balance, clean cup, sweetness, overall).
- * Huila: shape from the lot's technical sheet, which prints no figures — so
+ * Huila: shape from the lot's technical sheet, which prints no figures, so
  * the chart shows the shape only. Nariño and Tolima publish their cupping
  * sheets as descriptors only, without attribute figures.
  */
 const RADAR: Partial<Record<CupProfile['id'], { values: number[]; showValues: boolean }>> = {
   huila: { values: [8.5, 7.5, 8, 7.5, 7.5, 10, 10, 10, 10, 8], showValues: false },
 };
+
+/** The scale every score is drawn on. */
+const MIN = 80;
+const MAX = 90;
+const TICKS = [80, 85, 90];
+
+const parseScore = (s?: string) => {
+  if (!s) return null;
+  // Strip bidi marks and any other non-numeric characters before parsing.
+  const n = parseFloat(s.replace(/[^\d.,+]/g, '').replace(',', '.'));
+  return Number.isFinite(n) ? n : null;
+};
+
+/** A thin track with the coffee's score drawn on the shared 80–90 scale. A trailing "+" fades out: "at least". */
+function ScoreTrack({
+  score,
+  color,
+  dark = false,
+  delay,
+  scroll = false,
+  className = '',
+}: {
+  score?: string;
+  color: string;
+  dark?: boolean;
+  delay?: number;
+  scroll?: boolean;
+  className?: string;
+}) {
+  const n = parseScore(score);
+  const pct = n === null ? 0 : Math.min(100, Math.max(0, ((n - MIN) / (MAX - MIN)) * 100));
+  const open = !!score && score.replace(/[^\d.,+]/g, '').endsWith('+');
+  const hatch = dark ? 'rgba(255,255,255,0.22)' : 'rgba(27,14,0,0.22)';
+  return (
+    <span
+      aria-hidden="true"
+      className={`relative block h-3 rounded-full overflow-hidden ${dark ? 'bg-white/10' : 'bg-coffee-900/10'} ${className}`}
+      style={n === null ? { backgroundImage: `repeating-linear-gradient(135deg, ${hatch} 0 2px, transparent 2px 9px)` } : undefined}
+    >
+      {n !== null && (
+        <>
+          <span
+            className={`score-bar ${scroll ? 'score-bar-scroll' : ''} absolute inset-y-0 start-0 ${open ? '' : 'rounded-e-full'}`}
+            style={{ width: `${pct}%`, backgroundColor: color, animationDelay: delay ? `${delay}ms` : undefined }}
+          />
+          {open && (
+            <span
+              className="score-tail absolute inset-y-0"
+              style={{ insetInlineStart: `${pct}%`, width: '7%', ['--bar' as string]: color } as CSSProperties}
+            />
+          )}
+        </>
+      )}
+    </span>
+  );
+}
+
+function Ticks({ className = '' }: { className?: string }) {
+  return (
+    <span aria-hidden="true" className={`flex justify-between text-xs tabular-nums ${className}`}>
+      {TICKS.map((t) => (
+        <span key={t}>{t}</span>
+      ))}
+    </span>
+  );
+}
+
+/** Label / value rows with hairline dividers; readable by people and crawlers alike. */
+function Rows({ rows, ink }: { rows: SpecRow[]; ink: string }) {
+  return (
+    <dl className="m-0 border-t" style={{ borderTopColor: `${ink}55` }}>
+      {rows.map((row) => (
+        <div
+          key={row.label}
+          className="grid grid-cols-1 sm:grid-cols-[170px_1fr] gap-1 sm:gap-6 py-3.5 border-b border-coffee-900/10"
+        >
+          <dt className="text-sm text-coffee-600">{row.label}</dt>
+          <dd className="m-0 text-coffee-900 leading-relaxed">{row.value}</dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
 
 export default function Profiles({ lang, navigate }: Props) {
   const c = content(lang);
@@ -41,240 +134,239 @@ export default function Profiles({ lang, navigate }: Props) {
   const waLink = (msg: string) => `${COMPANY.contact.whatsappLink}?text=${encodeURIComponent(msg)}`;
 
   return (
-    <section className="py-20 lg:py-24">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <PageHeader eyebrow={p.eyebrow} title={p.title} lead={p.lead} />
-        <p className="text-center -mt-8 mb-14 text-xs uppercase tracking-wider text-coffee-500 font-semibold">{p.updated}</p>
+    <>
+      {/* Opening: the five scores on one scale are the subject */}
+      <section className="bg-coffee-900 text-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-24 grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-12 lg:gap-20 items-center">
+          <header>
+            <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-display font-bold leading-[1.05] text-balance m-0">
+              {p.title}
+            </h1>
+            <p className="text-coffee-200 text-base md:text-lg leading-relaxed mt-6 mb-0">{p.lead}</p>
+            <p className="text-sm text-coffee-300 mt-4 mb-0">{p.updated}</p>
+          </header>
 
-        {/* Overview cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
-          {p.items.map((item) => {
-            const color = COLORS[item.id];
-            return (
-              <article key={item.id} className="bg-white rounded-2xl shadow-md overflow-hidden flex flex-col">
-                <header className="px-6 py-4 text-white" style={{ backgroundColor: color }}>
-                  <h2 className="font-display text-2xl font-bold leading-tight">{item.name}</h2>
-                  <p className="text-sm text-white/85">{item.subtitle}</p>
-                </header>
-                <div className="p-6 flex flex-col flex-1">
-                  <div className="flex items-baseline justify-between gap-4 mb-4">
-                    {item.score ? (
-                      <p className="m-0">
-                        <span className="font-display text-5xl font-bold leading-none" style={{ color }}>{item.score}</span>
-                        <span className="block text-xs text-coffee-500 mt-1">{p.scoreLabel}</span>
-                      </p>
-                    ) : (
-                      <p className="m-0 text-sm font-semibold text-coffee-600">{p.scorePending}</p>
-                    )}
-                    <span className="text-xs font-semibold text-coffee-600 text-right">{item.grade}</span>
-                  </div>
-                  <ul className="flex flex-wrap gap-2 mb-4">
-                    {item.notes.map((note) => (
-                      <li
-                        key={note}
-                        className="text-xs font-medium px-2.5 py-1 rounded-full border"
-                        style={{ color, borderColor: `${color}66`, backgroundColor: `${color}12` }}
-                      >
-                        {note}
-                      </li>
-                    ))}
-                  </ul>
-                  <ul className="space-y-1 text-sm text-coffee-700 mb-5">
-                    {item.facts.map((f) => <li key={f}>{f}</li>)}
-                  </ul>
+          <nav aria-label={p.compareTitle}>
+            <div className="grid grid-cols-1 md:grid-cols-[11rem_minmax(0,1fr)_5.5rem] gap-x-6 mb-2 text-coffee-300">
+              <span className="hidden md:block" />
+              <Ticks />
+              <span className="hidden md:block" />
+            </div>
+            <ol className="m-0 p-0 list-none border-t border-white/15">
+              {p.items.map((item, i) => (
+                <li key={item.id} className="m-0 border-b border-white/15">
                   <a
                     href={`#${item.id}`}
-                    className="mt-auto inline-flex items-center gap-1.5 text-sm font-semibold hover:underline"
-                    style={{ color }}
+                    className="group grid grid-cols-[1fr_auto] md:grid-cols-[11rem_minmax(0,1fr)_5.5rem] items-center gap-x-6 gap-y-3 py-4 md:py-5 text-white no-underline rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold-400"
                   >
-                    {p.viewProfile}
-                    <ArrowDown className="w-4 h-4" aria-hidden="true" />
+                    <span className="md:col-start-1 md:row-start-1 min-w-0">
+                      <span className="block font-display text-2xl md:text-[1.65rem] font-bold leading-none transition-colors duration-200 group-hover:text-gold-300">
+                        {item.name}
+                      </span>
+                      <span className="block text-sm text-coffee-300 mt-1.5 leading-snug">{item.grade}</span>
+                    </span>
+                    <span
+                      className="md:col-start-3 md:row-start-1 text-end font-display text-3xl md:text-[2rem] font-bold leading-none tabular-nums"
+                      style={{ color: TONES[item.id].glow }}
+                    >
+                      {item.score ?? '—'}
+                    </span>
+                    <ScoreTrack
+                      score={item.score}
+                      color={TONES[item.id].glow}
+                      dark
+                      delay={150 + i * 80}
+                      className="col-span-2 md:col-span-1 md:col-start-2 md:row-start-1 transition-opacity duration-200 group-hover:opacity-80"
+                    />
                   </a>
-                </div>
-              </article>
-            );
-          })}
+                </li>
+              ))}
+            </ol>
+          </nav>
         </div>
+      </section>
 
-        {/* At a glance */}
-        <div className="mb-20">
-          <SectionTitle>{p.compareTitle}</SectionTitle>
-          <div className="bg-white rounded-2xl shadow-md overflow-x-auto">
-            <table className="w-full min-w-[720px] table-fixed text-sm text-coffee-800 border-collapse">
-              <thead>
-                <tr>
-                  <th scope="col" className="bg-coffee-800 text-left px-4 py-3 w-44" aria-hidden="true" />
-                  {p.items.map((item) => (
-                    <th key={item.id} scope="col" className="px-4 py-3 text-white font-semibold" style={{ backgroundColor: COLORS[item.id] }}>
-                      {item.name}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-coffee-100">
-                {(
-                  [
-                    [p.compareLabels.origin, (i: CupProfile) => i.origin],
-                    [p.compareLabels.score, (i: CupProfile) => i.score ?? '—'],
-                    [p.compareLabels.acidity, (i: CupProfile) => i.acidity],
-                    [p.compareLabels.process, (i: CupProfile) => i.process],
-                    [p.compareLabels.presentation, () => p.presentation],
-                    [p.compareLabels.estimator, (i: CupProfile) => i.estimator ?? p.onRequest],
-                  ] as [string, (i: CupProfile) => string][]
-                ).map(([label, get], row) => (
-                  <tr key={label} className={row % 2 ? 'bg-cream/60' : ''}>
-                    <th scope="row" className="text-left px-4 py-3 font-semibold text-coffee-900">{label}</th>
-                    {p.items.map((item) => (
-                      <td key={item.id} className={`px-4 py-3 text-center ${row === 1 ? 'font-bold text-base' : ''}`}>{get(item)}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
+      {/* Full profiles: each coffee gets its own tinted band; the score stays pinned beside the details */}
+      {p.items.map((item) => {
+        const { ink } = TONES[item.id];
+        const radar = RADAR[item.id];
+        const photo = PHOTOS[item.id];
+        const scored = item.attributes?.some((a) => a.score) ?? false;
+        return (
+          <section
+            key={item.id}
+            id={item.id}
+            className="scroll-mt-16"
+            style={{ backgroundColor: `color-mix(in oklab, ${ink} 12%, var(--color-cream))` }}
+          >
+            <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-10 lg:gap-20">
+              {/* Identity and score */}
+              <div className="lg:sticky lg:top-24 lg:self-start">
+                <h2 className="font-display text-3xl md:text-4xl font-bold text-coffee-900 leading-none m-0">{item.name}</h2>
+                <p className="text-coffee-600 mt-3 mb-0">
+                  {item.score ? `${item.grade} · ${item.subtitle}` : item.subtitle}
+                </p>
 
-        {/* Full profiles */}
-        <div className="space-y-20 mb-20">
-          {p.items.map((item) => {
-            const color = COLORS[item.id];
-            const radar = RADAR[item.id];
-            return (
-              <article key={item.id} id={item.id} className="scroll-mt-24">
-                <header className="rounded-2xl px-6 py-5 text-white flex flex-wrap items-baseline justify-between gap-2 mb-8" style={{ backgroundColor: color }}>
-                  <h2 className="font-display text-3xl font-bold">{item.name}</h2>
-                  <p className="text-sm text-white/90">{item.subtitle}</p>
-                </header>
-
-                <div className={`grid grid-cols-1 ${radar ? 'lg:grid-cols-[1.1fr_1fr]' : ''} gap-8 items-center mb-8`}>
-                  {radar && (
-                    <figure className="bg-white rounded-2xl shadow-md p-4 m-0">
-                      <RadarChart
-                        values={radar.values}
-                        labels={p.axes}
-                        color={color}
-                        showValues={radar.showValues}
-                        format={fmt}
-                        title={`${p.radarTitle} — ${item.name}`}
-                      />
-                      {!radar.showValues && (
-                        <figcaption className="text-xs text-coffee-500 px-2 pb-1 text-center">{p.radarShapeNote}</figcaption>
-                      )}
-                    </figure>
-                  )}
-                  <div>
-                    <p className="m-0 mb-4">
-                      {item.score ? (
-                        <>
-                          <span className="font-display text-6xl font-bold leading-none" style={{ color }}>{item.score}</span>
-                          <span className="block text-sm text-coffee-500 mt-1">{p.scoreLabel} · {item.grade}</span>
-                        </>
-                      ) : (
-                        <span className="block text-sm text-coffee-500">{p.scorePending} · {item.grade}</span>
-                      )}
+                <div className="mt-8">
+                  {item.score ? (
+                    <>
+                      <p
+                        className="m-0 font-display font-bold leading-[0.85] tracking-tight tabular-nums text-[5.5rem] sm:text-[8rem] lg:text-[7.5rem] xl:text-[9rem]"
+                        style={{ color: ink }}
+                      >
+                        {item.score}
+                      </p>
+                      <p className="m-0 mt-3 text-sm text-coffee-600">{p.scoreLabel}</p>
+                    </>
+                  ) : (
+                    <p className="m-0 font-display font-bold leading-[1.05] text-4xl sm:text-5xl text-balance" style={{ color: ink }}>
+                      {item.grade}
                     </p>
-                    <ul className="flex flex-wrap gap-2 mb-5">
-                      {item.notes.map((note) => (
-                        <li
-                          key={note}
-                          className="text-sm font-medium px-3 py-1 rounded-full border"
-                          style={{ color, borderColor: `${color}66`, backgroundColor: `${color}12` }}
-                        >
-                          {note}
-                        </li>
-                      ))}
-                    </ul>
-                    <p className="text-coffee-700 leading-relaxed text-base md:text-lg">{item.summary}</p>
+                  )}
+                  <div className="mt-5 max-w-md">
+                    <ScoreTrack score={item.score} color={ink} scroll />
+                    <Ticks className="mt-1.5 text-coffee-500" />
                   </div>
                 </div>
 
-                <h3 className="font-display text-xl font-bold text-coffee-900 mb-4">{item.specsTitle}</h3>
-                <SpecTable rows={item.specs} />
+                {item.notes.length > 0 && (
+                  <p className="mt-8 mb-0 font-display text-2xl xl:text-[1.75rem] leading-snug text-coffee-900 text-balance">
+                    {item.notes.join(' · ')}
+                  </p>
+                )}
+                <ul className="mt-6 mb-0 p-0 list-none space-y-1 text-sm text-coffee-600">
+                  {item.facts.map((f) => (
+                    <li key={f}>{f}</li>
+                  ))}
+                </ul>
+              </div>
 
-                {item.attributes && (() => {
-                  const scored = item.attributes.some((a) => a.score);
-                  return (
-                  <div className="mt-8">
-                    <h3 className="font-display text-xl font-bold text-coffee-900 mb-4">{p.attributesTitle}</h3>
-                    <div className="bg-white rounded-2xl shadow-md overflow-x-auto">
-                      <table className="w-full min-w-[560px] text-sm text-coffee-800">
-                        <thead className="text-white" style={{ backgroundColor: color }}>
-                          <tr>
-                            <th scope="col" className="text-left px-4 py-3">{p.attributeCols[0]}</th>
-                            {scored && <th scope="col" className="text-center px-4 py-3">{p.attributeCols[1]}</th>}
-                            <th scope="col" className="text-left px-4 py-3">{p.attributeCols[2]}</th>
-                          </tr>
-                        </thead>
-                        <tbody className="divide-y divide-coffee-100">
-                          {item.attributes.map((a) => (
-                            <tr key={a.label}>
-                              <th scope="row" className="text-left px-4 py-2.5 font-semibold text-coffee-900">{a.label}</th>
-                              {scored && <td className="text-center px-4 py-2.5 font-bold tabular-nums" style={{ color }}>{a.score}</td>}
-                              <td className="px-4 py-2.5 text-coffee-700">{a.note}</td>
-                            </tr>
-                          ))}
-                          {scored && (
-                            <tr className="bg-coffee-50">
-                              <th scope="row" className="text-left px-4 py-3 font-bold text-coffee-900">{p.totalLabel}</th>
-                              <td className="text-center px-4 py-3 font-display text-xl font-bold" style={{ color }}>{item.score}</td>
-                              <td className="px-4 py-3 text-coffee-600">{p.totalNote}</td>
-                            </tr>
-                          )}
-                        </tbody>
-                      </table>
-                    </div>
+              {/* Detail */}
+              <div className="min-w-0">
+                {photo && (
+                  <figure className="m-0 mb-10 reveal">
+                    <img
+                      src={photo.src}
+                      width={photo.width}
+                      height={photo.height}
+                      alt={`${item.name} · ${p.presentation}`}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-auto aspect-[4/3] object-cover rounded-2xl"
+                    />
+                  </figure>
+                )}
+
+                <p className="reveal m-0 text-xl md:text-2xl leading-relaxed text-coffee-900 text-pretty">{item.summary}</p>
+
+                {radar && (
+                  <figure className="reveal m-0 mt-10 rounded-2xl bg-white/70 px-4 pt-6 pb-4 sm:px-8">
+                    <RadarChart
+                      values={radar.values}
+                      labels={p.axes}
+                      color={ink}
+                      showValues={radar.showValues}
+                      format={fmt}
+                      title={`${p.radarTitle} — ${item.name}`}
+                    />
+                    {!radar.showValues && (
+                      <figcaption className="text-xs text-coffee-600 mt-2">{p.radarShapeNote}</figcaption>
+                    )}
+                  </figure>
+                )}
+
+                <div className="reveal mt-12">
+                  <h3 className="font-display text-xl font-bold text-coffee-900 mt-0 mb-3">{item.specsTitle}</h3>
+                  <Rows rows={item.specs} ink={ink} />
+                </div>
+
+                {item.attributes && (
+                  <div className="reveal mt-12">
+                    <h3 className="font-display text-xl font-bold text-coffee-900 mt-0 mb-3">{p.attributesTitle}</h3>
+                    <dl className="m-0 border-t" style={{ borderTopColor: `${ink}55` }}>
+                      {item.attributes.map((a) => (
+                        <div
+                          key={a.label}
+                          className="grid grid-cols-1 sm:grid-cols-[170px_1fr] gap-1 sm:gap-6 py-3.5 border-b border-coffee-900/10"
+                        >
+                          <dt className="text-sm text-coffee-600">{a.label}</dt>
+                          <dd className="m-0 text-coffee-900 leading-relaxed">
+                            {a.score && (
+                              <span className="font-bold tabular-nums me-2" style={{ color: ink }}>
+                                {a.score}
+                              </span>
+                            )}
+                            {a.note}
+                          </dd>
+                        </div>
+                      ))}
+                      {scored && (
+                        <div className="grid grid-cols-1 sm:grid-cols-[170px_1fr] gap-1 sm:gap-6 py-3.5 border-b border-coffee-900/10">
+                          <dt className="text-sm font-semibold text-coffee-900">{p.totalLabel}</dt>
+                          <dd className="m-0 text-coffee-900">
+                            <span className="font-display text-2xl font-bold tabular-nums me-2" style={{ color: ink }}>
+                              {item.score}
+                            </span>
+                            <span className="text-sm text-coffee-600">{p.totalNote}</span>
+                          </dd>
+                        </div>
+                      )}
+                    </dl>
                   </div>
-                  );
-                })()}
+                )}
 
-                <div className="mt-6 flex flex-col sm:flex-row sm:items-center gap-3 text-sm">
+                <div className="reveal mt-10 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5 text-sm">
                   {item.estimator ? (
                     <>
-                      <span className="flex items-center gap-2 text-coffee-700">
-                        <CheckCircle2 className="w-4 h-4 shrink-0" style={{ color }} aria-hidden="true" />
-                        {fill(p.inEstimator, item.estimator)}
-                      </span>
                       <Link
                         tab="shipping"
                         lang={lang}
                         navigate={navigate}
-                        className="inline-flex items-center gap-2 bg-coffee-800 hover:bg-coffee-700 text-white px-4 py-2 rounded-full font-semibold transition-colors w-fit"
+                        className="inline-flex items-center gap-2 bg-coffee-900 hover:bg-coffee-700 text-white px-6 py-3 rounded-full font-semibold transition-[background-color,box-shadow] duration-200 hover:shadow-lg w-fit"
                       >
                         <Calculator className="w-4 h-4" aria-hidden="true" />
                         {p.estimatorCta}
                       </Link>
+                      <span className="text-coffee-600">{fill(p.inEstimator, item.estimator)}</span>
                     </>
                   ) : (
                     <>
-                      <span className="text-coffee-700">{p.onRequest}</span>
                       <a
                         href={waLink(fill(p.whatsappProfile, item.name))}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-500 text-white px-4 py-2 rounded-full font-semibold transition-colors w-fit"
+                        className="inline-flex items-center gap-2 bg-green-600 hover:bg-green-500 text-white px-6 py-3 rounded-full font-semibold transition-[background-color,box-shadow] duration-200 hover:shadow-lg w-fit"
                       >
                         <MessageCircle className="w-4 h-4" aria-hidden="true" />
                         {p.quoteCta}
                       </a>
+                      <span className="text-coffee-600">{p.onRequest}</span>
                     </>
                   )}
                 </div>
-              </article>
-            );
-          })}
-        </div>
+              </div>
+            </div>
+          </section>
+        );
+      })}
 
-        <div className="bg-coffee-50 rounded-3xl p-8 md:p-12 text-center">
-          <h2 className="text-2xl md:text-3xl font-display font-bold text-coffee-900 mb-3">{p.ctaTitle}</h2>
-          <p className="text-coffee-600 mb-8 max-w-xl mx-auto">{p.ctaText}</p>
-          <ContactButtons
-            whatsappLabel={c.common.whatsapp}
-            emailLabel={c.common.email}
-            message={p.whatsappMessage + p.items.map((i) => (i.score ? `${i.name} (${i.score})` : i.name)).join(', ')}
-            subject={p.emailSubject}
-          />
+      {/* Samples */}
+      <section className="bg-cream-dark">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-8 lg:gap-20 items-center">
+          <h2 className="text-4xl md:text-5xl font-display font-bold text-coffee-900 leading-[1.05] text-balance m-0">{p.ctaTitle}</h2>
+          <div>
+            <p className="text-coffee-700 text-lg leading-relaxed mt-0 mb-8">{p.ctaText}</p>
+            <div className="lg:[&>div]:justify-start">
+              <ContactButtons
+                whatsappLabel={c.common.whatsapp}
+                emailLabel={c.common.email}
+                message={p.whatsappMessage + p.items.map((i) => (i.score ? `${i.name} (${i.score})` : i.name)).join(', ')}
+                subject={p.emailSubject}
+              />
+            </div>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }

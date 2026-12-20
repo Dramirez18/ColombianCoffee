@@ -27,7 +27,7 @@ export default function Contact({ lang, navigate }: Props) {
             href={`${COMPANY.contact.whatsappLink}?text=${encodeURIComponent(message)}`}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-green-600 hover:bg-green-500 text-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all flex flex-col items-center text-center"
+            className="bg-green-600 hover:bg-green-500 text-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-[background-color,box-shadow] flex flex-col items-center text-center"
           >
             <MessageCircle className="w-10 h-10 mb-3" />
             <span className="text-sm uppercase tracking-wider font-semibold opacity-90">{k.whatsapp}</span>
@@ -35,7 +35,7 @@ export default function Contact({ lang, navigate }: Props) {
           </a>
           <a
             href={`mailto:${COMPANY.contact.email}`}
-            className="bg-coffee-800 hover:bg-coffee-700 text-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-all flex flex-col items-center text-center"
+            className="bg-coffee-800 hover:bg-coffee-700 text-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-[background-color,box-shadow] flex flex-col items-center text-center"
           >
             <Mail className="w-10 h-10 mb-3 text-gold-400" />
             <span className="text-sm uppercase tracking-wider font-semibold text-coffee-200">{k.email}</span>

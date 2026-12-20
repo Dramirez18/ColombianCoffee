@@ -37,7 +37,7 @@ export default function ProductCard({ product, lang, onZoom }: ProductCardProps)
   )}`;
 
   return (
-    <article className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden group flex flex-col">
+    <article className="bg-white rounded-2xl shadow-md hover:shadow-xl transition-shadow duration-300 overflow-hidden group flex flex-col">
       {/* Image(s) — each photo opens in the lightbox */}
       <div className="relative h-56 overflow-hidden">
         <div className={`grid h-full ${photos.length > 1 ? 'grid-cols-2 gap-0.5' : 'grid-cols-1'}`}>
@@ -54,7 +54,7 @@ export default function ProductCard({ product, lang, onZoom }: ProductCardProps)
                 alt={product.name}
                 loading="lazy"
                 decoding="async"
-                className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                className="w-full h-full object-cover motion-safe:group-hover:scale-105 transition-transform duration-300"
               />
             </button>
           ))}
@@ -70,7 +70,7 @@ export default function ProductCard({ product, lang, onZoom }: ProductCardProps)
             <Leaf className="w-6 h-6 text-green-500 drop-shadow-md" />
           </div>
         )}
-        <div className="pointer-events-none absolute bottom-3 right-3 bg-white/90 group-hover:bg-white p-2 rounded-full shadow-md transition-all">
+        <div className="pointer-events-none absolute bottom-3 right-3 bg-white/90 group-hover:bg-white p-2 rounded-full shadow-md transition-colors">
           <ZoomIn className="w-5 h-5 text-coffee-700" />
         </div>
       </div>
@@ -92,15 +92,15 @@ export default function ProductCard({ product, lang, onZoom }: ProductCardProps)
         {/* Specs */}
         <dl className="grid grid-cols-2 gap-2 text-xs text-coffee-600 mb-4 pb-4 border-b border-coffee-100">
           <div>
-            <dt className="block text-[10px] uppercase tracking-wider text-coffee-400">{c.altitude}</dt>
+            <dt className="block text-[10px] uppercase tracking-wider text-coffee-500">{c.altitude}</dt>
             <dd className="font-semibold">{product.altitude}</dd>
           </div>
           <div>
-            <dt className="block text-[10px] uppercase tracking-wider text-coffee-400">{c.process}</dt>
+            <dt className="block text-[10px] uppercase tracking-wider text-coffee-500">{c.process}</dt>
             <dd className="font-semibold">{product.process}</dd>
           </div>
           <div className="col-span-2">
-            <dt className="block text-[10px] uppercase tracking-wider text-coffee-400">{c.sampleSize}</dt>
+            <dt className="block text-[10px] uppercase tracking-wider text-coffee-500">{c.sampleSize}</dt>
             <dd className="font-semibold">{product.weight}</dd>
           </div>
         </dl>
