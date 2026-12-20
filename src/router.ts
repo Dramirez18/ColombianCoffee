@@ -1,6 +1,7 @@
 import { Language, Tab } from './types';
 import { LANGUAGES } from './locale';
 import { REVIEWS_PUBLISHED, REVIEWS_SLUGS } from './reviews';
+import { LOTS, LOTS_HUB_SLUGS, lotTab, lotSlugs } from './lots';
 
 /**
  * Minimal path router — no library.
@@ -21,6 +22,9 @@ export const ROUTES: ({ tab: PublicTab } & Record<Language, string>)[] = [
   { tab: 'home', en: '', es: '', nl: '', de: '', fr: '', sv: '', ar: '' },
   { tab: 'green', en: 'green-coffee', es: 'cafe-verde', nl: 'groene-koffie', de: 'rohkaffee', fr: 'cafe-vert', sv: 'rakaffe', ar: 'bun-akhdar' },
   { tab: 'profiles', en: 'cup-profiles', es: 'perfiles-de-taza', nl: 'smaakprofielen', de: 'geschmacksprofile', fr: 'profils-en-tasse', sv: 'smakprofiler', ar: 'malafat-altadhawuq' },
+  // Specialty lots: a hub plus one flat URL per coffee and language (see lots.ts).
+  { tab: 'lots', ...LOTS_HUB_SLUGS },
+  ...LOTS.map((l) => ({ tab: lotTab(l.id), ...lotSlugs(l.id) })),
   { tab: 'products', en: 'products', es: 'productos', nl: 'producten', de: 'produkte', fr: 'produits', sv: 'produkter', ar: 'muntajat' },
   { tab: 'export', en: 'export', es: 'exportacion', nl: 'export', de: 'export', fr: 'exportation', sv: 'export', ar: 'tasdir' },
   { tab: 'shipping', en: 'shipping-estimate', es: 'cotizador-de-envio', nl: 'verzendcalculator', de: 'versandrechner', fr: 'devis-expedition', sv: 'fraktkalkylator', ar: 'hasibat-alshahn' },

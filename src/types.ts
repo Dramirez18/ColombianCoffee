@@ -1,3 +1,5 @@
+import type { LotTab } from './lots';
+
 // 'en' and 'es' are fully translated and pre-rendered as static pages.
 // nl/de/fr/sv keep the original UI strings and fall back to English elsewhere.
 export type Language = 'en' | 'es' | 'nl' | 'de' | 'fr' | 'sv' | 'ar';
@@ -25,4 +27,4 @@ export interface Product {
 
 // Public pages get their own URL and are pre-rendered (see router.ts).
 // 'account' and 'admin' are client-only views (customer accounts), never pre-rendered.
-export type Tab = 'home' | 'green' | 'profiles' | 'products' | 'export' | 'shipping' | 'faq' | 'about' | 'contact' | 'privacy' | 'reviews' | 'account' | 'admin';
+export type Tab = 'home' | 'green' | 'profiles' | 'products' | 'export' | 'shipping' | 'faq' | 'about' | 'contact' | 'privacy' | 'reviews' | 'lots' | LotTab | 'account' | 'admin';

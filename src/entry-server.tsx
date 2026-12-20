@@ -4,6 +4,8 @@ import { content } from './content';
 import { COMPANY } from './constants';
 import { Language } from './types';
 import { prerenderPages, absoluteUrl, SITE_URL, PRERENDER_LANGS, PublicTab, ROUTES } from './router';
+import { pageMeta } from './pageMeta';
+import { LOTS_TEXT, LotId, isLotTab, lotIdOf, lotById, lotTab } from './lots';
 import { OG_LOCALES } from './locale';
 
 /**
@@ -139,9 +141,22 @@ function faqPage(lang: Language) {
   };
 }
 
+/** Breadcrumb (home › specialty lots › lot) for the specialty-lot pages. */
+function lotsBreadcrumb(lang: Language, id?: LotId) {
+  const t = LOTS_TEXT[lang];
+  const items = [
+    { name: t.home, item: absoluteUrl('home', lang) },
+    { name: t.nav, item: absoluteUrl('lots', lang) },
+    ...(id ? [{ name: lotById(id).name, item: absoluteUrl(lotTab(id), lang) }] : []),
+  ];
+  return {
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x.name, item: x.item })),
+  };
+}
+
 export function head(tab: PublicTab, lang: Language): string {
-  const c = content(lang);
-  const meta = c.meta[tab];
+  const meta = pageMeta(lang, tab);
   const url = absoluteUrl(tab, lang);
   const graph: unknown[] = [
     organization(lang),
@@ -167,6 +182,8 @@ export function head(tab: PublicTab, lang: Language): string {
   if (tab === 'green' || tab === 'products' || tab === 'home') graph.push(productList(lang));
   if (tab === 'faq') graph.push(faqPage(lang));
   if (tab === 'profiles') graph.push(cupProfiles(lang));
+  if (tab === 'lots') graph.push(lotsBreadcrumb(lang));
+  if (isLotTab(tab)) graph.push(lotsBreadcrumb(lang, lotIdOf(tab)));
 
   const alternates = PRERENDER_LANGS.map(
     (l) => `<link rel="alternate" hreflang="${l}" href="${absoluteUrl(tab, l)}" />`,

@@ -4,6 +4,7 @@ import { Language, Tab } from '../types';
 import { COMPANY } from '../constants';
 import { LOCALES } from '../locale';
 import Link from './Link';
+import { isLotId, lotById, LOTS_TEXT } from '../lots';
 import {
   LEAD_FORM_TEXT,
   LEAD_COUNTRIES,
@@ -34,7 +35,7 @@ function Field({ id, label, error, required, children }: { id: string; label: st
     <div>
       <label htmlFor={id} className="block text-sm font-medium text-coffee-800 mb-1">
         {label}
-        {required && <span className="text-gold-600" aria-hidden="true"> *</span>}
+        {required && <span className="text-gold-500" aria-hidden="true"> *</span>}
       </label>
       {children}
       {error && (
@@ -61,6 +62,14 @@ export default function LeadForm({ lang, navigate }: Props) {
   // browser: the list is filled only after mounting so the hydrated HTML always matches.
   const [mounted, setMounted] = useState(false);
   useEffect(() => setMounted(true), []);
+
+  // Coming from a specialty-lot page (?lot=id): pre-select roasted coffee and name the lot in the message.
+  useEffect(() => {
+    const lot = new URLSearchParams(window.location.search).get('lot');
+    if (!isLotId(lot)) return;
+    const text = LOTS_TEXT[lang].formMessage.replace('{lot}', lotById(lot).name);
+    setV((prev) => ({ ...prev, product: prev.product || 'roasted', message: prev.message || text }));
+  }, [lang]);
 
   const countries = useMemo(() => {
     if (!mounted) return [];
@@ -139,7 +148,7 @@ export default function LeadForm({ lang, navigate }: Props) {
 
   return (
     <section id={LEAD_FORM_ID} className="bg-white rounded-2xl shadow-md p-6 md:p-8 mb-10 scroll-mt-24">
-      <p className="text-gold-600 text-xs font-semibold uppercase tracking-wider mb-1">{t.eyebrow}</p>
+      <p className="text-gold-500 text-xs font-semibold uppercase tracking-wider mb-1">{t.eyebrow}</p>
       <h2 className="font-display text-2xl md:text-3xl font-bold text-coffee-900 mb-2">{t.title}</h2>
       <p className="text-sm text-coffee-600 mb-6">{t.lead}</p>
 
@@ -197,7 +206,7 @@ export default function LeadForm({ lang, navigate }: Props) {
 
         {portHint && (
           <p className="flex items-start gap-2 rounded-lg bg-coffee-50 px-3 py-2 text-sm text-coffee-700" aria-live="polite">
-            <portHint.icon className="w-4 h-4 text-gold-600 shrink-0 mt-0.5" />
+            <portHint.icon className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" />
             <span>{portHint.text}</span>
           </p>
         )}
@@ -210,14 +219,14 @@ export default function LeadForm({ lang, navigate }: Props) {
           <label className="flex items-start gap-2 text-sm text-coffee-700">
             <input
               type="checkbox"
-              className="mt-1 h-4 w-4 accent-gold-600"
+              className="mt-1 h-4 w-4 accent-gold-500"
               checked={v.consent}
               onChange={(e) => set('consent', e.target.checked)}
               {...invalid('consent')}
             />
             <span>
               {consentBefore}
-              <Link tab="privacy" lang={lang} navigate={navigate} className="underline text-coffee-900 hover:text-gold-600">
+              <Link tab="privacy" lang={lang} navigate={navigate} className="underline text-coffee-900 hover:text-gold-500">
                 {t.privacyLink}
               </Link>
               {consentAfter}

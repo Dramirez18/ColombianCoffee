@@ -16,6 +16,10 @@ import Faq from './pages/Faq';
 import About from './pages/About';
 import Contact from './pages/Contact';
 import Reviews from './pages/Reviews';
+import Lots from './pages/Lots';
+import LotPage from './pages/Lot';
+import { isLotTab, lotIdOf } from './lots';
+import { pageMeta } from './pageMeta';
 import Privacy from './pages/Privacy';
 import Account from './pages/Account';
 import Admin from './pages/Admin';
@@ -89,7 +93,8 @@ function App({ initialPath, initialLang }: AppProps) {
   // Keep <title>, description and <html lang> in sync on client-side navigation
   useEffect(() => {
     if (!isBrowser) return;
-    const meta = content(lang).meta[activeTab as PublicTab];
+    // account/admin have no page meta (undefined at runtime).
+    const meta = activeTab === 'account' || activeTab === 'admin' ? undefined : pageMeta(lang, activeTab as PublicTab);
     if (meta) {
       document.title = meta.title;
       document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
@@ -117,6 +122,8 @@ function App({ initialPath, initialLang }: AppProps) {
         )}
         {activeTab === 'green' && <GreenCoffee {...pageProps} />}
         {activeTab === 'profiles' && <Profiles {...pageProps} />}
+        {activeTab === 'lots' && <Lots {...pageProps} />}
+        {isLotTab(activeTab) && <LotPage {...pageProps} id={lotIdOf(activeTab)} />}
         {activeTab === 'products' && (
           <Products {...pageProps} products={activeProducts} onZoom={setLightboxProduct} />
         )}

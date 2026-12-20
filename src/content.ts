@@ -1,5 +1,6 @@
 import { Language, Product } from './types';
 import { PublicTab } from './router';
+import type { LotTab } from './lots';
 import type { ContainerProductGroup, ContainerProductId, ShippingProductGroup, ShippingProductId } from './shipping';
 import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './content/assets';
 import { nl } from './content/nl';
@@ -67,8 +68,11 @@ export interface RoastedCoffee {
   ingredients: string;
 }
 
+/** Pages whose title and description live here (the specialty lots build theirs in lots.ts). */
+export type ContentTab = Exclude<PublicTab, 'lots' | LotTab>;
+
 export interface SiteContent {
-  meta: Record<PublicTab, PageMeta>;
+  meta: Record<ContentTab, PageMeta>;
   hero: { badge: string; title: string; subtitle: string; cta: string };
   home: {
     roastVideo: { eyebrow: string; title: string; text: string; chips: string[] };
@@ -1428,9 +1432,9 @@ const es: SiteContent = {
   meta: {
     reviews: REVIEWS_TEXT.es.meta,
     home: {
-      title: 'Entre Cafés Colombianos | Exportador de café verde colombiano — Excelso EP, SCA 84+',
+      title: 'Exportador de café verde colombiano: muestras, lotes y contenedores | Entre Cafés Colombianos',
       description:
-        'Exportador de café verde y tostado en Bogotá. Excelso EP malla 14+, SCA 84+ catado por Q-Grader, lavado, de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Muestras por DHL, pallets y contenedores de 20\' FOB Cartagena (rutas del Atlántico) o Buenaventura (rutas del Pacífico) / CIF. Español e inglés.',
+        'Compre café verde y tostado de Colombia directo al exportador: Excelso EP SCA 84+, lotes de especialidad del Huila, muestras por DHL, lotes de 10–60 kg y contenedores FOB Cartagena o Buenaventura. Respuesta en 24 horas.',
     },
     green: {
       title: 'Café verde colombiano — Excelso EP, malla 14+, SCA 84+ | Entre Cafés Colombianos',
@@ -1438,7 +1442,7 @@ const es: SiteContent = {
         'Especificaciones de nuestro café verde: Excelso preparación europea, malla 14+, Castillo/Colombia/Caturra, lavado, humedad 10–12 %, 750–800 g/L, sacos de 70 kg con GrainPro. Regiones: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
     },
     products: {
-      title: 'Productos — Café verde, tostado y molido | Entre Cafés Colombianos',
+      title: 'Café colombiano al por mayor: verde, tostado y marca propia | Entre Cafés Colombianos',
       description:
         'Café verde de especialidad (SCA 84+), café verde comercial para mezclas, café tostado en grano y molido, marca propia. Muestras desde 250 g, lotes aéreos hasta 60 kg, contenedores desde 10 t.',
     },
@@ -1468,9 +1472,9 @@ const es: SiteContent = {
         'Pedido mínimo, muestras, precio sobre la bolsa de Nueva York más diferencial, Incoterms, tiempos de tránsito, documentos, fitosanitario y EUDR, tostión y marca propia. Respuestas de un exportador de café colombiano.',
     },
     about: {
-      title: 'Nosotros — Exportador de café colombiano en Bogotá | Entre Cafés Colombianos',
+      title: 'Exportador directo de café colombiano en Bogotá — quiénes somos | Entre Cafés Colombianos',
       description:
-        'Entre Cafés Colombianos es un exportador de café registrado, con sede en Bogotá y fundado en 2026. Compramos a familias caficultoras y proveedores de calidad en Huila, Cauca, Valle del Cauca, Nariño y Quindío y exportamos a Europa, Medio Oriente, África y América.',
+        'Exportador de café registrado en Bogotá: café verde y tostado de Huila, Cauca, Valle del Cauca, Nariño y Quindío para importadores, tostadores y marcas en Europa, Medio Oriente, Asia y América. Cotización en 24 horas.',
     },
     contact: {
       title: 'Contacto — Solicite muestras o cotización | Entre Cafés Colombianos',

@@ -5,6 +5,7 @@ import { t } from '../i18n';
 import { COMPANY } from '../constants';
 import Link from './Link';
 import { REVIEWS_PUBLISHED, REVIEWS_TEXT } from '../reviews';
+import { LOTS_TEXT } from '../lots';
 
 interface FooterProps {
   lang: Language;
@@ -16,6 +17,7 @@ export default function Footer({ lang, navigate }: FooterProps) {
     { key: 'home', label: t(lang, 'nav_home') },
     { key: 'green', label: t(lang, 'nav_green') },
     { key: 'profiles', label: t(lang, 'nav_profiles') },
+    { key: 'lots', label: LOTS_TEXT[lang].nav },
     { key: 'products', label: t(lang, 'nav_products') },
     { key: 'export', label: t(lang, 'nav_export') },
     { key: 'shipping', label: t(lang, 'nav_shipping') },
