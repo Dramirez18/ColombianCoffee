@@ -1,6 +1,6 @@
 import type { SiteContent } from '../content';
 import { REVIEWS_TEXT } from '../reviews';
-import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
+import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './assets';
 
 // Arabic (Modern Standard Arabic) — full translation of the English content in src/content.ts
 // (same shape, same order). Brand names, grades and Incoterms stay in Latin script.
@@ -320,7 +320,7 @@ export const ar: SiteContent = {
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'شحنات البريد السريع عند الطلب · بحرًا من 10 أطنان (نصف حاوية 20 قدمًا) · 19.25 طن لكل حاوية 20 قدمًا كاملة',
         active: true,

@@ -51,7 +51,7 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
               tab="green"
               lang={lang}
               navigate={navigate}
-              className="bg-coffee-700 hover:bg-coffee-600 text-white px-10 py-4 rounded-full font-semibold transition-all hover:shadow-xl hover:scale-105"
+              className="bg-coffee-700 hover:bg-coffee-600 text-white px-10 py-4 rounded-full font-semibold transition-[background-color,box-shadow,transform] hover:shadow-xl motion-safe:hover:scale-105"
             >
               {c.hero.cta} →
             </Link>
@@ -59,7 +59,7 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
               tab="products"
               lang={lang}
               navigate={navigate}
-              className="bg-white hover:bg-coffee-50 text-coffee-800 border border-coffee-200 px-10 py-4 rounded-full font-semibold transition-all hover:shadow-lg"
+              className="bg-white hover:bg-coffee-50 text-coffee-800 border border-coffee-200 px-10 py-4 rounded-full font-semibold transition-[background-color,box-shadow] hover:shadow-lg"
             >
               {c.home.allProducts}
             </Link>
@@ -79,7 +79,7 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
                 alt={c.home.qcImageAlt}
                 loading="lazy"
                 decoding="async"
-                className="w-full max-w-md mx-auto drop-shadow-xl rounded-2xl cursor-zoom-in hover:scale-[1.02] transition-transform"
+                className="w-full max-w-md mx-auto drop-shadow-xl rounded-2xl cursor-zoom-in motion-safe:hover:scale-[1.02] transition-transform"
                 onClick={() =>
                   onZoom({
                     ...products[0],

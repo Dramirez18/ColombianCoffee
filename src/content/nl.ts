@@ -1,6 +1,6 @@
 import type { SiteContent } from '../content';
 import { REVIEWS_TEXT } from '../reviews';
-import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
+import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './assets';
 
 // Dutch — full translation of the English content in src/content.ts (same shape, same order).
 export const nl: SiteContent = {
@@ -319,7 +319,7 @@ export const nl: SiteContent = {
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Koerierspartijen op aanvraag · over zee vanaf 10 t (halve 20\') · 19,25 t per volle 20\'-container',
         active: true,

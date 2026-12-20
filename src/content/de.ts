@@ -1,6 +1,6 @@
 import type { SiteContent } from '../content';
 import { REVIEWS_TEXT } from '../reviews';
-import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
+import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './assets';
 
 // German — full translation of the English content in src/content.ts (same shape, same order).
 export const de: SiteContent = {
@@ -319,7 +319,7 @@ export const de: SiteContent = {
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Kurierpartien auf Anfrage · per Seefracht ab 10 t (halber 20\') · 19,25 t pro vollem 20\'-Container',
         active: true,

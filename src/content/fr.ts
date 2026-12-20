@@ -1,6 +1,6 @@
 import type { SiteContent } from '../content';
 import { REVIEWS_TEXT } from '../reviews';
-import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './assets';
+import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './assets';
 
 // French — full translation of the English content in src/content.ts (same shape, same order).
 export const fr: SiteContent = {
@@ -319,7 +319,7 @@ export const fr: SiteContent = {
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Lots express sur demande · par mer dès 10 t (demi 20\') · 19,25 t par conteneur 20\' complet',
         active: true,

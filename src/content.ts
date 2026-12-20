@@ -1,7 +1,7 @@
 import { Language, Product } from './types';
 import { PublicTab } from './router';
 import type { ContainerProductGroup, ContainerProductId, ShippingProductGroup, ShippingProductId } from './shipping';
-import { IMG_GREEN, IMG_ROASTED, IMG_PDC } from './content/assets';
+import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './content/assets';
 import { nl } from './content/nl';
 import { de } from './content/de';
 import { fr } from './content/fr';
@@ -678,7 +678,7 @@ const en: SiteContent = {
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Courier lots on request · by sea from 10 t (half 20\') · 19.25 t per full 20\' container',
         active: true,
@@ -1740,7 +1740,7 @@ const es: SiteContent = {
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
-        image: IMG_GREEN,
+        image: IMG_COMMERCIAL,
         stock: 10000,
         weight: 'Lotes courier bajo solicitud · por mar desde 10 t (medio 20\') · 19,25 t por contenedor de 20\' completo',
         active: true,
