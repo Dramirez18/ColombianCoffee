@@ -368,12 +368,12 @@ const en: SiteContent = {
     home: {
       title: 'Entre Cafés Colombianos | Colombian Green Coffee Exporter — Excelso EP, SCA 84+',
       description:
-        'Colombian green and roasted coffee exporter in Bogotá. Excelso EP screen 14+, SCA 84+ cupped by Q-Grader, fully washed, from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Samples by DHL, pallets and 20\' containers FOB Cartagena (Atlantic routes) or Buenaventura (Pacific routes) / CIF. English & Spanish.',
+        'Colombian green and roasted coffee exporter in Bogotá. Excelso EP screen 14+, SCA 84+ cupped by Q-Grader, fully washed, from Huila. Samples by DHL, pallets and 20\' containers FOB Cartagena (Atlantic routes) or Buenaventura (Pacific routes) / CIF. English & Spanish.',
     },
     green: {
       title: 'Colombian Green Coffee — Excelso EP, Screen 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Specifications of our Colombian green coffee: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, fully washed, 10–12% moisture, 750–800 g/L, 70 kg bags with GrainPro liner. Regions: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Specifications of our Colombian green coffee: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, fully washed, 10–12% moisture, 750–800 g/L, 70 kg bags with GrainPro liner. Region: Huila.',
     },
     products: {
       title: 'Products — Green, Roasted & Ground Colombian Coffee | Entre Cafés Colombianos',
@@ -421,7 +421,7 @@ const en: SiteContent = {
     badge: 'Direct from Colombia · Registered exporter',
     title: 'Colombian green coffee, exported directly from origin',
     subtitle:
-      'Excelso EP, screen 14+, SCA 84+ cupped by Q-Grader. Fully washed Castillo, Colombia and Caturra from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Samples by courier, air lots up to 60 kg, and 20\' containers FOB Cartagena or Buenaventura, or CIF your port.',
+      'Excelso EP, screen 14+, SCA 84+ cupped by Q-Grader. Fully washed Castillo, Colombia and Caturra from Huila. Samples by courier, air lots up to 60 kg, and 20\' containers FOB Cartagena or Buenaventura, or CIF your port.',
     cta: 'See green coffee specs',
   },
 
@@ -500,7 +500,7 @@ const en: SiteContent = {
       { label: 'Density', value: '750–800 g/L.' },
       { label: 'Defects', value: 'Specialty preparation: maximum 5 full defects per 350 g (SCA green grading). Pre-shipment sample and type approval before loading.' },
       { label: 'Altitude', value: '1,500–1,900+ metres above sea level (lot-dependent).' },
-      { label: 'Crop', value: 'Current crop. Main harvest September–December; secondary (mitaca) April–June. Cauca peaks April–July.' },
+      { label: 'Crop', value: 'Current crop. Main harvest September–December; secondary (mitaca) April–June.' },
       { label: 'Packaging', value: '70 kg fique / jute bags with GrainPro-type hermetic liner. 35 kg bags and 1,000 kg big bags on request. Samples 250 g – 1 kg vacuum-sealed.' },
       { label: 'Bag marking', value: 'Lot number, origin, net weight, crop year and the ICO marks stencilled on every bag.' },
       { label: 'Shelf life', value: '12 months from shipment in hermetic liner, stored dry and cool.' },
@@ -656,8 +656,8 @@ const en: SiteContent = {
         id: 'green-specialty',
         name: 'Specialty green coffee — Excelso EP, SCA 84+',
         description:
-          'Unroasted Colombian Arabica, Excelso European Preparation, screen 14+, fully washed, 84+ SCA points cupped by Q-Grader. Castillo, Colombia and Caturra from Huila, Cauca, Valle del Cauca, Nariño and Quindío. Moisture 10–12%, density 750–800 g/L. 70 kg bags with GrainPro liner. Samples 250 g – 1 kg; air lots up to 60 kg; containers from 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Unroasted Colombian Arabica, Excelso European Preparation, screen 14+, fully washed, 84+ SCA points cupped by Q-Grader. Castillo, Colombia and Caturra from Huila. Moisture 10–12%, density 750–800 g/L. 70 kg bags with GrainPro liner. Samples 250 g – 1 kg; air lots up to 60 kg; containers from 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -1432,12 +1432,12 @@ const es: SiteContent = {
     home: {
       title: 'Entre Cafés Colombianos | Exportador de café verde colombiano — Excelso EP, SCA 84+',
       description:
-        'Exportador de café verde y tostado en Bogotá. Excelso EP malla 14+, SCA 84+ catado por Q-Grader, lavado, de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Muestras por DHL, pallets y contenedores de 20\' FOB Cartagena (rutas del Atlántico) o Buenaventura (rutas del Pacífico) / CIF. Español e inglés.',
+        'Exportador de café verde y tostado en Bogotá. Excelso EP malla 14+, SCA 84+ catado por Q-Grader, lavado, de Huila. Muestras por DHL, pallets y contenedores de 20\' FOB Cartagena (rutas del Atlántico) o Buenaventura (rutas del Pacífico) / CIF. Español e inglés.',
     },
     green: {
       title: 'Café verde colombiano — Excelso EP, malla 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Especificaciones de nuestro café verde: Excelso preparación europea, malla 14+, Castillo/Colombia/Caturra, lavado, humedad 10–12 %, 750–800 g/L, sacos de 70 kg con GrainPro. Regiones: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Especificaciones de nuestro café verde: Excelso preparación europea, malla 14+, Castillo/Colombia/Caturra, lavado, humedad 10–12 %, 750–800 g/L, sacos de 70 kg con GrainPro. Región: Huila.',
     },
     products: {
       title: 'Productos — Café verde, tostado y molido | Entre Cafés Colombianos',
@@ -1485,7 +1485,7 @@ const es: SiteContent = {
     badge: 'Directo de Colombia · Exportador registrado',
     title: 'Café verde colombiano, exportado directamente desde el origen',
     subtitle:
-      'Excelso EP, malla 14+, SCA 84+ catado por Q-Grader. Castillo, Colombia y Caturra lavados de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Muestras por courier, lotes aéreos hasta 60 kg y contenedores de 20\' FOB Cartagena o Buenaventura, o CIF en su puerto.',
+      'Excelso EP, malla 14+, SCA 84+ catado por Q-Grader. Castillo, Colombia y Caturra lavados de Huila. Muestras por courier, lotes aéreos hasta 60 kg y contenedores de 20\' FOB Cartagena o Buenaventura, o CIF en su puerto.',
     cta: 'Ver especificaciones del verde',
   },
 
@@ -1564,7 +1564,7 @@ const es: SiteContent = {
       { label: 'Densidad', value: '750–800 g/L.' },
       { label: 'Defectos', value: 'Preparación de especialidad: máximo 5 defectos plenos por 350 g (clasificación SCA de verde). Muestra de pre-embarque y aprobación de tipo antes del cargue.' },
       { label: 'Altura', value: '1.500–1.900+ metros sobre el nivel del mar (según lote).' },
-      { label: 'Cosecha', value: 'Cosecha vigente. Principal septiembre–diciembre; mitaca abril–junio. Cauca tiene su pico en abril–julio.' },
+      { label: 'Cosecha', value: 'Cosecha vigente. Principal septiembre–diciembre; mitaca abril–junio.' },
       { label: 'Empaque', value: 'Sacos de fique / yute de 70 kg con bolsa hermética tipo GrainPro. Sacos de 35 kg y big bags de 1.000 kg bajo pedido. Muestras de 250 g – 1 kg al vacío.' },
       { label: 'Marcación', value: 'Número de lote, origen, peso neto, año de cosecha y marcas OIC estarcidos en cada saco.' },
       { label: 'Vida útil', value: '12 meses desde el embarque en bolsa hermética, almacenado seco y fresco.' },
@@ -1720,8 +1720,8 @@ const es: SiteContent = {
         id: 'green-specialty',
         name: 'Café verde de especialidad — Excelso EP, SCA 84+',
         description:
-          'Arábica colombiano sin tostar, Excelso preparación europea, malla 14+, lavado, 84+ puntos SCA catados por Q-Grader. Castillo, Colombia y Caturra de Huila, Cauca, Valle del Cauca, Nariño y Quindío. Humedad 10–12 %, densidad 750–800 g/L. Sacos de 70 kg con GrainPro. Muestras de 250 g – 1 kg; lotes aéreos hasta 60 kg; contenedores desde 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Arábica colombiano sin tostar, Excelso preparación europea, malla 14+, lavado, 84+ puntos SCA catados por Q-Grader. Castillo, Colombia y Caturra de Huila. Humedad 10–12 %, densidad 750–800 g/L. Sacos de 70 kg con GrainPro. Muestras de 250 g – 1 kg; lotes aéreos hasta 60 kg; contenedores desde 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,

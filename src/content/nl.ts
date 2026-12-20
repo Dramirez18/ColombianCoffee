@@ -9,12 +9,12 @@ export const nl: SiteContent = {
     home: {
       title: 'Entre Cafés Colombianos | Exporteur van Colombiaanse groene koffie — Excelso EP, SCA 84+',
       description:
-        'Exporteur van Colombiaanse groene en gebrande koffie in Bogotá. Excelso EP screen 14+, SCA 84+ gecupt door een Q-Grader, volledig gewassen, uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Monsters via DHL, pallets en 20\'-containers FOB Cartagena (Atlantische routes) of Buenaventura (Pacifische routes) / CIF. Engels en Spaans.',
+        'Exporteur van Colombiaanse groene en gebrande koffie in Bogotá. Excelso EP screen 14+, SCA 84+ gecupt door een Q-Grader, volledig gewassen, uit Huila. Monsters via DHL, pallets en 20\'-containers FOB Cartagena (Atlantische routes) of Buenaventura (Pacifische routes) / CIF. Engels en Spaans.',
     },
     green: {
       title: 'Colombiaanse groene koffie — Excelso EP, screen 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Specificaties van onze Colombiaanse groene koffie: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, volledig gewassen, 10–12% vocht, 750–800 g/L, zakken van 70 kg met GrainPro-binnenzak. Regio’s: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Specificaties van onze Colombiaanse groene koffie: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, volledig gewassen, 10–12% vocht, 750–800 g/L, zakken van 70 kg met GrainPro-binnenzak. Regio: Huila.',
     },
     products: {
       title: 'Producten — groene, gebrande en gemalen Colombiaanse koffie | Entre Cafés Colombianos',
@@ -62,7 +62,7 @@ export const nl: SiteContent = {
     badge: 'Rechtstreeks uit Colombia · Geregistreerde exporteur',
     title: 'Colombiaanse groene koffie, rechtstreeks geëxporteerd vanuit de oorsprong',
     subtitle:
-      'Excelso EP, screen 14+, SCA 84+ gecupt door een Q-Grader. Volledig gewassen Castillo, Colombia en Caturra uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Monsters per koerier, partijen per luchtvracht tot 60 kg en 20\'-containers FOB Cartagena of Buenaventura, of CIF uw haven.',
+      'Excelso EP, screen 14+, SCA 84+ gecupt door een Q-Grader. Volledig gewassen Castillo, Colombia en Caturra uit Huila. Monsters per koerier, partijen per luchtvracht tot 60 kg en 20\'-containers FOB Cartagena of Buenaventura, of CIF uw haven.',
     cta: 'Bekijk de specificaties van de groene koffie',
   },
 
@@ -141,7 +141,7 @@ export const nl: SiteContent = {
       { label: 'Dichtheid', value: '750–800 g/L.' },
       { label: 'Defecten', value: 'Specialty bereiding: maximaal 5 volledige defecten per 350 g (SCA-beoordeling van groene koffie). Pre-shipmentmonster en typegoedkeuring vóór het laden.' },
       { label: 'Hoogte', value: '1.500–1.900+ meter boven zeeniveau (afhankelijk van de partij).' },
-      { label: 'Oogst', value: 'Lopende oogst. Hoofdoogst september–december; tussenoogst (mitaca) april–juni. In Cauca ligt de piek in april–juli.' },
+      { label: 'Oogst', value: 'Lopende oogst. Hoofdoogst september–december; tussenoogst (mitaca) april–juni.' },
       { label: 'Verpakking', value: 'Zakken van 70 kg van fique / jute met hermetische binnenzak van het type GrainPro. Zakken van 35 kg en big bags van 1.000 kg op aanvraag. Monsters van 250 g – 1 kg, vacuümverpakt.' },
       { label: 'Zakmarkering', value: 'Partijnummer, herkomst, nettogewicht, oogstjaar en de ICO-markeringen op elke zak gestencild.' },
       { label: 'Houdbaarheid', value: '12 maanden vanaf verscheping in hermetische binnenzak, droog en koel opgeslagen.' },
@@ -297,8 +297,8 @@ export const nl: SiteContent = {
         id: 'green-specialty',
         name: 'Specialty groene koffie — Excelso EP, SCA 84+',
         description:
-          'Ongebrande Colombiaanse arabica, Excelso European Preparation, screen 14+, volledig gewassen, 84+ SCA-punten gecupt door een Q-Grader. Castillo, Colombia en Caturra uit Huila, Cauca, Valle del Cauca, Nariño en Quindío. Vochtgehalte 10–12%, dichtheid 750–800 g/L. Zakken van 70 kg met GrainPro-binnenzak. Monsters van 250 g – 1 kg; partijen per luchtvracht tot 60 kg; containers vanaf 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Ongebrande Colombiaanse arabica, Excelso European Preparation, screen 14+, volledig gewassen, 84+ SCA-punten gecupt door een Q-Grader. Castillo, Colombia en Caturra uit Huila. Vochtgehalte 10–12%, dichtheid 750–800 g/L. Zakken van 70 kg met GrainPro-binnenzak. Monsters van 250 g – 1 kg; partijen per luchtvracht tot 60 kg; containers vanaf 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,

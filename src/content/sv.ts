@@ -9,12 +9,12 @@ export const sv: SiteContent = {
     home: {
       title: 'Entre Cafés Colombianos | Colombiansk exportör av råkaffe — Excelso EP, SCA 84+',
       description:
-        'Exportör av colombianskt råkaffe och rostat kaffe i Bogotá. Excelso EP screen 14+, SCA 84+ cuppat av Q-Grader, helt tvättat, från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Prover med DHL, pallar och 20\'-containrar FOB Cartagena (Atlantrutter) eller Buenaventura (Stillahavsrutter) / CIF. Engelska och spanska.',
+        'Exportör av colombianskt råkaffe och rostat kaffe i Bogotá. Excelso EP screen 14+, SCA 84+ cuppat av Q-Grader, helt tvättat, från Huila. Prover med DHL, pallar och 20\'-containrar FOB Cartagena (Atlantrutter) eller Buenaventura (Stillahavsrutter) / CIF. Engelska och spanska.',
     },
     green: {
       title: 'Colombianskt råkaffe — Excelso EP, screen 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Specifikationer för vårt colombianska råkaffe: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, helt tvättat, 10–12 % fukthalt, 750–800 g/L, 70 kg-säckar med GrainPro-innerpåse. Regioner: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Specifikationer för vårt colombianska råkaffe: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, helt tvättat, 10–12 % fukthalt, 750–800 g/L, 70 kg-säckar med GrainPro-innerpåse. Region: Huila.',
     },
     products: {
       title: 'Produkter — colombianskt råkaffe, rostat och malet kaffe | Entre Cafés Colombianos',
@@ -62,7 +62,7 @@ export const sv: SiteContent = {
     badge: 'Direkt från Colombia · Registrerad exportör',
     title: 'Colombianskt råkaffe, exporterat direkt från ursprunget',
     subtitle:
-      'Excelso EP, screen 14+, SCA 84+ cuppat av Q-Grader. Helt tvättad Castillo, Colombia och Caturra från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Prover med kurir, flygpartier upp till 60 kg och 20\'-containrar FOB Cartagena eller Buenaventura, eller CIF till din hamn.',
+      'Excelso EP, screen 14+, SCA 84+ cuppat av Q-Grader. Helt tvättad Castillo, Colombia och Caturra från Huila. Prover med kurir, flygpartier upp till 60 kg och 20\'-containrar FOB Cartagena eller Buenaventura, eller CIF till din hamn.',
     cta: 'Se specifikationerna för råkaffe',
   },
 
@@ -141,7 +141,7 @@ export const sv: SiteContent = {
       { label: 'Densitet', value: '750–800 g/L.' },
       { label: 'Defekter', value: 'Specialkaffeberedning: högst 5 fulla defekter per 350 g (SCA:s gradering av råkaffe). Förskeppningsprov och typgodkännande före lastning.' },
       { label: 'Höjd', value: '1 500–1 900+ meter över havet (beroende på parti).' },
-      { label: 'Skörd', value: 'Aktuell skörd. Huvudskörd september–december; sekundär skörd (mitaca) april–juni. Cauca har sin topp april–juli.' },
+      { label: 'Skörd', value: 'Aktuell skörd. Huvudskörd september–december; sekundär skörd (mitaca) april–juni.' },
       { label: 'Förpackning', value: '70 kg-säckar av fique/jute med hermetisk innerpåse av GrainPro-typ. 35 kg-säckar och storsäckar (big bags) på 1 000 kg på begäran. Prover på 250 g – 1 kg vakuumförpackade.' },
       { label: 'Säckmärkning', value: 'Partinummer, ursprung, nettovikt, skördeår och ICO-märkningen schablonmålade på varje säck.' },
       { label: 'Hållbarhet', value: '12 månader från avskeppning i hermetisk innerpåse, vid torr och sval förvaring.' },
@@ -297,8 +297,8 @@ export const sv: SiteContent = {
         id: 'green-specialty',
         name: 'Råkaffe av specialkvalitet — Excelso EP, SCA 84+',
         description:
-          'Orostad colombiansk arabica, Excelso European Preparation, screen 14+, helt tvättad, 84+ SCA-poäng cuppat av Q-Grader. Castillo, Colombia och Caturra från Huila, Cauca, Valle del Cauca, Nariño och Quindío. Fukthalt 10–12 %, densitet 750–800 g/L. 70 kg-säckar med GrainPro-innerpåse. Prover 250 g – 1 kg; flygpartier upp till 60 kg; containrar från 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Orostad colombiansk arabica, Excelso European Preparation, screen 14+, helt tvättad, 84+ SCA-poäng cuppat av Q-Grader. Castillo, Colombia och Caturra från Huila. Fukthalt 10–12 %, densitet 750–800 g/L. 70 kg-säckar med GrainPro-innerpåse. Prover 250 g – 1 kg; flygpartier upp till 60 kg; containrar från 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,

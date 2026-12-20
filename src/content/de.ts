@@ -9,12 +9,12 @@ export const de: SiteContent = {
     home: {
       title: 'Entre Cafés Colombianos | Exporteur von kolumbianischem Rohkaffee – Excelso EP, SCA 84+',
       description:
-        'Exporteur von kolumbianischem Roh- und Röstkaffee in Bogotá. Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet, vollständig gewaschen, aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Muster per DHL, Paletten und 20\'-Container FOB Cartagena (Atlantikrouten) oder Buenaventura (Pazifikrouten) / CIF. Englisch und Spanisch.',
+        'Exporteur von kolumbianischem Roh- und Röstkaffee in Bogotá. Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet, vollständig gewaschen, aus Huila. Muster per DHL, Paletten und 20\'-Container FOB Cartagena (Atlantikrouten) oder Buenaventura (Pazifikrouten) / CIF. Englisch und Spanisch.',
     },
     green: {
       title: 'Kolumbianischer Rohkaffee – Excelso EP, Siebgröße 14+, SCA 84+ | Entre Cafés Colombianos',
       description:
-        'Spezifikationen unseres kolumbianischen Rohkaffees: Excelso European Preparation, Siebgröße 14+, Castillo/Colombia/Caturra, vollständig gewaschen, 10–12 % Feuchtigkeit, 750–800 g/L, 70-kg-Säcke mit GrainPro-Innensack. Regionen: Huila, Cauca, Valle del Cauca, Nariño, Quindío.',
+        'Spezifikationen unseres kolumbianischen Rohkaffees: Excelso European Preparation, Siebgröße 14+, Castillo/Colombia/Caturra, vollständig gewaschen, 10–12 % Feuchtigkeit, 750–800 g/L, 70-kg-Säcke mit GrainPro-Innensack. Region: Huila.',
     },
     products: {
       title: 'Produkte – Kolumbianischer Rohkaffee, Röstkaffee und gemahlener Kaffee | Entre Cafés Colombianos',
@@ -62,7 +62,7 @@ export const de: SiteContent = {
     badge: 'Direkt aus Kolumbien · Registrierter Exporteur',
     title: 'Kolumbianischer Rohkaffee, direkt aus dem Ursprung exportiert',
     subtitle:
-      'Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet. Vollständig gewaschener Castillo, Colombia und Caturra aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Muster per Kurier, Luftfrachtpartien bis 60 kg und 20\'-Container FOB Cartagena oder Buenaventura oder CIF Ihr Bestimmungshafen.',
+      'Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet. Vollständig gewaschener Castillo, Colombia und Caturra aus Huila. Muster per Kurier, Luftfrachtpartien bis 60 kg und 20\'-Container FOB Cartagena oder Buenaventura oder CIF Ihr Bestimmungshafen.',
     cta: 'Rohkaffee-Spezifikationen ansehen',
   },
 
@@ -141,7 +141,7 @@ export const de: SiteContent = {
       { label: 'Dichte', value: '750–800 g/L.' },
       { label: 'Defekte', value: 'Spezialitätensortierung: höchstens 5 Volldefekte pro 350 g (SCA-Rohkaffeebewertung). Vorverschiffungsmuster und Typmusterfreigabe vor der Verladung.' },
       { label: 'Höhenlage', value: '1.500–1.900+ Meter über dem Meeresspiegel (je nach Partie).' },
-      { label: 'Ernte', value: 'Aktuelle Ernte. Haupternte September–Dezember; Zwischenernte (Mitaca) April–Juni. In Cauca liegt der Höhepunkt zwischen April und Juli.' },
+      { label: 'Ernte', value: 'Aktuelle Ernte. Haupternte September–Dezember; Zwischenernte (Mitaca) April–Juni.' },
       { label: 'Verpackung', value: '70-kg-Säcke aus Fique / Jute mit hermetischem Innensack (Typ GrainPro). 35-kg-Säcke und 1.000-kg-Big-Bags auf Anfrage. Muster 250 g – 1 kg, vakuumverpackt.' },
       { label: 'Sackmarkierung', value: 'Partienummer, Herkunft, Nettogewicht, Erntejahr und die ICO-Kennzeichnung auf jeden Sack schabloniert.' },
       { label: 'Haltbarkeit', value: '12 Monate ab Verschiffung im hermetischen Innensack, trocken und kühl gelagert.' },
@@ -297,8 +297,8 @@ export const de: SiteContent = {
         id: 'green-specialty',
         name: 'Spezialitäten-Rohkaffee – Excelso EP, SCA 84+',
         description:
-          'Ungerösteter kolumbianischer Arabica, Excelso European Preparation, Siebgröße 14+, vollständig gewaschen, 84+ SCA-Punkte, von einem Q-Grader bewertet. Castillo, Colombia und Caturra aus Huila, Cauca, Valle del Cauca, Nariño und Quindío. Feuchtigkeit 10–12 %, Dichte 750–800 g/L. 70-kg-Säcke mit GrainPro-Innensack. Muster 250 g – 1 kg; Luftfrachtpartien bis 60 kg; Container ab 10 t.',
-        origin: 'Huila · Cauca · Valle del Cauca · Nariño · Quindío',
+          'Ungerösteter kolumbianischer Arabica, Excelso European Preparation, Siebgröße 14+, vollständig gewaschen, 84+ SCA-Punkte, von einem Q-Grader bewertet. Castillo, Colombia und Caturra aus Huila. Feuchtigkeit 10–12 %, Dichte 750–800 g/L. 70-kg-Säcke mit GrainPro-Innensack. Muster 250 g – 1 kg; Luftfrachtpartien bis 60 kg; Container ab 10 t.',
+        origin: 'Huila',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
