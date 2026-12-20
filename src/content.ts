@@ -671,10 +671,10 @@ const en: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Commercial green coffee — Excelso / UGQ, SCA 80–83',
+        name: 'Commercial green coffee — Producto de Colombia',
         description:
-          'Clean, sound Colombian green coffee for blends, private label and volume roasting. Excelso or UGQ preparation, screen 14+, fully washed, moisture 10–12%. Containers are priced against the market differential, FOB Cartagena or Buenaventura (depending on the route) or CIF; courier lots on request. By sea, from a half container (10 t, 143 bags) to full 20\' containers (275 bags × 70 kg).',
-        origin: 'Departmental blend — Huila, Cauca, Valle del Cauca, Quindío',
+          'Washed Colombian Arabica, mostly Castillo from Huila and Tolima, exported under the FNC reference "Producto de Colombia": the export category for green coffee outside the Excelso standard. The FNC does not certify this grade, so no cup score is claimed: the technical sheet of each lot (moisture, screen, defects, cup notes) reaches you before shipment, and the bags carry the "Producto de Colombia" mark and the OIC lot number. Moisture 10–12%, 70 kg bags. By sea from a half container (10 t, 143 bags) to full 20\' containers (275 bags × 70 kg), FOB Cartagena or Buenaventura or CIF; courier lots on request. For blends, private label and volume roasting.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -682,9 +682,9 @@ const en: SiteContent = {
         stock: 10000,
         weight: 'Courier lots on request · by sea from 10 t (half 20\') · 19.25 t per full 20\' container',
         active: true,
-        flavorNotes: ['Caramel', 'Chocolate', 'Mild citrus'],
-        altitude: '1,300–1,900 masl',
-        process: 'Fully washed',
+        flavorNotes: [],
+        altitude: 'Varies by lot',
+        process: 'Washed',
       },
       {
         id: 'green-producto-colombia',
@@ -1733,10 +1733,10 @@ const es: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Café verde comercial — Excelso / UGQ, SCA 80–83',
+        name: 'Café verde comercial — Producto de Colombia',
         description:
-          'Café verde colombiano limpio y sano para mezclas, marca propia y tostión en volumen. Preparación Excelso o UGQ, malla 14+, lavado, humedad 10–12 %. Los contenedores se cotizan sobre el diferencial de mercado, FOB Cartagena o Buenaventura (según la ruta) o CIF; lotes courier bajo solicitud. Por mar, desde medio contenedor (10 t, 143 sacos) hasta contenedores de 20\' completos (275 sacos × 70 kg).',
-        origin: 'Mezcla departamental — Huila, Cauca, Valle del Cauca, Quindío',
+          'Arábica colombiano lavado, en su mayoría Castillo de Huila y Tolima, exportado bajo la referencia «Producto de Colombia» de la FNC: la categoría de exportación para el café verde fuera del estándar Excelso. La FNC no certifica esta calidad, por eso no declaramos puntaje de taza: la ficha técnica de cada lote (humedad, malla, defectos, notas de taza) se envía antes del despacho, y los sacos llevan la marcación «Producto de Colombia» y el número de lote OIC. Humedad 10–12 %, sacos de 70 kg. Por mar desde medio contenedor (10 t, 143 sacos) hasta contenedores de 20\' completos (275 sacos × 70 kg), FOB Cartagena o Buenaventura o CIF; lotes courier bajo solicitud. Para mezclas, marca propia y tostión en volumen.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -1744,8 +1744,8 @@ const es: SiteContent = {
         stock: 10000,
         weight: 'Lotes courier bajo solicitud · por mar desde 10 t (medio 20\') · 19,25 t por contenedor de 20\' completo',
         active: true,
-        flavorNotes: ['Caramelo', 'Chocolate', 'Cítrico suave'],
-        altitude: '1.300–1.900 msnm',
+        flavorNotes: [],
+        altitude: 'Según el lote',
         process: 'Lavado',
       },
       {

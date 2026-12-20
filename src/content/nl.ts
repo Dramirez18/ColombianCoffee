@@ -312,10 +312,10 @@ export const nl: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Commerciële groene koffie — Excelso / UGQ, SCA 80–83',
+        name: 'Commerciële groene koffie — Producto de Colombia',
         description:
-          'Schone, gezonde Colombiaanse groene koffie voor blends, private label en branden op volume. Excelso- of UGQ-bereiding, screen 14+, volledig gewassen, vochtgehalte 10–12%. Containers worden geprijsd op basis van het marktdifferentieel, FOB Cartagena of Buenaventura (afhankelijk van de route) of CIF; koerierspartijen op aanvraag. Over zee vanaf een halve container (10 t, 143 zakken) tot volle 20\'-containers (275 zakken × 70 kg).',
-        origin: 'Departementsblend — Huila, Cauca, Valle del Cauca, Quindío',
+          'Gewassen Colombiaanse arabica, vooral Castillo uit Huila en Tolima, geëxporteerd onder de FNC-referentie "Producto de Colombia": de exportcategorie voor groene koffie buiten de Excelso-standaard. De FNC certificeert deze kwaliteit niet, dus claimen we geen cupscore: het technische blad van elke partij (vocht, zeefmaat, defecten, smaaknotities) ontvangt u vóór verzending, en de zakken dragen de markering "Producto de Colombia" en het OIC-partijnummer. Vocht 10–12%, zakken van 70 kg. Over zee vanaf een halve container (10 t, 143 zakken) tot volle 20\'-containers (275 zakken × 70 kg), FOB Cartagena of Buenaventura of CIF; koerierspartijen op aanvraag. Voor blends, private label en branden op volume.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -323,9 +323,9 @@ export const nl: SiteContent = {
         stock: 10000,
         weight: 'Koerierspartijen op aanvraag · over zee vanaf 10 t (halve 20\') · 19,25 t per volle 20\'-container',
         active: true,
-        flavorNotes: ['Karamel', 'Chocolade', 'Milde citrus'],
-        altitude: '1.300–1.900 m boven zeeniveau',
-        process: 'Volledig gewassen',
+        flavorNotes: [],
+        altitude: 'Verschilt per partij',
+        process: 'Gewassen',
       },
       {
         id: 'green-producto-colombia',

@@ -312,10 +312,10 @@ export const sv: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Råkaffe av kommersiell kvalitet — Excelso / UGQ, SCA 80–83',
+        name: 'Råkaffe av kommersiell kvalitet — Producto de Colombia',
         description:
-          'Rent och sunt colombianskt råkaffe för blandningar, private label och volymrostning. Excelso- eller UGQ-beredning, screen 14+, helt tvättat, fukthalt 10–12 %. Containrar prissätts mot marknadens differential, FOB Cartagena eller Buenaventura (beroende på rutt) eller CIF; kurirpartier på begäran. Sjöledes från en halv container (10 t, 143 säckar) till hela 20\'-containrar (275 säckar × 70 kg).',
-        origin: 'Departementsblandning — Huila, Cauca, Valle del Cauca, Quindío',
+          'Tvättad colombiansk arabica, mest Castillo från Huila och Tolima, exporterad under FNC-referensen ”Producto de Colombia”: exportkategorin för råkaffe utanför Excelso-standarden. FNC certifierar inte denna kvalitet, så vi anger ingen cuppingpoäng: varje partis tekniska blad (fukt, siktstorlek, defekter, smaknoter) skickas till er före avsändning, och säckarna märks ”Producto de Colombia” med OIC-partinummer. Fukt 10–12 %, säckar om 70 kg. Sjövägen från en halv container (10 t, 143 säckar) till fulla 20\'-containrar (275 säckar × 70 kg), FOB Cartagena eller Buenaventura eller CIF; kurirpartier på begäran. För blandningar, private label och volymrostning.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -323,9 +323,9 @@ export const sv: SiteContent = {
         stock: 10000,
         weight: 'Kurirpartier på begäran · sjöledes från 10 t (halv 20\') · 19,25 t per hel 20\'-container',
         active: true,
-        flavorNotes: ['Karamell', 'Choklad', 'Mild citrus'],
-        altitude: '1 300–1 900 m ö.h.',
-        process: 'Helt tvättad',
+        flavorNotes: [],
+        altitude: 'Varierar per parti',
+        process: 'Tvättad',
       },
       {
         id: 'green-producto-colombia',

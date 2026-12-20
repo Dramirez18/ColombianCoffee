@@ -312,10 +312,10 @@ export const de: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Rohkaffee in Handelsqualität – Excelso / UGQ, SCA 80–83',
+        name: 'Rohkaffee in Handelsqualität – Producto de Colombia',
         description:
-          'Sauberer, einwandfreier kolumbianischer Rohkaffee für Blends, Private Label und Röstungen in großen Mengen. Excelso- oder UGQ-Sortierung, Siebgröße 14+, vollständig gewaschen, Feuchtigkeit 10–12 %. Container werden auf Basis des Marktdifferenzials kalkuliert, FOB Cartagena oder Buenaventura (je nach Route) oder CIF; Kurierpartien auf Anfrage. Auf dem Seeweg vom halben Container (10 t, 143 Säcke) bis zu vollen 20\'-Containern (275 Säcke × 70 kg).',
-        origin: 'Mischung aus Departamentos – Huila, Cauca, Valle del Cauca, Quindío',
+          'Gewaschener kolumbianischer Arabica, überwiegend Castillo aus Huila und Tolima, exportiert unter der FNC-Referenz „Producto de Colombia“: der Exportkategorie für Rohkaffee außerhalb des Excelso-Standards. Die FNC zertifiziert diese Qualität nicht, daher geben wir keinen Cupping-Score an: Das technische Datenblatt jeder Partie (Feuchte, Siebgröße, Defekte, Geschmacksnoten) erhalten Sie vor dem Versand, und die Säcke tragen die Kennzeichnung „Producto de Colombia“ und die OIC-Partienummer. Feuchte 10–12 %, Säcke à 70 kg. Per Schiff ab einem halben Container (10 t, 143 Säcke) bis zum vollen 20\'-Container (275 Säcke × 70 kg), FOB Cartagena oder Buenaventura oder CIF; Kurierpartien auf Anfrage. Für Mischungen, Private Label und Röstung in großen Mengen.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -323,9 +323,9 @@ export const de: SiteContent = {
         stock: 10000,
         weight: 'Kurierpartien auf Anfrage · per Seefracht ab 10 t (halber 20\') · 19,25 t pro vollem 20\'-Container',
         active: true,
-        flavorNotes: ['Karamell', 'Schokolade', 'Milde Zitrusnoten'],
-        altitude: '1.300–1.900 m ü. M.',
-        process: 'Vollständig gewaschen',
+        flavorNotes: [],
+        altitude: 'Je nach Partie',
+        process: 'Gewaschen',
       },
       {
         id: 'green-producto-colombia',

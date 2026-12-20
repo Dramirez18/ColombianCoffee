@@ -312,10 +312,10 @@ export const fr: SiteContent = {
       },
       {
         id: 'green-commercial',
-        name: 'Café vert commercial — Excelso / UGQ, SCA 80–83',
+        name: 'Café vert commercial — Producto de Colombia',
         description:
-          'Café vert colombien propre et sain pour les assemblages, la marque blanche et la torréfaction en volume. Préparation Excelso ou UGQ, crible 14+, entièrement lavé, humidité 10–12 %. Les conteneurs sont cotés sur le différentiel du marché, FOB Cartagena ou Buenaventura (selon la route) ou CIF ; lots express sur demande. Par voie maritime, d’un demi-conteneur (10 t, 143 sacs) à des conteneurs 20\' complets (275 sacs × 70 kg).',
-        origin: 'Assemblage départemental — Huila, Cauca, Valle del Cauca, Quindío',
+          'Arabica colombien lavé, principalement Castillo du Huila et du Tolima, exporté sous la référence FNC « Producto de Colombia » : la catégorie d’exportation du café vert hors du standard Excelso. La FNC ne certifie pas cette qualité, nous n’annonçons donc aucun score en tasse : la fiche technique de chaque lot (humidité, calibre, défauts, notes en tasse) vous est envoyée avant l’expédition, et les sacs portent la marque « Producto de Colombia » et le numéro de lot OIC. Humidité 10–12 %, sacs de 70 kg. Par mer, du demi-conteneur (10 t, 143 sacs) au conteneur 20\' complet (275 sacs × 70 kg), FOB Cartagena ou Buenaventura ou CIF ; lots express sur demande. Pour les assemblages, la marque blanche et la torréfaction en volume.',
+        origin: 'Huila · Tolima',
         roastLevel: 'green',
         price: 0,
         wholesaleDiscount: 0,
@@ -323,9 +323,9 @@ export const fr: SiteContent = {
         stock: 10000,
         weight: 'Lots express sur demande · par mer dès 10 t (demi 20\') · 19,25 t par conteneur 20\' complet',
         active: true,
-        flavorNotes: ['Caramel', 'Chocolat', 'Agrumes doux'],
-        altitude: '1 300–1 900 m d’altitude',
-        process: 'Entièrement lavé',
+        flavorNotes: [],
+        altitude: 'Selon le lot',
+        process: 'Lavé',
       },
       {
         id: 'green-producto-colombia',
