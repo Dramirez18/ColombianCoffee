@@ -393,7 +393,7 @@ const en: SiteContent = {
     profiles: {
       title: 'Cup Profiles — Colombian Green Coffee: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Cup profiles of the Colombian green coffees we offer: Huila (Acevedo) 86+, Selecto 84+ from Huila, Cauca, Valle del Cauca and Quindío, Tolima Castillo 84.75 and a Nariño lot at 84.5. Flavour notes, cupping scores, origin and process.',
+        'Cup profiles of the Colombian green coffees we offer: Huila (Acevedo) 86+, Selecto 84+ from Huila, Tolima Castillo 84.75 and a Nariño lot at 84.5. Flavour notes, cupping scores, origin and process.',
     },
     privacy: {
       title: 'Personal Data Protection Policy | Entre Cafés Colombianos',
@@ -896,7 +896,7 @@ const en: SiteContent = {
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Most basic export grade · below Excelso · no cup score · lot sheet before shipment', inText: 'Producto de Colombia green coffee' },
       'green-basic': { name: 'Basic green coffee', detail: 'Huila · consumption grade · more defects, Colombian cup character · no cup score · see its cup profile', inText: 'basic green coffee' },
-      'green-excelso': { name: 'Excelso green coffee', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'Excelso green coffee' },
+      'green-excelso': { name: 'Excelso green coffee', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'Excelso green coffee' },
       'green-supremo': { name: 'Supremo green coffee', detail: 'Huila · Acevedo, 1,580 masl · washed · SCA 86+', inText: 'Supremo green coffee' },
       'roasted-castillo': { name: 'Castillo roasted coffee', detail: 'Whole bean · medium roast · 1 kg valve bags, unbranded', inText: 'Castillo roasted coffee' },
       'roasted-bourbon': { name: 'Bourbon roasted coffee', detail: 'Bourbon varieties · whole bean · 1 kg valve bags, unbranded', inText: 'Bourbon roasted coffee' },
@@ -1028,18 +1028,18 @@ const en: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Sugarcane', 'Panela', 'Mandarin', 'Orange', 'Creamy body', 'Aromatic', 'Floral'],
         summary:
           'A sweet, aromatic cup: sugarcane and panela, citrus acidity with mandarin or orange notes, creamy body and floral notes. Clean, balanced and long-lasting. Scored by a Q-Grader cupper.',
         facts: ['Green coffee · mainly Castillo', 'Beans above screen 14', 'Electronic defect sorting'],
-        origin: 'Huila, Cauca, Valle del Cauca and Quindío',
+        origin: 'Huila',
         acidity: 'Citrus, with mandarin or orange notes',
         process: 'Washed',
         specsTitle: 'Origin and specification',
         specs: [
-          { label: 'Origin', value: 'Huila, Cauca, Valle del Cauca and Quindío, blended according to the harvest' },
+          { label: 'Origin', value: 'Huila' },
           { label: 'Variety', value: 'Mainly Castillo' },
           { label: 'Presentation', value: 'Green coffee (unroasted), 100% Arabica' },
           { label: 'Bean size', value: 'Above screen 14' },
@@ -1457,7 +1457,7 @@ const es: SiteContent = {
     profiles: {
       title: 'Perfiles de taza — Café verde colombiano: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Perfiles de taza de los cafés verdes colombianos que ofrecemos: Huila (Acevedo) 86+, Selecto 84+ de Huila, Cauca, Valle del Cauca y Quindío, Tolima Castillo 84,75 y un lote de Nariño de 84,5. Notas en taza, puntaje de cata, origen y proceso.',
+        'Perfiles de taza de los cafés verdes colombianos que ofrecemos: Huila (Acevedo) 86+, Selecto 84+ de Huila, Tolima Castillo 84,75 y un lote de Nariño de 84,5. Notas en taza, puntaje de cata, origen y proceso.',
     },
     privacy: {
       title: 'Política de tratamiento de datos personales | Entre Cafés Colombianos',
@@ -1960,7 +1960,7 @@ const es: SiteContent = {
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Calidad de exportación más básica · por debajo del Excelso · sin puntaje de taza · ficha del lote antes del despacho', inText: 'café verde Producto de Colombia' },
       'green-basic': { name: 'Café verde básico', detail: 'Huila · café de consumo · más defectos, sabor de taza colombiano · sin puntaje de taza · vea su perfil de taza', inText: 'café verde básico' },
-      'green-excelso': { name: 'Café verde Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'café verde Excelso' },
+      'green-excelso': { name: 'Café verde Excelso', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'café verde Excelso' },
       'green-supremo': { name: 'Café verde Supremo', detail: 'Huila · Acevedo, 1.580 msnm · lavado · SCA 86+', inText: 'café verde Supremo' },
       'roasted-castillo': { name: 'Café tostado Castillo', detail: 'En grano · tostión media · bolsas de 1 kg con válvula, sin marca', inText: 'café tostado Castillo' },
       'roasted-bourbon': { name: 'Café tostado Bourbon', detail: 'Variedades Bourbon · en grano · bolsas de 1 kg con válvula, sin marca', inText: 'café tostado Bourbon' },
@@ -2092,18 +2092,18 @@ const es: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Caña de azúcar', 'Panela', 'Mandarina', 'Naranja', 'Cuerpo cremoso', 'Aromático', 'Floral'],
         summary:
           'Una taza dulce y aromática: caña de azúcar y panela, acidez cítrica con matices de mandarina o naranja, cuerpo cremoso y notas florales. Limpia, balanceada y de alta persistencia. Evaluada por catador Q-Grader.',
         facts: ['Café verde · principalmente Castillo', 'Grano superior a malla 14', 'Selección electrónica de defectos'],
-        origin: 'Huila, Cauca, Valle del Cauca y Quindío',
+        origin: 'Huila',
         acidity: 'Cítrica, con matices de mandarina o naranja',
         process: 'Lavado',
         specsTitle: 'Origen y especificación',
         specs: [
-          { label: 'Origen', value: 'Huila, Cauca, Valle del Cauca y Quindío, en blends según la cosecha' },
+          { label: 'Origen', value: 'Huila' },
           { label: 'Variedad', value: 'Principalmente Castillo' },
           { label: 'Presentación', value: 'Café verde en almendra, 100 % arábica' },
           { label: 'Tamaño de grano', value: 'Superior a malla 14' },

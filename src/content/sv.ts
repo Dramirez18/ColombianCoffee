@@ -34,7 +34,7 @@ export const sv: SiteContent = {
     profiles: {
       title: 'Smakprofiler — colombianskt råkaffe: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Smakprofiler för det colombianska råkaffe vi erbjuder: Huila (Acevedo) 86+, Selecto 84+ från Huila, Cauca, Valle del Cauca och Quindío, Tolima Castillo 84,75 och ett parti från Nariño på 84,5. Smaknoter, cuppingpoäng, ursprung och process.',
+        'Smakprofiler för det colombianska råkaffe vi erbjuder: Huila (Acevedo) 86+, Selecto 84+ från Huila, Tolima Castillo 84,75 och ett parti från Nariño på 84,5. Smaknoter, cuppingpoäng, ursprung och process.',
     },
     privacy: {
       title: 'Policy för skydd av personuppgifter | Entre Cafés Colombianos',
@@ -537,7 +537,7 @@ export const sv: SiteContent = {
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Enklaste exportkvalitet · under Excelso · utan cuppingpoäng · partiblad före avsändning', inText: 'råkaffe Producto de Colombia' },
       'green-basic': { name: 'Råkaffe Bas', detail: 'Huila · konsumtionskvalitet · fler defekter, colombiansk koppkaraktär · utan cuppingpoäng · se smakprofilen', inText: 'råkaffe Bas' },
-      'green-excelso': { name: 'Råkaffe Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'råkaffe Excelso' },
+      'green-excelso': { name: 'Råkaffe Excelso', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'råkaffe Excelso' },
       'green-supremo': { name: 'Råkaffe Supremo', detail: 'Huila · Acevedo, 1 580 m ö.h. · tvättat · SCA 86+', inText: 'råkaffe Supremo' },
       'roasted-castillo': { name: 'Rostat kaffe Castillo', detail: 'Hela bönor · medelrostat · 1 kg-påsar med ventil, omärkta', inText: 'rostat kaffe Castillo' },
       'roasted-bourbon': { name: 'Rostat kaffe Bourbon', detail: 'Bourbon-varieteter · hela bönor · 1 kg-påsar med ventil, omärkta', inText: 'rostat kaffe Bourbon' },
@@ -669,18 +669,18 @@ export const sv: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Sockerrör', 'Panela', 'Mandarin', 'Apelsin', 'Krämig kropp', 'Aromatisk', 'Blommig'],
         summary:
           'En söt, aromatisk kopp: sockerrör och panela, citrussyrlighet med toner av mandarin eller apelsin, krämig kropp och blommiga toner. Ren, balanserad och med lång eftersmak. Bedömd av en Q-Grader.',
         facts: ['Råkaffe · huvudsakligen Castillo', 'Bönor över screen 14', 'Elektronisk sortering av defekter'],
-        origin: 'Huila, Cauca, Valle del Cauca och Quindío',
+        origin: 'Huila',
         acidity: 'Citrus, med toner av mandarin eller apelsin',
         process: 'Tvättad',
         specsTitle: 'Ursprung och specifikation',
         specs: [
-          { label: 'Ursprung', value: 'Huila, Cauca, Valle del Cauca och Quindío, blandat efter skörd' },
+          { label: 'Ursprung', value: 'Huila' },
           { label: 'Varietet', value: 'Huvudsakligen Castillo' },
           { label: 'Leveransform', value: 'Råkaffe (orostat), 100 % arabica' },
           { label: 'Bönstorlek', value: 'Över screen 14' },

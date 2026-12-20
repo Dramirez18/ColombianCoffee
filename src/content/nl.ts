@@ -34,7 +34,7 @@ export const nl: SiteContent = {
     profiles: {
       title: 'Smaakprofielen — Colombiaanse groene koffie: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Smaakprofielen van de Colombiaanse groene koffies die wij aanbieden: Huila (Acevedo) 86+, Selecto 84+ uit Huila, Cauca, Valle del Cauca en Quindío, Tolima Castillo 84,75 en een partij uit Nariño met 84,5. Smaaknoten, cuppingscores, herkomst en proces.',
+        'Smaakprofielen van de Colombiaanse groene koffies die wij aanbieden: Huila (Acevedo) 86+, Selecto 84+ uit Huila, Tolima Castillo 84,75 en een partij uit Nariño met 84,5. Smaaknoten, cuppingscores, herkomst en proces.',
     },
     privacy: {
       title: 'Beleid voor de bescherming van persoonsgegevens | Entre Cafés Colombianos',
@@ -537,7 +537,7 @@ export const nl: SiteContent = {
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Meest eenvoudige exportkwaliteit · onder Excelso · zonder cupscore · partijblad vóór verzending', inText: 'groene koffie Producto de Colombia' },
       'green-basic': { name: 'Groene koffie Basis', detail: 'Huila · consumptiekwaliteit · meer defecten, Colombiaans kopkarakter · zonder cupscore · zie het smaakprofiel', inText: 'groene koffie Basis' },
-      'green-excelso': { name: 'Groene koffie Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'groene koffie Excelso' },
+      'green-excelso': { name: 'Groene koffie Excelso', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'groene koffie Excelso' },
       'green-supremo': { name: 'Groene koffie Supremo', detail: 'Huila · Acevedo, 1.580 m boven zeeniveau · gewassen · SCA 86+', inText: 'groene koffie Supremo' },
       'roasted-castillo': { name: 'Gebrande koffie Castillo', detail: 'Hele bonen · medium branding · zakken van 1 kg met ventiel, zonder merk', inText: 'gebrande koffie Castillo' },
       'roasted-bourbon': { name: 'Gebrande koffie Bourbon', detail: 'Bourbon-variëteiten · hele bonen · zakken van 1 kg met ventiel, zonder merk', inText: 'gebrande koffie Bourbon' },
@@ -669,18 +669,18 @@ export const nl: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Suikerriet', 'Panela', 'Mandarijn', 'Sinaasappel', 'Romige body', 'Aromatisch', 'Bloemig'],
         summary:
           'Een zoete, aromatische kop: suikerriet en panela, citrusachtige aciditeit met tonen van mandarijn of sinaasappel, romige body en bloemige tonen. Schoon, gebalanceerd en lang aanhoudend. Beoordeeld door een Q-Grader.',
         facts: ['Groene koffie · voornamelijk Castillo', 'Bonen boven screen 14', 'Elektronische sortering op defecten'],
-        origin: 'Huila, Cauca, Valle del Cauca en Quindío',
+        origin: 'Huila',
         acidity: 'Citrus, met tonen van mandarijn of sinaasappel',
         process: 'Gewassen',
         specsTitle: 'Herkomst en specificatie',
         specs: [
-          { label: 'Herkomst', value: 'Huila, Cauca, Valle del Cauca en Quindío, samengesteld naargelang de oogst' },
+          { label: 'Herkomst', value: 'Huila' },
           { label: 'Variëteit', value: 'Voornamelijk Castillo' },
           { label: 'Productvorm', value: 'Groene koffie (ongebrand), 100% arabica' },
           { label: 'Boongrootte', value: 'Boven screen 14' },

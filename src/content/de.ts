@@ -34,7 +34,7 @@ export const de: SiteContent = {
     profiles: {
       title: 'Geschmacksprofile – Kolumbianischer Rohkaffee: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Geschmacksprofile der kolumbianischen Rohkaffees, die wir anbieten: Huila (Acevedo) 86+, Selecto 84+ aus Huila, Cauca, Valle del Cauca und Quindío, Tolima Castillo 84,75 und eine Partie aus Nariño mit 84,5. Aromanoten, Cupping-Scores, Herkunft und Aufbereitung.',
+        'Geschmacksprofile der kolumbianischen Rohkaffees, die wir anbieten: Huila (Acevedo) 86+, Selecto 84+ aus Huila, Tolima Castillo 84,75 und eine Partie aus Nariño mit 84,5. Aromanoten, Cupping-Scores, Herkunft und Aufbereitung.',
     },
     privacy: {
       title: 'Richtlinie zum Schutz personenbezogener Daten | Entre Cafés Colombianos',
@@ -537,7 +537,7 @@ export const de: SiteContent = {
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Einfachste Exportqualität · unter Excelso · ohne Cupping-Score · Partiedatenblatt vor dem Versand', inText: 'Rohkaffee Producto de Colombia' },
       'green-basic': { name: 'Rohkaffee Basis', detail: 'Huila · Konsumqualität · mehr Defekte, kolumbianischer Tassencharakter · ohne Cupping-Score · siehe Geschmacksprofil', inText: 'Rohkaffee Basis' },
-      'green-excelso': { name: 'Rohkaffee Excelso', detail: 'Selecto: Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'Rohkaffee Excelso' },
+      'green-excelso': { name: 'Rohkaffee Excelso', detail: 'Selecto: Huila · Excelso EP · SCA 84+', inText: 'Rohkaffee Excelso' },
       'green-supremo': { name: 'Rohkaffee Supremo', detail: 'Huila · Acevedo, 1.580 m ü. M. · gewaschen · SCA 86+', inText: 'Rohkaffee Supremo' },
       'roasted-castillo': { name: 'Röstkaffee Castillo', detail: 'Ganze Bohne · mittlere Röstung · 1-kg-Ventilbeutel, neutral', inText: 'Röstkaffee Castillo' },
       'roasted-bourbon': { name: 'Röstkaffee Bourbon', detail: 'Bourbon-Varietäten · ganze Bohne · 1-kg-Ventilbeutel, neutral', inText: 'Röstkaffee Bourbon' },
@@ -669,18 +669,18 @@ export const de: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Zuckerrohr', 'Panela', 'Mandarine', 'Orange', 'Cremiger Körper', 'Aromatisch', 'Floral'],
         summary:
           'Eine süße, aromatische Tasse: Zuckerrohr und Panela, Zitrussäure mit Noten von Mandarine oder Orange, cremiger Körper und florale Noten. Sauber, ausgewogen und lang anhaltend. Bewertet von einem Q-Grader.',
         facts: ['Rohkaffee · überwiegend Castillo', 'Bohnen über Siebgröße 14', 'Elektronische Defektsortierung'],
-        origin: 'Huila, Cauca, Valle del Cauca und Quindío',
+        origin: 'Huila',
         acidity: 'Zitrisch, mit Noten von Mandarine oder Orange',
         process: 'Gewaschen',
         specsTitle: 'Herkunft und Spezifikation',
         specs: [
-          { label: 'Herkunft', value: 'Huila, Cauca, Valle del Cauca und Quindío, je nach Ernte gemischt' },
+          { label: 'Herkunft', value: 'Huila' },
           { label: 'Varietät', value: 'Überwiegend Castillo' },
           { label: 'Lieferform', value: 'Rohkaffee (ungeröstet), 100 % Arabica' },
           { label: 'Bohnengröße', value: 'Über Siebgröße 14' },

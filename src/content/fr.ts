@@ -34,7 +34,7 @@ export const fr: SiteContent = {
     profiles: {
       title: 'Profils en tasse — café vert colombien : Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
       description:
-        'Profils en tasse des cafés verts colombiens que nous proposons : Huila (Acevedo) 86+, Selecto 84+ du Huila, du Cauca, du Valle del Cauca et du Quindío, Tolima Castillo 84,75 et un lot du Nariño à 84,5. Notes aromatiques, scores de dégustation, origine et procédé.',
+        'Profils en tasse des cafés verts colombiens que nous proposons : Huila (Acevedo) 86+, Selecto 84+ du Huila, Tolima Castillo 84,75 et un lot du Nariño à 84,5. Notes aromatiques, scores de dégustation, origine et procédé.',
     },
     privacy: {
       title: 'Politique de protection des données personnelles | Entre Cafés Colombianos',
@@ -537,7 +537,7 @@ export const fr: SiteContent = {
     products: {
       'green-pdc': { name: 'Producto de Colombia', detail: 'Qualité d’exportation la plus simple · sous l’Excelso · sans score en tasse · fiche du lot avant l’expédition', inText: 'café vert Producto de Colombia' },
       'green-basic': { name: 'Café vert basique', detail: 'Huila · qualité consommation · plus de défauts, caractère colombien en tasse · sans score · voir son profil en tasse', inText: 'café vert basique' },
-      'green-excelso': { name: 'Café vert Excelso', detail: 'Selecto : Huila, Cauca, Valle, Quindío · Excelso EP · SCA 84+', inText: 'café vert Excelso' },
+      'green-excelso': { name: 'Café vert Excelso', detail: 'Selecto : Huila · Excelso EP · SCA 84+', inText: 'café vert Excelso' },
       'green-supremo': { name: 'Café vert Supremo', detail: 'Huila · Acevedo, 1 580 m d’altitude · lavé · SCA 86+', inText: 'café vert Supremo' },
       'roasted-castillo': { name: 'Café torréfié Castillo', detail: 'En grains · torréfaction moyenne · sachets de 1 kg avec valve, sans marque', inText: 'café torréfié Castillo' },
       'roasted-bourbon': { name: 'Café torréfié Bourbon', detail: 'Variétés Bourbon · en grains · sachets de 1 kg avec valve, sans marque', inText: 'café torréfié Bourbon' },
@@ -669,18 +669,18 @@ export const fr: SiteContent = {
         id: 'selecto',
         name: 'Selecto',
         grade: 'Excelso EP',
-        subtitle: 'Huila · Cauca · Valle del Cauca · Quindío',
+        subtitle: 'Huila',
         score: '84+',
         notes: ['Canne à sucre', 'Panela', 'Mandarine', 'Orange', 'Corps crémeux', 'Aromatique', 'Floral'],
         summary:
           'Une tasse sucrée et aromatique : canne à sucre et panela, acidité citrique aux notes de mandarine ou d’orange, corps crémeux et notes florales. Propre, équilibrée et persistante. Évaluée par un dégustateur Q-Grader.',
         facts: ['Café vert · principalement Castillo', 'Grains au-dessus du crible 14', 'Tri électronique des défauts'],
-        origin: 'Huila, Cauca, Valle del Cauca et Quindío',
+        origin: 'Huila',
         acidity: 'Citrique, aux notes de mandarine ou d’orange',
         process: 'Lavé',
         specsTitle: 'Origine et spécification',
         specs: [
-          { label: 'Origine', value: 'Huila, Cauca, Valle del Cauca et Quindío, assemblés selon la récolte' },
+          { label: 'Origine', value: 'Huila' },
           { label: 'Variété', value: 'Principalement Castillo' },
           { label: 'Présentation', value: 'Café vert (non torréfié), 100 % arabica' },
           { label: 'Taille des grains', value: 'Au-dessus du crible 14' },
