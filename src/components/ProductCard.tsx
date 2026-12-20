@@ -92,15 +92,15 @@ export default function ProductCard({ product, lang, onZoom }: ProductCardProps)
         {/* Specs */}
         <dl className="grid grid-cols-2 gap-2 text-xs text-coffee-600 mb-4 pb-4 border-b border-coffee-100">
           <div>
-            <dt className="block text-[10px] uppercase tracking-wider text-coffee-400">{c.altitude}</dt>
+            <dt className="block text-[10px] uppercase tracking-wider text-coffee-500">{c.altitude}</dt>
             <dd className="font-semibold">{product.altitude}</dd>
           </div>
           <div>
-            <dt className="block text-[10px] uppercase tracking-wider text-coffee-400">{c.process}</dt>
+            <dt className="block text-[10px] uppercase tracking-wider text-coffee-500">{c.process}</dt>
             <dd className="font-semibold">{product.process}</dd>
           </div>
           <div className="col-span-2">
-            <dt className="block text-[10px] uppercase tracking-wider text-coffee-400">{c.sampleSize}</dt>
+            <dt className="block text-[10px] uppercase tracking-wider text-coffee-500">{c.sampleSize}</dt>
             <dd className="font-semibold">{product.weight}</dd>
           </div>
         </dl>

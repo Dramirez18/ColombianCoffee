@@ -3,22 +3,19 @@ import { MessageCircle, Mail } from 'lucide-react';
 import { SpecRow } from '../content';
 import { COMPANY } from '../constants';
 
-/** Centered page header used by every content page. */
-export function PageHeader({ eyebrow, title, lead }: { eyebrow?: string; title: string; lead?: string }) {
+/**
+ * Centered page header used by every content page. The `eyebrow` prop is accepted for
+ * compatibility but no longer rendered: the title and lead carry the facts themselves.
+ */
+export function PageHeader({ title, lead }: { eyebrow?: string; title: string; lead?: string }) {
   return (
-    <div className="text-center mb-14 lg:mb-16">
-      {eyebrow && (
-        <span className="inline-block text-xs uppercase tracking-[0.3em] text-gold-500 font-semibold mb-4">
-          {eyebrow}
-        </span>
-      )}
-      <h1 className="text-3xl md:text-5xl font-display font-bold text-coffee-900 mb-5 leading-tight">
+    <div className="text-center mb-12 lg:mb-14">
+      <h1 className="text-3xl md:text-5xl font-display font-bold text-coffee-900 mb-5 leading-tight text-balance">
         {title}
       </h1>
       {lead && (
-        <p className="text-coffee-500 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">{lead}</p>
+        <p className="text-coffee-600 max-w-2xl mx-auto text-base md:text-lg leading-relaxed">{lead}</p>
       )}
-      <div className="w-16 h-0.5 bg-gold-500 mx-auto mt-8" aria-hidden="true" />
     </div>
   );
 }
@@ -38,7 +35,7 @@ export function SpecTable({ rows }: { rows: SpecRow[] }) {
     <dl className="bg-white rounded-2xl shadow-md overflow-hidden divide-y divide-coffee-100">
       {rows.map((row) => (
         <div key={row.label} className="grid grid-cols-1 sm:grid-cols-[200px_1fr] md:grid-cols-[240px_1fr] gap-1 sm:gap-6 px-5 sm:px-6 py-4">
-          <dt className="text-xs uppercase tracking-wider text-coffee-400 font-semibold sm:pt-0.5">{row.label}</dt>
+          <dt className="text-xs uppercase tracking-wider text-coffee-500 font-semibold sm:pt-0.5">{row.label}</dt>
           <dd className="text-sm md:text-[15px] text-coffee-800 leading-relaxed m-0">{row.value}</dd>
         </div>
       ))}

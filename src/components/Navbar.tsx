@@ -57,7 +57,7 @@ export default function Navbar({ lang, setLang, activeTab, navigate }: NavbarPro
             <span className="flex flex-col leading-none">
               <span className="text-[10px] uppercase tracking-[0.25em] text-gold-300 font-medium">Entre Cafés</span>
               <span className="text-base font-display font-bold text-gold-400 -mt-0.5">Colombianos</span>
-              <span className="text-[9px] uppercase tracking-[0.2em] text-coffee-200 font-medium -mt-0.5">Green Coffee Exporters</span>
+              <span className="max-[359px]:hidden text-[9px] uppercase tracking-[0.2em] text-coffee-200 font-medium -mt-0.5">Green Coffee Exporters</span>
             </span>
           </Link>
 

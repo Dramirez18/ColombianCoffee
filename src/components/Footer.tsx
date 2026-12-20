@@ -42,11 +42,11 @@ export default function Footer({ lang, navigate }: FooterProps) {
             </div>
             <p className="text-sm text-coffee-300 leading-relaxed italic mb-2">"{COMPANY.tagline}"</p>
             <p className="text-sm text-coffee-300 leading-relaxed">{t(lang, 'footer_tagline')}</p>
-            <div className="flex items-center gap-2 mt-3 text-xs text-coffee-400">
+            <div className="flex items-center gap-2 mt-3 text-xs text-coffee-300">
               <ShieldCheck className="w-4 h-4 text-gold-400" />
               <span>FNC registered exporter · INVIMA {COMPANY.registroSanitario}</span>
             </div>
-            <p className="text-xs text-coffee-400 mt-1">
+            <p className="text-xs text-coffee-300 mt-1">
               {COMPANY.grade} · {COMPANY.scaScore} · {COMPANY.altitude}
             </p>
           </div>
@@ -71,7 +71,7 @@ export default function Footer({ lang, navigate }: FooterProps) {
             <ul className="space-y-3">
               <li className="text-sm text-coffee-300 font-medium">
                 {COMPANY.contact.name}
-                <span className="block text-xs text-coffee-400">{COMPANY.contact.role}</span>
+                <span className="block text-xs text-coffee-300">{COMPANY.contact.role}</span>
               </li>
               <li className="flex items-center gap-2 text-sm text-coffee-300">
                 <MessageCircle className="w-4 h-4 text-gold-400 shrink-0" />
@@ -99,18 +99,18 @@ export default function Footer({ lang, navigate }: FooterProps) {
           <div>
             <h4 className="text-white font-semibold mb-4">{t(lang, 'footer_export_markets')}</h4>
             <p className="text-sm text-coffee-300 mb-4">{t(lang, 'footer_export_markets_text')}</p>
-            <p className="text-xs text-coffee-400">{COMPANY.regions}</p>
+            <p className="text-xs text-coffee-300">{COMPANY.regions}</p>
           </div>
         </div>
 
         {/* Bottom */}
         <div className="border-t border-coffee-800 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-xs text-coffee-400">
+          <p className="text-xs text-coffee-300">
             &copy; {new Date().getFullYear()} {COMPANY.legalName}. {t(lang, 'footer_rights')}
           </p>
           <div className="flex items-center gap-2">
             <img src="https://flagcdn.com/w40/co.png" alt={content(lang).common.colombia} className="w-6 h-4 rounded-sm object-cover" />
-            <span className="text-xs text-coffee-400">{COMPANY.slogan}</span>
+            <span className="text-xs text-coffee-300">{COMPANY.slogan}</span>
           </div>
         </div>
       </div>

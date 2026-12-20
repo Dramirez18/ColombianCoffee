@@ -65,23 +65,23 @@ export default function GreenCoffee({ lang, navigate }: Props) {
                 <dl className="space-y-3 text-sm text-coffee-700">
                   <div className="flex gap-2">
                     <Mountain className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" />
-                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-400">{g.regionLabels.altitude}</dt><dd>{r.altitude}</dd></div>
+                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-500">{g.regionLabels.altitude}</dt><dd>{r.altitude}</dd></div>
                   </div>
                   <div className="flex gap-2">
                     <Calendar className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" />
-                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-400">{g.regionLabels.harvest}</dt><dd>{r.harvest}</dd></div>
+                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-500">{g.regionLabels.harvest}</dt><dd>{r.harvest}</dd></div>
                   </div>
                   <div className="flex gap-2">
                     <Leaf className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" />
-                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-400">{g.regionLabels.varieties}</dt><dd>{r.varieties}</dd></div>
+                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-500">{g.regionLabels.varieties}</dt><dd>{r.varieties}</dd></div>
                   </div>
                   <div className="flex gap-2">
                     <Coffee className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" />
-                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-400">{g.regionLabels.cup}</dt><dd>{r.cup}</dd></div>
+                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-500">{g.regionLabels.cup}</dt><dd>{r.cup}</dd></div>
                   </div>
                   <div className="flex gap-2">
                     <Target className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" />
-                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-400">{g.regionLabels.use}</dt><dd>{r.use}</dd></div>
+                    <div><dt className="text-[10px] uppercase tracking-wider text-coffee-500">{g.regionLabels.use}</dt><dd>{r.use}</dd></div>
                   </div>
                 </dl>
               </article>
