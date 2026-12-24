@@ -79,7 +79,7 @@ export default function ImageLightbox({ src, alt, caption, onClose, previewLabel
             src={src}
             alt={alt || ''}
             className={`block transition-transform duration-300 ${
-              zoomed ? 'scale-[2] origin-center' : 'scale-100'
+              zoomed ? 'scale-[2] origin-top-left rtl:origin-top-right' : 'scale-100'
             }`}
             style={{
               maxWidth: zoomed ? 'none' : '100%',

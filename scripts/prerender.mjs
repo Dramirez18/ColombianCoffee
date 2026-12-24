@@ -39,6 +39,15 @@ for (const page of pages) {
   console.log(`prerendered ${page.path}`);
 }
 
+// Empty shell for what is not pre-rendered. 404.html: Vercel serves it, with status 404, for unknown
+// addresses. app.html: account and admin (rewrites in vercel.json). Neither should be indexed.
+const shell = template.replace(
+  '<!--app-head-->',
+  '<title>Entre Cafés Colombianos</title>\n    <meta name="robots" content="noindex" />',
+);
+writeFileSync(join(dist, '404.html'), shell);
+writeFileSync(join(dist, 'app.html'), shell);
+
 writeFileSync(join(dist, 'sitemap.xml'), mod.sitemap());
 console.log('wrote sitemap.xml');
 

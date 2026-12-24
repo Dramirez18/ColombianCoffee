@@ -26,5 +26,5 @@ export interface Product {
 }
 
 // Public pages get their own URL and are pre-rendered (see router.ts).
-// 'account' and 'admin' are client-only views (customer accounts), never pre-rendered.
-export type Tab = 'home' | 'green' | 'profiles' | 'products' | 'export' | 'shipping' | 'faq' | 'about' | 'contact' | 'privacy' | 'reviews' | 'lots' | LotTab | 'account' | 'admin';
+// 'account', 'admin' and 'notfound' are client-only views (customer accounts), never pre-rendered.
+export type Tab = 'home' | 'green' | 'profiles' | 'products' | 'export' | 'shipping' | 'faq' | 'about' | 'contact' | 'privacy' | 'reviews' | 'lots' | LotTab | 'account' | 'admin' | 'notfound';

@@ -1,7 +1,7 @@
 /**
  * Serves dist/ the way Vercel does: static files first, `/route` →
- * `dist/route/index.html`, trailing slash redirected away, and index.html as
- * the SPA fallback for anything else, plus /api/* like the Vercel
+ * `dist/route/index.html`, trailing slash redirected away, app.html for
+ * account/admin and 404.html (status 404) for anything else, plus /api/* like the Vercel
  * functions. Only for local verification of the
  * pre-rendered build (`vite preview` ignores the per-route index.html files).
  *
@@ -68,7 +68,9 @@ createServer((req, res) => {
   const indexInDir = join(direct, 'index.html');
   if (existsSync(indexInDir)) return send(res, indexInDir);
 
-  return send(res, join(dist, 'index.html'));
+  if (/^(\/(en|es|nl|de|fr|sv|ar))?\/(account|admin|profile)$/.test(pathname)) return send(res, join(dist, 'app.html'));
+
+  return send(res, join(dist, '404.html'), 404);
 }).listen(port, () => {
   console.log(`serving ${dist} at http://localhost:${port}`);
 });

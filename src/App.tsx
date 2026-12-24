@@ -23,6 +23,7 @@ import { pageMeta } from './pageMeta';
 import Privacy from './pages/Privacy';
 import Account from './pages/Account';
 import Admin from './pages/Admin';
+import NotFound, { NOT_FOUND_TEXT } from './pages/NotFound';
 import { AuthProvider } from './auth';
 
 const isBrowser = typeof window !== 'undefined';
@@ -55,7 +56,9 @@ function App({ initialPath, initialLang }: AppProps) {
     const urlLang = parsePath(window.location.pathname).lang;
     if (isLanguage(saved) && !urlLang && saved !== initialLang) {
       setLangState(saved);
-      window.history.replaceState({}, '', pathFor(parsePath(window.location.pathname).tab, saved));
+      const { tab } = parsePath(window.location.pathname);
+      // An unknown address has no translated version: only the text changes language.
+      if (tab !== 'notfound') window.history.replaceState({}, '', pathFor(tab, saved) + window.location.search + window.location.hash);
     }
   }, [initialLang]);
 
@@ -75,6 +78,7 @@ function App({ initialPath, initialLang }: AppProps) {
     setLangState(next);
     if (!isBrowser) return;
     localStorage.setItem('huila-lang', next);
+    if (activeTab === 'notfound') return;
     const path = pathFor(activeTab, next);
     if (window.location.pathname !== path) window.history.replaceState({ tab: activeTab }, '', path);
   }, [activeTab]);
@@ -93,8 +97,9 @@ function App({ initialPath, initialLang }: AppProps) {
   // Keep <title>, description and <html lang> in sync on client-side navigation
   useEffect(() => {
     if (!isBrowser) return;
-    // account/admin have no page meta (undefined at runtime).
-    const meta = activeTab === 'account' || activeTab === 'admin' ? undefined : pageMeta(lang, activeTab as PublicTab);
+    // account/admin/notfound have no page meta (undefined at runtime).
+    if (activeTab === 'notfound') document.title = `${NOT_FOUND_TEXT[lang].title} | Entre Cafés Colombianos`;
+    const meta = activeTab === 'account' || activeTab === 'admin' || activeTab === 'notfound' ? undefined : pageMeta(lang, activeTab as PublicTab);
     if (meta) {
       document.title = meta.title;
       document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
@@ -137,6 +142,7 @@ function App({ initialPath, initialLang }: AppProps) {
         {activeTab === 'privacy' && <Privacy {...pageProps} />}
         {activeTab === 'account' && <Account {...pageProps} />}
         {activeTab === 'admin' && <Admin {...pageProps} />}
+        {activeTab === 'notfound' && <NotFound {...pageProps} />}
       </main>
 
       <Footer lang={lang} navigate={navigate} />
