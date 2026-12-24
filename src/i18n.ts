@@ -23,6 +23,9 @@ type TranslationKeys = {
   nav_privacy: string;
   nav_login: string;
   nav_logout: string;
+  /** Contact buttons of the menu. Only set where the label differs from English. */
+  nav_whatsapp?: string;
+  nav_email?: string;
 
   // Hero
   hero_title: string;
@@ -79,6 +82,8 @@ const translations: Translations = {
     nav_privacy: 'Privacy policy',
     nav_login: 'Login',
     nav_logout: 'Logout',
+    nav_whatsapp: 'WhatsApp',
+    nav_email: 'Email',
 
     hero_title: CONTENT.en.hero.title,
     hero_subtitle: CONTENT.en.hero.subtitle,
@@ -277,12 +282,14 @@ const translations: Translations = {
     nav_shipping: 'حاسبة الشحن',
     nav_faq: 'الأسئلة الشائعة',
     nav_about: 'من نحن',
-    nav_contact: 'اتصلوا بنا',
+    nav_contact: 'تواصلوا معنا',
     nav_admin: 'الإدارة',
     nav_account: 'حسابي',
     nav_privacy: 'سياسة الخصوصية',
     nav_login: 'تسجيل الدخول',
     nav_logout: 'تسجيل الخروج',
+    nav_whatsapp: 'واتساب',
+    nav_email: 'البريد',
 
     hero_title: CONTENT.ar.hero.title,
     hero_subtitle: CONTENT.ar.hero.subtitle,
@@ -295,11 +302,11 @@ const translations: Translations = {
     roast_decaf: 'منزوع الكافيين',
 
     footer_tagline: 'بن كولومبي أخضر ومحمّص من هويلا وكاوكا وفالي ديل كاوكا ونارينيو وكينديو — يُصدَّر مباشرة من بوغوتا.',
-    footer_contact: 'اتصلوا بنا',
+    footer_contact: 'تواصلوا معنا',
     footer_links: 'روابط سريعة',
     footer_rights: 'جميع الحقوق محفوظة.',
     footer_export_markets: 'أسواق التصدير',
-    footer_export_markets_text: 'شحنّا إلى السويد والإمارات العربية المتحدة وهولندا؛ ونقدّم عروض أسعار في أوروبا والشرق الأوسط وأفريقيا والأمريكتين — من طرود البريد السريع إلى الحاويات.',
+    footer_export_markets_text: 'شحنّا إلى السويد والإمارات العربية المتحدة وهولندا؛ ونقدّم عروض أسعار في أوروبا والشرق الأوسط وأفريقيا والأمريكتين — من طرود الشحن السريع إلى الحاويات.',
   },
 };
 

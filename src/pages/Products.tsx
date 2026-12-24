@@ -19,7 +19,7 @@ const BAGS_IMAGE: Record<Language, { alt: string; caption: string }> = {
   de: { alt: "Ventilbeutel von Entre Cafés Colombianos für ganze Bohnen: Pacamara, Mango, Coconut, Grape, Cherry, Cream Caramel und Figs", caption: "Unsere Ventilbeutel für geröstete ganze Bohnen, nach Partie und Geschmack. Illustratives Bild." },
   fr: { alt: "Sachets à valve Entre Cafés Colombianos pour café en grains : Pacamara, Mango, Coconut, Grape, Cherry, Cream Caramel et Figs", caption: "Nos sachets à valve pour café torréfié en grains, par lot et par saveur. Image d’illustration." },
   sv: { alt: "Ventilpåsar från Entre Cafés Colombianos för hela bönor: Pacamara, Mango, Coconut, Grape, Cherry, Cream Caramel och Figs", caption: "Våra ventilpåsar för rostade hela bönor, per parti och smak. Illustrativ bild." },
-  ar: { alt: "أكياس Entre Cafés Colombianos بصمام للبن المحمّص حبوبًا كاملة: Pacamara وMango وCoconut وGrape وCherry وCream Caramel وFigs", caption: "أكياسنا بصمام للبن المحمّص حبوبًا كاملة، حسب الدفعة والنكهة. صورة توضيحية." },
+  ar: { alt: "أكياس Entre Cafés Colombianos بصمام للبن المحمّص حبوبًا كاملة: Pacamara وMango وCoconut وGrape وCherry وCream Caramel وFigs", caption: "أكياسنا بصمام للبن المحمّص حبوبًا كاملة، حسب المحصول والنكهة. صورة توضيحية." },
 };
 
 /**

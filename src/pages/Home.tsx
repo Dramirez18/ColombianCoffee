@@ -27,13 +27,14 @@ const WHY_ICONS = [
 
 export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
   const c = content(lang);
+  // Arabic: the roasted specialty lots first — what buyers in the Gulf order most.
+  const lotsFirst = Boolean(c.hero.lotsCta);
 
   return (
     <>
       <Hero lang={lang} navigate={navigate} />
 
-      {/* Arabic: the roasted specialty lots first — what buyers in the Gulf order most. */}
-      {lang === 'ar' && <LotsHighlight lang={lang} navigate={navigate} />}
+      {lotsFirst && <LotsHighlight lang={lang} navigate={navigate} />}
 
       {/* What we supply */}
       <section className="py-20 lg:py-24">
@@ -72,7 +73,7 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
         </div>
       </section>
 
-      {lang !== 'ar' && <LotsHighlight lang={lang} navigate={navigate} tinted />}
+      {!lotsFirst && <LotsHighlight lang={lang} navigate={navigate} tinted />}
 
       <RoastVideo lang={lang} />
 

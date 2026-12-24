@@ -73,7 +73,8 @@ export type ContentTab = Exclude<PublicTab, 'lots' | LotTab>;
 
 export interface SiteContent {
   meta: Record<ContentTab, PageMeta>;
-  hero: { badge: string; title: string; subtitle: string; cta: string };
+  /** `lotsCta` is set only where the home page opens with the roasted specialty lots: it is the first button and it goes to them. */
+  hero: { badge: string; title: string; subtitle: string; cta: string; lotsCta?: string };
   home: {
     roastVideo: { eyebrow: string; title: string; text: string; chips: string[] };
     qcImageAlt: string;

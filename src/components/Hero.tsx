@@ -12,6 +12,7 @@ interface HeroProps {
 /**
  * Opening of the home page: one real photo of the plantation, the offer in two lines,
  * one short paragraph and the two decisions a buyer takes (read the specs, ask for a quote).
+ * Where the content sets `hero.lotsCta` (Arabic), the first button goes to the roasted specialty lots.
  * The proof facts sit beside the actions instead of floating above the heading.
  */
 export default function Hero({ lang, navigate }: HeroProps) {
@@ -40,12 +41,12 @@ export default function Hero({ lang, navigate }: HeroProps) {
 
           <div className="flex flex-col sm:flex-row gap-3">
             <Link
-              tab="green"
+              tab={c.hero.lotsCta ? 'lots' : 'green'}
               lang={lang}
               navigate={navigate}
               className="inline-flex items-center justify-center bg-gold-500 hover:bg-gold-400 text-coffee-900 px-7 py-3.5 rounded-full text-base font-bold transition-colors"
             >
-              {c.hero.cta}
+              {c.hero.lotsCta ?? c.hero.cta}
             </Link>
             <Link
               tab="contact"
