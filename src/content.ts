@@ -1378,11 +1378,11 @@ const en: SiteContent = {
     ],
     marketsTitle: 'Where we ship and quote',
     marketsText:
-      'Our first export market was Sweden. Since then we have quoted green and roasted coffee to buyers across Europe, the Middle East, Africa and the Americas, from courier lots to containers.',
+      'Our first export market was Sweden. Since then we have shipped to the United Arab Emirates and the Netherlands, and quoted green and roasted coffee to buyers across Europe, the Middle East, Africa and the Americas, from courier lots to containers.',
     shippedLabel: 'Shipped',
-    shipped: ['Sweden', 'Colombia (domestic)'],
+    shipped: ['Sweden', 'United Arab Emirates', 'Netherlands', 'Colombia (domestic)'],
     quotingLabel: 'Quoted / active enquiries',
-    quoting: ['Belgium', 'Spain', 'Netherlands', 'Germany', 'United States', 'South Africa', 'Namibia', 'United Arab Emirates', 'Israel', 'Saudi Arabia'],
+    quoting: ['Belgium', 'Spain', 'Germany', 'United States', 'South Africa', 'Namibia', 'Israel', 'Saudi Arabia'],
   },
 
   contact: {
@@ -2441,11 +2441,11 @@ const es: SiteContent = {
     ],
     marketsTitle: 'Dónde despachamos y cotizamos',
     marketsText:
-      'Nuestro primer mercado de exportación fue Suecia. Desde entonces hemos cotizado café verde y tostado a compradores de Europa, Medio Oriente, África y América, desde lotes courier hasta contenedores.',
+      'Nuestro primer mercado de exportación fue Suecia. Desde entonces hemos despachado a Emiratos Árabes Unidos y Países Bajos, y cotizado café verde y tostado a compradores de Europa, Medio Oriente, África y América, desde lotes courier hasta contenedores.',
     shippedLabel: 'Despachado',
-    shipped: ['Suecia', 'Colombia (mercado nacional)'],
+    shipped: ['Suecia', 'Emiratos Árabes Unidos', 'Países Bajos', 'Colombia (mercado nacional)'],
     quotingLabel: 'Cotizado / negociaciones activas',
-    quoting: ['Bélgica', 'España', 'Países Bajos', 'Alemania', 'Estados Unidos', 'Sudáfrica', 'Namibia', 'Emiratos Árabes Unidos', 'Israel', 'Arabia Saudita'],
+    quoting: ['Bélgica', 'España', 'Alemania', 'Estados Unidos', 'Sudáfrica', 'Namibia', 'Israel', 'Arabia Saudita'],
   },
 
   contact: {

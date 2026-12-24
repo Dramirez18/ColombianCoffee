@@ -60,17 +60,17 @@ export default function ProductCard({ product, lang, onZoom }: ProductCardProps)
           ))}
         </div>
         <div className="pointer-events-none absolute inset-0 bg-coffee-900/0 group-hover:bg-coffee-900/15 transition-colors" />
-        <div className="pointer-events-none absolute top-3 left-3">
+        <div className="pointer-events-none absolute top-3 start-3">
           <span className={`text-xs font-semibold px-3 py-1 rounded-full ${ROAST_COLORS[product.roastLevel]}`}>
             {t(lang, ROAST_KEY[product.roastLevel] as any)}
           </span>
         </div>
         {product.roastLevel === 'green' && (
-          <div className="pointer-events-none absolute top-3 right-3">
+          <div className="pointer-events-none absolute top-3 end-3">
             <Leaf className="w-6 h-6 text-green-500 drop-shadow-md" />
           </div>
         )}
-        <div className="pointer-events-none absolute bottom-3 right-3 bg-white/90 group-hover:bg-white p-2 rounded-full shadow-md transition-colors">
+        <div className="pointer-events-none absolute bottom-3 end-3 bg-white/90 group-hover:bg-white p-2 rounded-full shadow-md transition-colors">
           <ZoomIn className="w-5 h-5 text-coffee-700" />
         </div>
       </div>

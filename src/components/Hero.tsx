@@ -2,6 +2,7 @@ import { Language, Tab } from '../types';
 import { content } from '../content';
 import { LEAD_FORM_TEXT } from '../leadForm';
 import Link from './Link';
+import { Ltr } from './ui';
 
 interface HeroProps {
   lang: Language;
@@ -57,7 +58,7 @@ export default function Hero({ lang, navigate }: HeroProps) {
           </div>
 
           <p className="mt-6 text-sm text-coffee-100">
-            {c.hero.badge} · SCA 84+ · 1,500+ MASL
+            {c.hero.badge} · <Ltr nowrap>SCA 84+</Ltr> · <Ltr nowrap>1,500+ MASL</Ltr>
           </p>
         </div>
       </div>

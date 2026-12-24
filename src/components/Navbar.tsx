@@ -114,12 +114,12 @@ export default function Navbar({ lang, setLang, activeTab, navigate }: NavbarPro
                 <span className="text-xs hidden sm:inline">{LANGUAGE_FLAGS[lang]}</span>
               </button>
               {langMenuOpen && (
-                <div className="absolute right-0 top-full mt-1 bg-white rounded-lg shadow-xl py-1 min-w-[160px] z-50">
+                <div className="absolute end-0 top-full mt-1 bg-white rounded-lg shadow-xl py-1 min-w-[160px] z-50">
                   {(Object.keys(LANGUAGE_NAMES) as Language[]).map((l) => (
                     <button
                       key={l}
                       onClick={() => { setLang(l); setLangMenuOpen(false); }}
-                      className={`w-full text-left px-4 py-2 text-sm hover:bg-coffee-50 flex items-center gap-2 ${
+                      className={`w-full text-start px-4 py-2 text-sm hover:bg-coffee-50 flex items-center gap-2 ${
                         lang === l ? 'text-coffee-700 font-semibold bg-coffee-50' : 'text-coffee-800'
                       }`}
                     >
@@ -194,7 +194,7 @@ export default function Navbar({ lang, setLang, activeTab, navigate }: NavbarPro
                 tab={item.key}
                 lang={lang}
                 navigate={go}
-                className={`block w-full text-left px-4 py-3 text-sm font-medium rounded-lg transition-colors ${
+                className={`block w-full text-start px-4 py-3 text-sm font-medium rounded-lg transition-colors ${
                   activeTab === item.key
                     ? 'bg-coffee-700 text-gold-400'
                     : 'text-coffee-200 hover:bg-coffee-800'

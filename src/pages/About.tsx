@@ -2,9 +2,9 @@ import { Globe2, Mountain, Award, Coffee, Linkedin } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { content } from '../content';
 import { COMPANY } from '../constants';
-import { PageHeader, SectionTitle, SpecTable } from '../components/ui';
+import { PageHeader, SectionTitle, SpecTable, Arrow } from '../components/ui';
 import Link from '../components/Link';
-import { ContactButtons } from '../components/ui';
+import { ContactButtons, Ltr } from '../components/ui';
 import { FOUNDER_LINKEDIN, FOUNDER_PHOTO, FOUNDER_TEXT } from '../founder';
 
 interface Props {
@@ -88,16 +88,16 @@ export default function About({ lang, navigate }: Props) {
               <div className="bg-coffee-50 rounded-xl p-6 text-center">
                 <Mountain className="w-8 h-8 text-coffee-600 mx-auto mb-3" />
                 <h3 className="font-display font-bold text-coffee-900 mb-1">{c.green.regionLabels.altitude}</h3>
-                <p className="text-sm text-coffee-500">{COMPANY.altitude}</p>
+                <p className="text-sm text-coffee-500"><Ltr>{COMPANY.altitude}</Ltr></p>
               </div>
               <div className="bg-coffee-50 rounded-xl p-6 text-center">
                 <Coffee className="w-8 h-8 text-coffee-600 mx-auto mb-3" />
-                <h3 className="font-display font-bold text-coffee-900 mb-1">{COMPANY.grade}</h3>
-                <p className="text-sm text-coffee-500">{COMPANY.process}</p>
+                <h3 className="font-display font-bold text-coffee-900 mb-1"><Ltr>{COMPANY.grade}</Ltr></h3>
+                <p className="text-sm text-coffee-500"><Ltr>{COMPANY.process}</Ltr></p>
               </div>
               <div className="bg-coffee-50 rounded-xl p-6 text-center">
                 <Award className="w-8 h-8 text-coffee-600 mx-auto mb-3" />
-                <h3 className="font-display font-bold text-coffee-900 mb-1">{COMPANY.scaScore}</h3>
+                <h3 className="font-display font-bold text-coffee-900 mb-1"><Ltr>{COMPANY.scaScore}</Ltr></h3>
                 <p className="text-sm text-coffee-500">Q-Grader</p>
               </div>
             </div>
@@ -135,7 +135,7 @@ export default function About({ lang, navigate }: Props) {
           </div>
           <p className="text-xs text-coffee-500 mt-6">
             <Link tab="contact" lang={lang} navigate={navigate} className="underline hover:text-coffee-800">
-              {c.contact.title} →
+              {c.contact.title} <Arrow />
             </Link>
           </p>
         </div>

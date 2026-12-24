@@ -8,7 +8,8 @@ import Hero from '../components/Hero';
 import RoastVideo from '../components/RoastVideo';
 import ProductCard from '../components/ProductCard';
 import Link from '../components/Link';
-import { ContactButtons } from '../components/ui';
+import LotsHighlight from '../components/LotsHighlight';
+import { ContactButtons, Ltr, Arrow } from '../components/ui';
 
 interface HomeProps {
   lang: Language;
@@ -30,6 +31,9 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
   return (
     <>
       <Hero lang={lang} navigate={navigate} />
+
+      {/* Arabic: the roasted specialty lots first — what buyers in the Gulf order most. */}
+      {lang === 'ar' && <LotsHighlight lang={lang} navigate={navigate} />}
 
       {/* What we supply */}
       <section className="py-20 lg:py-24">
@@ -54,7 +58,7 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
               navigate={navigate}
               className="bg-coffee-700 hover:bg-coffee-600 text-white px-10 py-4 rounded-full font-semibold transition-[background-color,box-shadow,transform] hover:shadow-xl motion-safe:hover:scale-105"
             >
-              {c.hero.cta} →
+              {c.hero.cta} <Arrow />
             </Link>
             <Link
               tab="products"
@@ -67,6 +71,8 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
           </div>
         </div>
       </section>
+
+      {lang !== 'ar' && <LotsHighlight lang={lang} navigate={navigate} tinted />}
 
       <RoastVideo lang={lang} />
 
@@ -97,7 +103,7 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
                 <ShieldCheck className="w-8 h-8 text-green-600 shrink-0" aria-hidden="true" />
                 <div>
                   <p className="text-sm font-bold text-coffee-900">{COMPANY.certification} · FNC registered exporter</p>
-                  <p className="text-xs text-coffee-500">{c.home.quality.certLabel}: {COMPANY.registroSanitario}</p>
+                  <p className="text-xs text-coffee-500">{c.home.quality.certLabel}: <Ltr nowrap>{COMPANY.registroSanitario}</Ltr></p>
                 </div>
               </div>
             </div>
@@ -156,7 +162,7 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
           </div>
           <ContactButtons whatsappLabel={c.common.whatsapp} emailLabel={c.common.email} />
           <p className="text-sm text-coffee-600 mt-5">
-            {c.home.contact.eyebrow} · {COMPANY.contact.role} · {COMPANY.contact.languages} · {COMPANY.contact.timezone}
+            {c.home.contact.eyebrow} · <Ltr>{COMPANY.contact.languages}</Ltr> · <Ltr>{COMPANY.contact.timezone}</Ltr>
           </p>
         </div>
       </section>

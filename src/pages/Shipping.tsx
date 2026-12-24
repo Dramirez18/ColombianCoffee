@@ -3,8 +3,11 @@ import { useAuth } from '../auth';
 import { Calculator, CheckCircle2, MinusCircle, Package, Info, Loader2, Ship, Plane, BookmarkPlus, LogIn, UserPlus, UserCheck } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { content } from '../content';
-import { PageHeader, ContactButtons } from '../components/ui';
+import { PageHeader, ContactButtons, Arrow } from '../components/ui';
 import Link from '../components/Link';
+import { LEAD_FORM_ID } from '../components/LeadForm';
+import { LEAD_FORM_TEXT } from '../leadForm';
+import { pathFor } from '../router';
 import {
   CONTAINER,
   CONTAINER_PRODUCTS,
@@ -260,7 +263,7 @@ export default function Shipping({ lang, navigate }: Props) {
                             <p id={`ship-group-${group}`} className="text-sm font-semibold text-coffee-700 m-0">{s.groups[group]}</p>
                             {group === 'green' && (
                               <Link tab="profiles" lang={lang} navigate={navigate} className="text-xs font-semibold text-coffee-600 underline hover:text-coffee-900">
-                                {c.profiles.greenCallout.cta} →
+                                {c.profiles.greenCallout.cta} <Arrow />
                               </Link>
                             )}
                           </div>
@@ -361,7 +364,18 @@ export default function Shipping({ lang, navigate }: Props) {
                 {s.resultTitle}
               </h2>
 
-              {mode === 'courier' && country === OTHER_COUNTRY && <p className="text-coffee-100 leading-relaxed">{s.otherCountryText}</p>}
+              {mode === 'courier' && country === OTHER_COUNTRY && (
+                <>
+                  <p className="text-coffee-100 leading-relaxed">{s.otherCountryText}</p>
+                  {/* Countries without an instant estimate (Saudi Arabia, Kuwait, Qatar…) go straight to the quote form. */}
+                  <a
+                    href={`${pathFor('contact', lang)}#${LEAD_FORM_ID}`}
+                    className="mt-5 inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-coffee-900 px-6 py-3 rounded-full text-sm font-semibold transition-colors shadow-md"
+                  >
+                    {LEAD_FORM_TEXT[lang].homeCta}
+                  </a>
+                </>
+              )}
               {state.status === 'idle' && !(mode === 'courier' && country === OTHER_COUNTRY) && (
                 <p className="text-coffee-200 leading-relaxed">{mode === 'container' ? sc.idle : s.idle}</p>
               )}

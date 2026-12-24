@@ -3,7 +3,7 @@ import { Language, Product, Tab } from '../types';
 import { content, RoastedCoffeeId } from '../content';
 import ProductCard from '../components/ProductCard';
 import Link from '../components/Link';
-import { PageHeader, SectionTitle, SpecTable } from '../components/ui';
+import { PageHeader, SectionTitle, SpecTable, Arrow } from '../components/ui';
 
 /** Real photo of each roasted coffee (public/products/tostado), in display order. */
 const ROASTED_COFFEES: RoastedCoffeeId[] = ['castillo', 'pink-bourbon', 'fresa', 'coco', 'vainilla', 'sandia'];
@@ -61,7 +61,7 @@ export default function Products({ lang, navigate, products, onZoom }: Props) {
 
         <p className="text-center text-sm text-coffee-500 mb-20">
           <Link tab="green" lang={lang} navigate={navigate} className="underline hover:text-coffee-800">
-            {c.green.title} →
+            {c.green.title} <Arrow />
           </Link>
         </p>
 

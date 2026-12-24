@@ -1,7 +1,7 @@
 import { Mountain, Calendar, Leaf, Coffee, Target, ArrowRight } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { content } from '../content';
-import { PageHeader, SectionTitle, SpecTable, ContactButtons } from '../components/ui';
+import { PageHeader, SectionTitle, SpecTable, ContactButtons, Ltr } from '../components/ui';
 import Link from '../components/Link';
 
 interface Props {
@@ -29,7 +29,7 @@ export default function GreenCoffee({ lang, navigate }: Props) {
               className="w-full h-64 lg:h-72 object-cover"
             />
             <figcaption className="p-4 text-xs text-coffee-500">
-              Excelso EP · screen 14+ · fully washed · SCA 84+
+              <Ltr>Excelso EP · screen 14+ · fully washed · SCA 84+</Ltr>
             </figcaption>
           </figure>
           <div>

@@ -2,7 +2,7 @@ import { MessageCircle, Mail, MapPin, Clock, Languages, CheckCircle2, Linkedin }
 import { Language, Tab } from '../types';
 import { content } from '../content';
 import { COMPANY } from '../constants';
-import { PageHeader } from '../components/ui';
+import { PageHeader, Ltr } from '../components/ui';
 import LeadForm from '../components/LeadForm';
 import { FOUNDER_LINKEDIN, FOUNDER_PHOTO, FOUNDER_TEXT } from '../founder';
 
@@ -32,7 +32,7 @@ export default function Contact({ lang, navigate }: Props) {
           >
             <MessageCircle className="w-10 h-10 mb-3" />
             <span className="text-sm uppercase tracking-wider font-semibold opacity-90">{k.whatsapp}</span>
-            <span className="text-2xl font-display font-bold mt-1">{COMPANY.contact.whatsapp}</span>
+            <span className="text-2xl font-display font-bold mt-1"><Ltr nowrap>{COMPANY.contact.whatsapp}</Ltr></span>
           </a>
           <a
             href={`mailto:${COMPANY.contact.email}`}
@@ -40,7 +40,7 @@ export default function Contact({ lang, navigate }: Props) {
           >
             <Mail className="w-10 h-10 mb-3 text-gold-400" />
             <span className="text-sm uppercase tracking-wider font-semibold text-coffee-200">{k.email}</span>
-            <span className="text-xl md:text-2xl font-display font-bold mt-1 break-all">{COMPANY.contact.email}</span>
+            <span className="text-base sm:text-xl md:text-2xl font-display font-bold mt-1 break-all"><Ltr>{COMPANY.contact.email}</Ltr></span>
           </a>
         </div>
 
@@ -61,9 +61,9 @@ export default function Contact({ lang, navigate }: Props) {
                 <p className="text-coffee-500">{FOUNDER_TEXT[lang].role}</p>
               </div>
             </div>
-            <p className="flex items-start gap-2"><MapPin className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{COMPANY.contact.city}, {COMPANY.contact.country}</span></p>
+            <p className="flex items-start gap-2"><MapPin className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{FOUNDER_TEXT[lang].location}</span></p>
             <p className="flex items-start gap-2"><Clock className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{k.responseNote}</span></p>
-            <p className="flex items-start gap-2"><Languages className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{COMPANY.contact.languages}</span></p>
+            <p className="flex items-start gap-2"><Languages className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span><Ltr>{COMPANY.contact.languages}</Ltr></span></p>
             {FOUNDER_LINKEDIN && (
               <p className="flex items-start gap-2">
                 <Linkedin className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" aria-hidden="true" />

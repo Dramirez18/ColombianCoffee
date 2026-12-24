@@ -1015,11 +1015,11 @@ export const sv: SiteContent = {
     ],
     marketsTitle: 'Vart vi skickar och offererar',
     marketsText:
-      'Vår första exportmarknad var Sverige. Sedan dess har vi lämnat offerter på råkaffe och rostat kaffe till köpare i Europa, Mellanöstern, Afrika och Amerika, från kurirpartier till containrar.',
+      'Vår första exportmarknad var Sverige. Sedan dess har vi levererat till Förenade Arabemiraten och Nederländerna och lämnat offerter på råkaffe och rostat kaffe till köpare i Europa, Mellanöstern, Afrika och Amerika, från kurirpartier till containrar.',
     shippedLabel: 'Levererat',
-    shipped: ['Sverige', 'Colombia (inrikes)'],
+    shipped: ['Sverige', 'Förenade Arabemiraten', 'Nederländerna', 'Colombia (inrikes)'],
     quotingLabel: 'Offererat / aktiva förfrågningar',
-    quoting: ['Belgien', 'Spanien', 'Nederländerna', 'Tyskland', 'USA', 'Sydafrika', 'Namibia', 'Förenade Arabemiraten', 'Israel', 'Saudiarabien'],
+    quoting: ['Belgien', 'Spanien', 'Tyskland', 'USA', 'Sydafrika', 'Namibia', 'Israel', 'Saudiarabien'],
   },
 
   contact: {

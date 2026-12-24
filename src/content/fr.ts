@@ -1015,11 +1015,11 @@ export const fr: SiteContent = {
     ],
     marketsTitle: 'Où nous expédions et faisons des offres',
     marketsText:
-      'Notre premier marché d’exportation a été la Suède. Depuis, nous avons coté du café vert et torréfié pour des acheteurs en Europe, au Moyen-Orient, en Afrique et sur le continent américain, des lots express aux conteneurs.',
+      'Notre premier marché d’exportation a été la Suède. Depuis, nous avons livré aux Émirats arabes unis et aux Pays-Bas, et coté du café vert et torréfié pour des acheteurs en Europe, au Moyen-Orient, en Afrique et sur le continent américain, des lots express aux conteneurs.',
     shippedLabel: 'Expédié',
-    shipped: ['Suède', 'Colombie (marché intérieur)'],
+    shipped: ['Suède', 'Émirats arabes unis', 'Pays-Bas', 'Colombie (marché intérieur)'],
     quotingLabel: 'Offres / demandes en cours',
-    quoting: ['Belgique', 'Espagne', 'Pays-Bas', 'Allemagne', 'États-Unis', 'Afrique du Sud', 'Namibie', 'Émirats arabes unis', 'Israël', 'Arabie saoudite'],
+    quoting: ['Belgique', 'Espagne', 'Allemagne', 'États-Unis', 'Afrique du Sud', 'Namibie', 'Israël', 'Arabie saoudite'],
   },
 
   contact: {

@@ -94,6 +94,10 @@ html[lang="ar"] {
   --font-display: 'Noto Kufi Arabic', 'Playfair Display', serif;
   --font-body: 'Noto Sans Arabic', 'Inter', sans-serif;
 }
+/* Arabic script reads smaller than Latin at the same size: everything scales up a little. */
+html[lang="ar"] {
+  font-size: 106.25%;
+}
 html[lang="ar"] body {
   line-height: 1.7;
 }

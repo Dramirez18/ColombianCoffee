@@ -1,6 +1,7 @@
 import type { Language } from './types';
 // Type-only: content.ts must not be imported as a value here (router → lots → content would be circular).
 import type { PageMeta } from './content';
+import { isolateArabic, isolateLatin } from './bidi';
 
 /**
  * Specialty lots: a hub page plus one page per coffee, in the 7 languages.
@@ -80,6 +81,9 @@ export const LOTS: Lot[] = [
 ];
 
 export const lotById = (id: LotId): Lot => LOTS.find((l) => l.id === id)!;
+
+/** Shown on the home page: three different processes, the highest scores. */
+export const FEATURED_LOTS: LotId[] = ['coconut-bourbon', 'bourbon-aji', 'chiroso-natural'];
 
 // ---------------------------------------------------------------------------
 // URLs
@@ -172,7 +176,9 @@ const NOTES: Record<NoteKey, Words> = {
 /** German keeps capitalised nouns; Arabic has no case. */
 const lowerFirst = (s: string, lang: Language) => (lang === 'de' || lang === 'ar' ? s : s.charAt(0).toLowerCase() + s.slice(1));
 
-export const processLabel = (lot: Lot, lang: Language) => PROCESS[lot.process][lang];
+const processRaw = (lot: Lot, lang: Language) => PROCESS[lot.process][lang];
+/** As shown on the page (the Arabic one names the process in Latin too: isolated for right-to-left). */
+export const processLabel = (lot: Lot, lang: Language) => (lang === 'ar' ? isolateLatin(processRaw(lot, lang)) : processRaw(lot, lang));
 export const noteLabels = (lot: Lot, lang: Language) => lot.notes.map((n) => NOTES[n][lang]);
 
 export function altitudeLabel(m: number, lang: Language): string {
@@ -430,6 +436,8 @@ export const LOTS_TEXT: Record<Language, LotsText> = {
   },
 };
 
+LOTS_TEXT.ar = isolateArabic(LOTS_TEXT.ar);
+
 /** Notes joined as text (lower-case after the first word, except German and Arabic). */
 export function notesText(lot: Lot, lang: Language): string {
   const sep = lang === 'ar' ? '، ' : ', ';
@@ -442,5 +450,5 @@ export function lotIntro(lot: Lot, lang: Language): string {
 
 export function lotMeta(id: LotId, lang: Language): PageMeta {
   const lot = lotById(id);
-  return LOTS_TEXT[lang].lotMeta(lot.name, lot.score, processLabel(lot, lang), fermentationLabel(lot, lang), altitudeLabel(lot.altitude, lang), notesText(lot, lang));
+  return LOTS_TEXT[lang].lotMeta(lot.name, lot.score, processRaw(lot, lang), fermentationLabel(lot, lang), altitudeLabel(lot.altitude, lang), notesText(lot, lang));
 }

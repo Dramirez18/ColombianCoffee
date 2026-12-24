@@ -1,7 +1,7 @@
 import { ChevronDown } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { content } from '../content';
-import { PageHeader, ContactButtons } from '../components/ui';
+import { PageHeader, ContactButtons, Arrow } from '../components/ui';
 import Link from '../components/Link';
 
 interface Props {
@@ -44,7 +44,7 @@ export default function Faq({ lang, navigate }: Props) {
           <ContactButtons whatsappLabel={c.common.whatsapp} emailLabel={c.common.email} />
           <p className="text-xs text-coffee-500 mt-6">
             <Link tab="green" lang={lang} navigate={navigate} className="underline hover:text-coffee-800">
-              {c.green.title} →
+              {c.green.title} <Arrow />
             </Link>
           </p>
         </div>

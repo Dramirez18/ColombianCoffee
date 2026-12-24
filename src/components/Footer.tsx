@@ -4,6 +4,8 @@ import { Language, Tab } from '../types';
 import { t } from '../i18n';
 import { COMPANY } from '../constants';
 import Link from './Link';
+import { Ltr } from './ui';
+import { FOUNDER_TEXT } from '../founder';
 import { REVIEWS_PUBLISHED, REVIEWS_TEXT } from '../reviews';
 import { LOTS_TEXT } from '../lots';
 
@@ -42,14 +44,14 @@ export default function Footer({ lang, navigate }: FooterProps) {
                 <span className="text-[8px] uppercase tracking-[0.2em] text-coffee-300 font-medium -mt-0.5">Green Coffee Exporters</span>
               </div>
             </div>
-            <p className="text-sm text-coffee-300 leading-relaxed italic mb-2">"{COMPANY.tagline}"</p>
+            <p className="text-sm text-coffee-300 leading-relaxed italic mb-2"><Ltr>"{COMPANY.tagline}"</Ltr></p>
             <p className="text-sm text-coffee-300 leading-relaxed">{t(lang, 'footer_tagline')}</p>
             <div className="flex items-center gap-2 mt-3 text-xs text-coffee-300">
               <ShieldCheck className="w-4 h-4 text-gold-400" />
-              <span>FNC registered exporter · INVIMA {COMPANY.registroSanitario}</span>
+              <Ltr>FNC registered exporter · INVIMA {COMPANY.registroSanitario}</Ltr>
             </div>
             <p className="text-xs text-coffee-300 mt-1">
-              {COMPANY.grade} · {COMPANY.scaScore} · {COMPANY.altitude}
+              <Ltr>{COMPANY.grade} · {COMPANY.scaScore} · {COMPANY.altitude}</Ltr>
             </p>
           </div>
 
@@ -73,25 +75,25 @@ export default function Footer({ lang, navigate }: FooterProps) {
             <ul className="space-y-3">
               <li className="text-sm text-coffee-300 font-medium">
                 {COMPANY.contact.name}
-                <span className="block text-xs text-coffee-300">{COMPANY.contact.role}</span>
+                <span className="block text-xs text-coffee-300">{FOUNDER_TEXT[lang].role}</span>
               </li>
               <li className="flex items-center gap-2 text-sm text-coffee-300">
                 <MessageCircle className="w-4 h-4 text-gold-400 shrink-0" />
                 <a href={COMPANY.contact.whatsappLink} target="_blank" rel="noopener noreferrer" className="hover:text-gold-400 transition-colors">
-                  {COMPANY.contact.whatsapp}
+                  <Ltr nowrap>{COMPANY.contact.whatsapp}</Ltr>
                 </a>
               </li>
               <li className="flex items-center gap-2 text-sm text-coffee-300">
                 <Mail className="w-4 h-4 text-gold-400 shrink-0" />
                 <a href={`mailto:${COMPANY.contact.email}`} className="hover:text-gold-400 transition-colors break-all">
-                  {COMPANY.contact.email}
+                  <Ltr>{COMPANY.contact.email}</Ltr>
                 </a>
               </li>
               <li className="flex items-start gap-2 text-sm text-coffee-300">
                 <MapPin className="w-4 h-4 text-gold-400 shrink-0 mt-0.5" />
                 <span>
-                  {COMPANY.contact.city}<br />
-                  {COMPANY.contact.country} · {COMPANY.contact.timezone}
+                  {FOUNDER_TEXT[lang].location}<br />
+                  <Ltr>{COMPANY.contact.timezone}</Ltr>
                 </span>
               </li>
             </ul>

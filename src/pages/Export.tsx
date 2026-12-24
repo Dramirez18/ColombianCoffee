@@ -1,7 +1,7 @@
 import { FileText, CheckCircle2, Calculator } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { content } from '../content';
-import { PageHeader, SectionTitle, SpecTable, ContactButtons } from '../components/ui';
+import { PageHeader, SectionTitle, SpecTable, ContactButtons, Arrow } from '../components/ui';
 import Link from '../components/Link';
 
 interface Props {
@@ -39,7 +39,7 @@ export default function Export({ lang, navigate }: Props) {
             navigate={navigate}
             className="shrink-0 inline-flex items-center justify-center bg-coffee-800 hover:bg-coffee-700 text-white px-6 py-3 rounded-full text-sm font-semibold transition-colors"
           >
-            {c.shipping.eyebrow} →
+            {c.shipping.eyebrow} <Arrow />
           </Link>
         </div>
 
@@ -77,7 +77,7 @@ export default function Export({ lang, navigate }: Props) {
           <ContactButtons whatsappLabel={c.common.whatsapp} emailLabel={c.common.email} />
           <p className="text-xs text-coffee-500 mt-6">
             <Link tab="faq" lang={lang} navigate={navigate} className="underline hover:text-coffee-800">
-              {c.faq.title} →
+              {c.faq.title} <Arrow />
             </Link>
           </p>
         </div>

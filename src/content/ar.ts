@@ -1,10 +1,11 @@
 import type { SiteContent } from '../content';
+import { isolateArabic } from '../bidi';
 import { REVIEWS_TEXT } from '../reviews';
 import { IMG_GREEN, IMG_COMMERCIAL, IMG_ROASTED, IMG_PDC } from './assets';
 
 // Arabic (Modern Standard Arabic) — full translation of the English content in src/content.ts
 // (same shape, same order). Brand names, grades and Incoterms stay in Latin script.
-export const ar: SiteContent = {
+const arText: SiteContent = {
   meta: {
     reviews: REVIEWS_TEXT.ar.meta,
     home: {
@@ -1016,11 +1017,11 @@ export const ar: SiteContent = {
     ],
     marketsTitle: 'إلى أين نشحن ونسعّر',
     marketsText:
-      'كانت السويد أول سوق تصدير لنا. ومنذ ذلك الحين قدّمنا عروض أسعار للبن الأخضر والمحمّص لمشترين في أوروبا والشرق الأوسط وأفريقيا والأمريكتين، من شحنات البريد السريع إلى الحاويات.',
+      'كانت السويد أول سوق تصدير لنا. ومنذ ذلك الحين شحنّا إلى الإمارات العربية المتحدة وهولندا، وقدّمنا عروض أسعار للبن الأخضر والمحمّص لمشترين في أوروبا والشرق الأوسط وأفريقيا والأمريكتين، من شحنات البريد السريع إلى الحاويات.',
     shippedLabel: 'شحنّا إلى',
-    shipped: ['السويد', 'كولومبيا (السوق المحلية)'],
+    shipped: ['السويد', 'الإمارات العربية المتحدة', 'هولندا', 'كولومبيا (السوق المحلية)'],
     quotingLabel: 'عروض أسعار / استفسارات نشطة',
-    quoting: ['بلجيكا', 'إسبانيا', 'هولندا', 'ألمانيا', 'الولايات المتحدة', 'جنوب أفريقيا', 'ناميبيا', 'الإمارات العربية المتحدة', 'إسرائيل', 'المملكة العربية السعودية'],
+    quoting: ['بلجيكا', 'إسبانيا', 'ألمانيا', 'الولايات المتحدة', 'جنوب أفريقيا', 'ناميبيا', 'إسرائيل', 'المملكة العربية السعودية'],
   },
 
   contact: {
@@ -1064,6 +1065,9 @@ export const ar: SiteContent = {
     readMore: 'اقرأ المزيد',
   },
 };
+
+/** Latin names, grades and numbers isolated so they keep their order inside right-to-left text (see bidi.ts). */
+export const ar: SiteContent = isolateArabic(arText);
 
 // ---------------------------------------------------------------------------
 // ESPAÑOL

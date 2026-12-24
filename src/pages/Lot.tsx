@@ -4,6 +4,7 @@ import { content } from '../content';
 import { pathFor } from '../router';
 import Link from '../components/Link';
 import { ContactButtons } from '../components/ui';
+import { ltr } from '../bidi';
 import {
   LotId,
   LOTS,
@@ -36,7 +37,7 @@ export default function Lot({ lang, navigate, id }: Props) {
     [L.altitude, altitudeLabel(lot.altitude, lang)],
     [L.process, processLabel(lot, lang)],
     [L.fermentation, capitalize(fermentationLabel(lot, lang))],
-    [L.score, lot.score],
+    [L.score, ltr(lot.score)],
     [L.notes, noteLabels(lot, lang).join(lang === 'ar' ? '، ' : ', ')],
     [L.format, L.formatValue],
     [L.leadTime, L.leadTimeValue],

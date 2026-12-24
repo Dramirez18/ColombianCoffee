@@ -45,7 +45,7 @@ export default function ImageLightbox({ src, alt, caption, onClose, previewLabel
         type="button"
         onClick={onClose}
         aria-label={closeLabel}
-        className="absolute top-4 right-4 sm:top-6 sm:right-6 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white p-2.5 rounded-full transition-colors z-10"
+        className="absolute top-4 end-4 sm:top-6 sm:end-6 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white p-2.5 rounded-full transition-colors z-10"
       >
         <X className="w-6 h-6" />
       </button>
@@ -58,7 +58,7 @@ export default function ImageLightbox({ src, alt, caption, onClose, previewLabel
           setZoomed((z) => !z);
         }}
         aria-label={zoomed ? 'Zoom out' : 'Zoom in'}
-        className="absolute top-4 right-16 sm:top-6 sm:right-20 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white p-2.5 rounded-full transition-colors z-10"
+        className="absolute top-4 end-16 sm:top-6 sm:end-20 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white p-2.5 rounded-full transition-colors z-10"
       >
         {zoomed ? <ZoomOut className="w-6 h-6" /> : <ZoomIn className="w-6 h-6" />}
       </button>

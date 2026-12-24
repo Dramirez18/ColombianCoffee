@@ -5,9 +5,11 @@ import { COMPANY } from '../constants';
 import { LOCALES } from '../locale';
 import Link from './Link';
 import { isLotId, lotById, LOTS_TEXT } from '../lots';
+import { ltr } from '../bidi';
 import {
   LEAD_FORM_TEXT,
   LEAD_COUNTRIES,
+  GULF_FIRST,
   OTHER_COUNTRY,
   BUYER_TYPES,
   PRODUCTS,
@@ -74,9 +76,13 @@ export default function LeadForm({ lang, navigate }: Props) {
   const countries = useMemo(() => {
     if (!mounted) return [];
     const locale = LOCALES[lang];
-    return LEAD_COUNTRIES.map((code) => ({ code, name: countryName(code, lang, locale) })).sort((a, b) =>
+    const all = LEAD_COUNTRIES.map((code) => ({ code, name: countryName(code, lang, locale) })).sort((a, b) =>
       a.name.localeCompare(b.name, locale),
     );
+    if (lang !== 'ar') return all;
+    // Arabic form: the Gulf countries first, then the rest in alphabetical order.
+    const first = GULF_FIRST.map((code) => all.find((c) => c.code === code)!);
+    return [...first, ...all.filter((c) => !GULF_FIRST.includes(c.code))];
   }, [lang, mounted]);
 
   const errors = tried ? validateLead(v) : {};
@@ -274,8 +280,8 @@ export default function LeadForm({ lang, navigate }: Props) {
           {sent
             ? t.sentNote
                 .replace('{channel}', sent === 'whatsapp' ? t.channelWhatsapp : t.channelEmail)
-                .replace('{email}', COMPANY.contact.email)
-                .replace('{whatsapp}', COMPANY.contact.whatsapp)
+                .replace('{email}', ltr(COMPANY.contact.email))
+                .replace('{whatsapp}', ltr(COMPANY.contact.whatsapp))
             : t.nothingSent}
         </p>
       </form>

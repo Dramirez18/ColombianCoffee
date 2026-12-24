@@ -24,7 +24,7 @@ export default function Privacy({ lang }: Props) {
                 <p key={t} className="text-coffee-700 leading-relaxed mb-3">{t}</p>
               ))}
               {s.items && (
-                <ul className="list-disc pl-6 space-y-1.5 text-coffee-700 leading-relaxed">
+                <ul className="list-disc ps-6 space-y-1.5 text-coffee-700 leading-relaxed">
                   {s.items.map((i) => <li key={i}>{i}</li>)}
                 </ul>
               )}

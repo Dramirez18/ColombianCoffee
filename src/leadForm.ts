@@ -1,4 +1,5 @@
 import { Language } from './types';
+import { isolateArabic } from './bidi';
 
 /**
  * Prospect / quote-request form (Contact page).
@@ -15,19 +16,22 @@ import { Language } from './types';
 export type Port = 'cartagena' | 'buenaventura' | 'depends';
 
 const PACIFIC = ['CN', 'JP', 'KR', 'TW', 'HK', 'SG', 'MY', 'TH', 'VN', 'ID', 'PH', 'AU', 'NZ', 'CL', 'PE', 'EC'];
-const BOTH_COASTS = ['US', 'CA', 'MX', 'PA', 'CR', 'GT', 'IN', 'CO'];
+const BOTH_COASTS = ['US', 'CA', 'MX', 'PA', 'CR', 'GT', 'IN', 'PK', 'CO'];
 
 /** Countries offered in the form (ISO 3166-1 alpha-2), plus "other". Names come from Intl.DisplayNames. */
 export const LEAD_COUNTRIES = [
   // Europe
   'DE', 'NL', 'BE', 'FR', 'ES', 'IT', 'PT', 'GB', 'IE', 'SE', 'NO', 'DK', 'FI', 'PL', 'CH', 'AT', 'CZ', 'GR', 'RO', 'HU', 'LT', 'LV', 'EE', 'UA',
   // Middle East and Africa
-  'AE', 'SA', 'QA', 'KW', 'BH', 'OM', 'JO', 'IL', 'LB', 'TR', 'EG', 'MA', 'DZ', 'TN', 'ZA', 'NA', 'KE', 'NG', 'GH',
+  'AE', 'SA', 'QA', 'KW', 'BH', 'OM', 'JO', 'IQ', 'IL', 'LB', 'TR', 'EG', 'MA', 'DZ', 'TN', 'ZA', 'NA', 'KE', 'NG', 'GH',
   // Americas
   'US', 'CA', 'MX', 'PR', 'DO', 'JM', 'TT', 'PA', 'CR', 'GT', 'BR', 'AR', 'UY', 'CL', 'PE', 'EC', 'CO',
   // Asia and Oceania
-  'CN', 'JP', 'KR', 'TW', 'HK', 'SG', 'MY', 'TH', 'VN', 'ID', 'PH', 'IN', 'AU', 'NZ',
+  'CN', 'JP', 'KR', 'TW', 'HK', 'SG', 'MY', 'TH', 'VN', 'ID', 'PH', 'IN', 'PK', 'AU', 'NZ',
 ] as const;
+
+/** Shown first, in this order, on the Arabic form: where most of our buyers are. */
+export const GULF_FIRST = ['SA', 'AE', 'KW', 'QA', 'BH', 'OM'];
 export const OTHER_COUNTRY = 'OTHER';
 
 export function portFor(country: string): Port {
@@ -675,7 +679,7 @@ const ar: LeadFormText = {
   homeCta: 'اطلبوا عرض سعر (نموذج دقيقة واحدة)',
 };
 
-export const LEAD_FORM_TEXT: Record<Language, LeadFormText> = { en, es, nl, de, fr, sv, ar };
+export const LEAD_FORM_TEXT: Record<Language, LeadFormText> = { en, es, nl, de, fr, sv, ar: isolateArabic(ar) };
 
 export interface LeadValues {
   name: string;

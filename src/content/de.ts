@@ -1015,11 +1015,11 @@ export const de: SiteContent = {
     ],
     marketsTitle: 'Wohin wir liefern und wofür wir Angebote erstellen',
     marketsText:
-      'Unser erster Exportmarkt war Schweden. Seitdem haben wir Käufern in Europa, im Nahen Osten, in Afrika und auf dem amerikanischen Kontinent Roh- und Röstkaffee angeboten, von Kurierpartien bis zu Containern.',
+      'Unser erster Exportmarkt war Schweden. Seitdem haben wir in die Vereinigten Arabischen Emirate und in die Niederlande geliefert und Käufern in Europa, im Nahen Osten, in Afrika und auf dem amerikanischen Kontinent Roh- und Röstkaffee angeboten, von Kurierpartien bis zu Containern.',
     shippedLabel: 'Geliefert',
-    shipped: ['Schweden', 'Kolumbien (Inland)'],
+    shipped: ['Schweden', 'Vereinigte Arabische Emirate', 'Niederlande', 'Kolumbien (Inland)'],
     quotingLabel: 'Angebote / aktive Anfragen',
-    quoting: ['Belgien', 'Spanien', 'Niederlande', 'Deutschland', 'Vereinigte Staaten', 'Südafrika', 'Namibia', 'Vereinigte Arabische Emirate', 'Israel', 'Saudi-Arabien'],
+    quoting: ['Belgien', 'Spanien', 'Deutschland', 'Vereinigte Staaten', 'Südafrika', 'Namibia', 'Israel', 'Saudi-Arabien'],
   },
 
   contact: {

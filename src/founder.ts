@@ -1,4 +1,5 @@
 import type { Language } from './types';
+import { isolateArabic } from './bidi';
 
 /**
  * The founder, shown with his photo on About (full card), Contact (address card) and the home call to
@@ -37,6 +38,8 @@ export interface FounderText {
   bio: string[];
   /** Quick profile under the photo. */
   facts: { label: string; value: string }[];
+  /** City and country, as shown on the contact card and the footer. */
+  location: string;
   /** Line next to the photo in the home call to action. */
   talkDirect: string;
   alt: string;
@@ -57,6 +60,7 @@ export const FOUNDER_TEXT: Record<Language, FounderText> = {
       { label: 'Languages', value: 'Spanish and English' },
       { label: 'Based in', value: 'Bogotá, Colombia' },
     ],
+    location: 'Bogotá, Colombia',
     talkDirect: 'You talk directly with the founder',
     alt: 'David Leonardo Ramírez Contreras, environmental engineer and founder of Entre Cafés Colombianos',
   },
@@ -74,6 +78,7 @@ export const FOUNDER_TEXT: Record<Language, FounderText> = {
       { label: 'Idiomas', value: 'Español e inglés' },
       { label: 'Ubicación', value: 'Bogotá, Colombia' },
     ],
+    location: 'Bogotá, Colombia',
     talkDirect: 'Habla directamente con el fundador',
     alt: 'David Leonardo Ramírez Contreras, ingeniero ambiental y fundador de Entre Cafés Colombianos',
   },
@@ -91,6 +96,7 @@ export const FOUNDER_TEXT: Record<Language, FounderText> = {
       { label: 'Talen', value: 'Spaans en Engels' },
       { label: 'Gevestigd in', value: 'Bogotá, Colombia' },
     ],
+    location: 'Bogotá, Colombia',
     talkDirect: 'U spreekt rechtstreeks met de oprichter',
     alt: 'David Leonardo Ramírez Contreras, milieu-ingenieur en oprichter van Entre Cafés Colombianos',
   },
@@ -108,6 +114,7 @@ export const FOUNDER_TEXT: Record<Language, FounderText> = {
       { label: 'Sprachen', value: 'Spanisch und Englisch' },
       { label: 'Standort', value: 'Bogotá, Kolumbien' },
     ],
+    location: 'Bogotá, Kolumbien',
     talkDirect: 'Sie sprechen direkt mit dem Gründer',
     alt: 'David Leonardo Ramírez Contreras, Umweltingenieur und Gründer von Entre Cafés Colombianos',
   },
@@ -125,6 +132,7 @@ export const FOUNDER_TEXT: Record<Language, FounderText> = {
       { label: 'Langues', value: 'Espagnol et anglais' },
       { label: 'Basé à', value: 'Bogotá, Colombie' },
     ],
+    location: 'Bogotá, Colombie',
     talkDirect: 'Vous parlez directement avec le fondateur',
     alt: 'David Leonardo Ramírez Contreras, ingénieur en environnement et fondateur d’Entre Cafés Colombianos',
   },
@@ -142,6 +150,7 @@ export const FOUNDER_TEXT: Record<Language, FounderText> = {
       { label: 'Språk', value: 'Spanska och engelska' },
       { label: 'Baserad i', value: 'Bogotá, Colombia' },
     ],
+    location: 'Bogotá, Colombia',
     talkDirect: 'Du pratar direkt med grundaren',
     alt: 'David Leonardo Ramírez Contreras, miljöingenjör och grundare av Entre Cafés Colombianos',
   },
@@ -159,7 +168,10 @@ export const FOUNDER_TEXT: Record<Language, FounderText> = {
       { label: 'اللغات', value: 'الإسبانية والإنجليزية' },
       { label: 'المقر', value: 'بوغوتا، كولومبيا' },
     ],
+    location: 'بوغوتا، كولومبيا',
     talkDirect: 'تتحدثون مباشرة مع المؤسس',
     alt: 'ديفيد ليوناردو راميريز كونتريراس، مهندس بيئي ومؤسس Entre Cafés Colombianos',
   },
 };
+
+FOUNDER_TEXT.ar = isolateArabic(FOUNDER_TEXT.ar);

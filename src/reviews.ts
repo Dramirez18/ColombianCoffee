@@ -1,6 +1,7 @@
 import type { Language } from './types';
 // Type-only: the content files import REVIEWS_TEXT from here, so a value import would be circular.
 import type { PageMeta } from './content';
+import { isolateArabic } from './bidi';
 
 /**
  * Client reviews page.
@@ -214,3 +215,5 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     },
   },
 };
+
+REVIEWS_TEXT.ar = isolateArabic(REVIEWS_TEXT.ar);

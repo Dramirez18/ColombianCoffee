@@ -1015,11 +1015,11 @@ export const nl: SiteContent = {
     ],
     marketsTitle: 'Waar wij naartoe verzenden en offreren',
     marketsText:
-      'Onze eerste exportmarkt was Zweden. Sindsdien hebben wij groene en gebrande koffie geoffreerd aan kopers in Europa, het Midden-Oosten, Afrika en op het Amerikaanse continent, van koerierspartijen tot containers.',
+      'Onze eerste exportmarkt was Zweden. Sindsdien hebben wij geleverd aan de Verenigde Arabische Emiraten en Nederland, en groene en gebrande koffie geoffreerd aan kopers in Europa, het Midden-Oosten, Afrika en op het Amerikaanse continent, van koerierspartijen tot containers.',
     shippedLabel: 'Verzonden',
-    shipped: ['Zweden', 'Colombia (binnenland)'],
+    shipped: ['Zweden', 'Verenigde Arabische Emiraten', 'Nederland', 'Colombia (binnenland)'],
     quotingLabel: 'Geoffreerd / lopende aanvragen',
-    quoting: ['België', 'Spanje', 'Nederland', 'Duitsland', 'Verenigde Staten', 'Zuid-Afrika', 'Namibië', 'Verenigde Arabische Emiraten', 'Israël', 'Saoedi-Arabië'],
+    quoting: ['België', 'Spanje', 'Duitsland', 'Verenigde Staten', 'Zuid-Afrika', 'Namibië', 'Israël', 'Saoedi-Arabië'],
   },
 
   contact: {

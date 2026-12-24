@@ -1,3 +1,4 @@
+import { isolateLatin } from './bidi';
 import { Language } from './types';
 import { CONTENT } from './content';
 
@@ -94,7 +95,7 @@ const translations: Translations = {
     footer_links: 'Quick Links',
     footer_rights: 'All rights reserved.',
     footer_export_markets: 'Export Markets',
-    footer_export_markets_text: 'Shipped to Sweden; quoting Europe, the Middle East, Africa and the Americas — from courier lots to containers.',
+    footer_export_markets_text: 'Shipped to Sweden, the United Arab Emirates and the Netherlands; quoting Europe, the Middle East, Africa and the Americas — from courier lots to containers.',
   },
 
   es: {
@@ -128,7 +129,7 @@ const translations: Translations = {
     footer_links: 'Enlaces',
     footer_rights: 'Todos los derechos reservados.',
     footer_export_markets: 'Mercados de exportación',
-    footer_export_markets_text: 'Despachos a Suecia; cotizaciones en Europa, Medio Oriente, África y América — desde lotes courier hasta contenedores.',
+    footer_export_markets_text: 'Despachos a Suecia, Emiratos Árabes Unidos y Países Bajos; cotizaciones en Europa, Medio Oriente, África y América — desde lotes courier hasta contenedores.',
   },
 
   nl: {
@@ -162,7 +163,7 @@ const translations: Translations = {
     footer_links: 'Snelle links',
     footer_rights: 'Alle rechten voorbehouden.',
     footer_export_markets: 'Exportmarkten',
-    footer_export_markets_text: 'Geleverd aan Zweden; offertes in Europa, het Midden-Oosten, Afrika en Amerika — van koerierszendingen tot containers.',
+    footer_export_markets_text: 'Geleverd aan Zweden, de Verenigde Arabische Emiraten en Nederland; offertes in Europa, het Midden-Oosten, Afrika en Amerika — van koerierszendingen tot containers.',
   },
 
   de: {
@@ -196,7 +197,7 @@ const translations: Translations = {
     footer_links: 'Schnelllinks',
     footer_rights: 'Alle Rechte vorbehalten.',
     footer_export_markets: 'Exportmärkte',
-    footer_export_markets_text: 'Geliefert nach Schweden; Angebote in Europa, dem Nahen Osten, Afrika und Amerika — von Kuriersendungen bis Containern.',
+    footer_export_markets_text: 'Geliefert nach Schweden, in die Vereinigten Arabischen Emirate und in die Niederlande; Angebote in Europa, dem Nahen Osten, Afrika und Amerika — von Kuriersendungen bis Containern.',
   },
 
   fr: {
@@ -230,7 +231,7 @@ const translations: Translations = {
     footer_links: 'Liens rapides',
     footer_rights: 'Tous droits réservés.',
     footer_export_markets: "Marchés d'exportation",
-    footer_export_markets_text: 'Livré en Suède ; devis en Europe, au Moyen-Orient, en Afrique et en Amérique — du colis coursier au conteneur.',
+    footer_export_markets_text: 'Livré en Suède, aux Émirats arabes unis et aux Pays-Bas ; devis en Europe, au Moyen-Orient, en Afrique et en Amérique — du colis coursier au conteneur.',
   },
 
   sv: {
@@ -264,7 +265,7 @@ const translations: Translations = {
     footer_links: 'Snabblänkar',
     footer_rights: 'Alla rättigheter förbehållna.',
     footer_export_markets: 'Exportmarknader',
-    footer_export_markets_text: 'Levererat till Sverige; offerter i Europa, Mellanöstern, Afrika och Amerika — från kurirpaket till containrar.',
+    footer_export_markets_text: 'Levererat till Sverige, Förenade Arabemiraten och Nederländerna; offerter i Europa, Mellanöstern, Afrika och Amerika — från kurirpaket till containrar.',
   },
 
   ar: {
@@ -298,7 +299,7 @@ const translations: Translations = {
     footer_links: 'روابط سريعة',
     footer_rights: 'جميع الحقوق محفوظة.',
     footer_export_markets: 'أسواق التصدير',
-    footer_export_markets_text: 'شحنّا إلى السويد؛ ونقدّم عروض أسعار في أوروبا والشرق الأوسط وأفريقيا والأمريكتين — من طرود البريد السريع إلى الحاويات.',
+    footer_export_markets_text: 'شحنّا إلى السويد والإمارات العربية المتحدة وهولندا؛ ونقدّم عروض أسعار في أوروبا والشرق الأوسط وأفريقيا والأمريكتين — من طرود البريد السريع إلى الحاويات.',
   },
 };
 
@@ -319,11 +320,13 @@ export const LANGUAGE_FLAGS: Record<Language, string> = {
   de: '🇩🇪',
   fr: '🇫🇷',
   sv: '🇸🇪',
-  ar: '🇦🇪',
+  ar: 'ع',
 };
 
 export function t(lang: Language, key: keyof TranslationKeys): string {
-  return translations[lang]?.[key] ?? translations.en[key] ?? key;
+  const text = translations[lang]?.[key] ?? translations.en[key] ?? key;
+  // Arabic: Latin fragments and numbers keep their order inside right-to-left text.
+  return lang === 'ar' ? isolateLatin(text) : text;
 }
 
 export default translations;
