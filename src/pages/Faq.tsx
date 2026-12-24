@@ -30,7 +30,7 @@ export default function Faq({ lang, navigate }: Props) {
               className="group bg-white rounded-2xl shadow-md open:shadow-lg transition-shadow"
             >
               <summary className="flex items-center justify-between gap-4 cursor-pointer list-none px-6 py-5 [&::-webkit-details-marker]:hidden">
-                <h2 className="font-display text-lg font-bold text-coffee-900 m-0">{item.q}</h2>
+                <h2 className="min-w-0 font-display text-lg font-bold text-coffee-900 m-0">{item.q}</h2>
                 <ChevronDown className="w-5 h-5 text-gold-500 shrink-0 transition-transform group-open:rotate-180" />
               </summary>
               <p className="px-6 pb-6 text-coffee-700 leading-relaxed text-[15px]">{item.a}</p>

@@ -5,6 +5,9 @@ const API = 'https://www.datos.gov.co/resource/32sa-8pi3.json?$limit=7&$order=vi
 const TTL_MS = 3 * 60 * 60 * 1000;
 // datos.gov.co tarda a veces más de 3 s solo en el saludo TLS (medido el 30-oct-2026).
 const TIMEOUT_MS = 6000;
+// Si la primera consulta no ha respondido en este tiempo se lanza otra en paralelo y gana la primera que
+// conteste. Total máximo 8,5 s: por debajo de los 10 s que espera la página.
+const HEDGE_MS = 2500;
 
 let cache = null; // { value, date, forDay, fetchedAt, source }
 let refreshing = null;
@@ -25,11 +28,30 @@ export function pickTrm(rows, today) {
   return { value, date: day(row.vigenciadesde) };
 }
 
-async function fetchTrm(today) {
+async function requestTrm(today) {
   const res = await fetch(API, { signal: AbortSignal.timeout(TIMEOUT_MS) });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   const picked = pickTrm(await res.json(), today);
   if (!picked) throw new Error('respuesta sin TRM válida');
+  return picked;
+}
+
+/**
+ * Con un solo intento, una demora puntual de datos.gov.co hacía cotizar con la TRM de respaldo (de hace
+ * semanas) y el mismo café salía a dos precios según qué servidor respondiera.
+ */
+async function fetchTrm(today) {
+  const first = requestTrm(today);
+  let timer;
+  const second = new Promise((resolve, reject) => {
+    const start = () => {
+      clearTimeout(timer);
+      requestTrm(today).then(resolve, reject);
+    };
+    timer = setTimeout(start, HEDGE_MS);
+    first.then(() => clearTimeout(timer), start); // si falla antes, el segundo intento sale de inmediato
+  });
+  const picked = await Promise.any([first, second]);
   cache = { ...picked, forDay: today, fetchedAt: Date.now(), source: 'datos.gov.co' };
   return cache;
 }

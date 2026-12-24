@@ -5,8 +5,12 @@
   "installCommand": "npm install",
   "rewrites": [
     {
-      "source": "/((?!api/).*)",
-      "destination": "/"
+      "source": "/:view(account|admin|profile)",
+      "destination": "/app.html"
+    },
+    {
+      "source": "/:lang(en|es|nl|de|fr|sv|ar)/:view(account|admin|profile)",
+      "destination": "/app.html"
     }
   ],
   "headers": [

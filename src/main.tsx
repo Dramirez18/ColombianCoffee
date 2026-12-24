@@ -3,7 +3,7 @@ import { createRoot, hydrateRoot } from 'react-dom/client';
 import { inject } from '@vercel/analytics';
 import './index.css';
 import App from './App';
-import { parsePath } from './router';
+import { parsePath, pathFor } from './router';
 import { installWhatsappSource } from './whatsappSource';
 
 // Vercel Web Analytics: sin cookies, solo en el navegador (no toca el pre-render). Mide visitas y referentes.
@@ -14,19 +14,24 @@ installWhatsappSource();
 const container = document.getElementById('root')!;
 const path = window.location.pathname;
 const { lang, tab } = parsePath(path);
-// Client-only views (customer account, admin) are not pre-rendered: the server sends the home page
-// HTML as a fallback, so hydrating it would mismatch. Render them from scratch instead.
-const clientOnly = tab === 'account' || tab === 'admin';
+// Client-only views (customer account, admin, not found) are not pre-rendered: render them from scratch.
+const clientOnly = tab === 'account' || tab === 'admin' || tab === 'notfound';
+// A page reached with another language's slug (/es/green-coffee) or an /en prefix has no HTML of its
+// own either: show the right page and correct the address.
+const canonical = pathFor(tab, lang ?? 'en');
+if (!clientOnly && path !== canonical) {
+  window.history.replaceState({}, '', canonical + window.location.search + window.location.hash);
+}
 
 const app = (
   <StrictMode>
-    <App initialPath={path} initialLang={lang ?? 'en'} />
+    <App initialPath={clientOnly ? path : canonical} initialLang={lang ?? 'en'} />
   </StrictMode>
 );
 
 // Production pages are pre-rendered (scripts/prerender.mjs) → hydrate.
 // The Vite dev server serves an empty #root → render from scratch.
-if (container.hasChildNodes() && !clientOnly) {
+if (container.hasChildNodes() && !clientOnly && path === canonical) {
   hydrateRoot(container, app);
 } else {
   container.replaceChildren();

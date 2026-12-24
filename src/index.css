@@ -61,6 +61,13 @@ body {
   background-color: var(--color-cream);
   color: var(--color-coffee-900);
   min-height: 100vh;
+  /* Long German, Dutch or Swedish words wrap instead of pushing the page sideways. */
+  overflow-wrap: break-word;
+}
+
+/* On narrow phones they are split with a hyphen (the page language picks the rules). */
+@media (max-width: 400px) {
+  h1, h2, h3, p { hyphens: auto; }
 }
 
 /* Controls: click fires at once (no double-tap wait) and a long press does not select the label. */

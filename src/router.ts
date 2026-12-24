@@ -12,7 +12,7 @@ import { LOTS, LOTS_HUB_SLUGS, lotTab, lotSlugs } from './lots';
  * crawlers that do not run JavaScript still get the full page.
  */
 
-export type PublicTab = Exclude<Tab, 'account' | 'admin'>;
+export type PublicTab = Exclude<Tab, 'account' | 'admin' | 'notfound'>;
 
 export const SITE_URL = 'https://www.entrecafescolombianos.coffee';
 
@@ -55,17 +55,17 @@ export function parsePath(pathname: string): { tab: Tab; lang: Language | null }
   const parts = clean ? clean.split('/') : [];
   let lang: Language | null = null;
   const first = parts[0] as Language | undefined;
-  if (first && first !== 'en' && LANGUAGES.includes(first)) {
+  if (first && LANGUAGES.includes(first)) {
     lang = first;
     parts.shift();
   }
   const slug = parts[0] ?? '';
-  if (!slug) return { tab: 'home', lang };
+  if (!slug || slug === 'index.html') return { tab: 'home', lang };
   // The slug of the URL's own language first; any other language's slug still finds the page.
   const route = (lang && ROUTES.find((r) => r[lang] === slug)) || ROUTES.find((r) => LANGUAGES.some((l) => r[l] === slug));
   if (route) return { tab: route.tab, lang };
   if (LEGACY_TABS[slug]) return { tab: LEGACY_TABS[slug], lang };
-  return { tab: 'home', lang };
+  return { tab: 'notfound', lang };
 }
 
 export function absoluteUrl(tab: Tab, lang: Language): string {
