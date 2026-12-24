@@ -4,6 +4,8 @@ import { content } from '../content';
 import { COMPANY } from '../constants';
 import { PageHeader, SectionTitle, SpecTable } from '../components/ui';
 import Link from '../components/Link';
+import { ContactButtons } from '../components/ui';
+import { FOUNDER_PHOTO, FOUNDER_TEXT } from '../founder';
 
 interface Props {
   lang: Language;
@@ -13,11 +15,32 @@ interface Props {
 export default function About({ lang, navigate }: Props) {
   const c = content(lang);
   const a = c.about;
+  const f = FOUNDER_TEXT[lang];
 
   return (
     <section className="py-20 lg:py-24">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <PageHeader title={a.title} lead={c.meta.about.description} />
+
+        {/* Founder first: buyers want to see who they deal with. */}
+        <div className="bg-white rounded-2xl shadow-md overflow-hidden mb-10 grid grid-cols-1 md:grid-cols-[18rem_1fr]">
+          <img
+            src={FOUNDER_PHOTO.portrait}
+            alt={f.alt}
+            width={720}
+            height={900}
+            loading="lazy"
+            decoding="async"
+            className="w-full h-96 md:h-full object-cover object-top"
+          />
+          <div className="p-8 flex flex-col justify-center">
+            <p className="text-xs uppercase tracking-[0.3em] text-gold-500 font-semibold mb-2">{f.title}</p>
+            <h2 className="font-display text-2xl md:text-3xl font-bold text-coffee-900">{COMPANY.contact.name}</h2>
+            <p className="text-coffee-500 mb-4">{f.role}</p>
+            <p className="text-coffee-700 leading-relaxed text-lg mb-6">{f.bio}</p>
+            <ContactButtons whatsappLabel={c.common.whatsapp} emailLabel={c.common.email} />
+          </div>
+        </div>
 
         <div className="bg-white rounded-2xl shadow-md overflow-hidden mb-10">
           <img

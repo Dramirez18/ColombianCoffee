@@ -4,6 +4,7 @@ import { content } from '../content';
 import { COMPANY } from '../constants';
 import { PageHeader } from '../components/ui';
 import LeadForm from '../components/LeadForm';
+import { FOUNDER_PHOTO, FOUNDER_TEXT } from '../founder';
 
 interface Props {
   lang: Language;
@@ -45,8 +46,21 @@ export default function Contact({ lang, navigate }: Props) {
 
         <div className="grid grid-cols-1 md:grid-cols-[1fr_1.2fr] gap-6">
           <address className="not-italic bg-white rounded-2xl shadow-md p-6 space-y-4 text-sm text-coffee-700">
-            <p className="font-display text-lg font-bold text-coffee-900">{COMPANY.contact.name}</p>
-            <p className="text-coffee-500 -mt-3">{COMPANY.contact.role}</p>
+            <div className="flex items-center gap-4">
+              <img
+                src={FOUNDER_PHOTO.avatar}
+                alt={FOUNDER_TEXT[lang].alt}
+                width={64}
+                height={64}
+                loading="lazy"
+                decoding="async"
+                className="w-16 h-16 rounded-full object-cover shadow-sm shrink-0"
+              />
+              <div>
+                <p className="font-display text-lg font-bold text-coffee-900">{COMPANY.contact.name}</p>
+                <p className="text-coffee-500">{FOUNDER_TEXT[lang].role}</p>
+              </div>
+            </div>
             <p className="flex items-start gap-2"><MapPin className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{COMPANY.contact.city}, {COMPANY.contact.country}</span></p>
             <p className="flex items-start gap-2"><Clock className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{k.responseNote}</span></p>
             <p className="flex items-start gap-2"><Languages className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{COMPANY.contact.languages}</span></p>

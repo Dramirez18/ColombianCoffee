@@ -2,6 +2,7 @@ import { ShieldCheck, FileCheck2, Award, Container, Scale, ClipboardList } from 
 import { Language, Product, Tab } from '../types';
 import { content } from '../content';
 import { LEAD_FORM_TEXT } from '../leadForm';
+import { FOUNDER_PHOTO, FOUNDER_TEXT } from '../founder';
 import { COMPANY } from '../constants';
 import Hero from '../components/Hero';
 import RoastVideo from '../components/RoastVideo';
@@ -126,7 +127,22 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
       <section className="bg-coffee-50 py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-display font-bold text-coffee-900 mb-4 text-balance">{c.home.contact.title}</h2>
-          <p className="text-coffee-600 mb-8 max-w-xl mx-auto">{c.home.contact.text}</p>
+          <p className="text-coffee-600 mb-6 max-w-xl mx-auto">{c.home.contact.text}</p>
+          <div className="flex items-center justify-center gap-3 mb-6">
+            <img
+              src={FOUNDER_PHOTO.avatar}
+              alt={FOUNDER_TEXT[lang].alt}
+              width={56}
+              height={56}
+              loading="lazy"
+              decoding="async"
+              className="w-14 h-14 rounded-full object-cover shadow-md ring-2 ring-white"
+            />
+            <div className="text-start">
+              <p className="text-sm font-semibold text-coffee-900">{FOUNDER_TEXT[lang].talkDirect}</p>
+              <p className="text-xs text-coffee-500">{COMPANY.contact.name}</p>
+            </div>
+          </div>
           <div className="mb-4">
             <Link
               tab="contact"

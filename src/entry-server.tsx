@@ -39,7 +39,7 @@ function organization(lang: Language) {
     logo: `${SITE_URL}/logo-entre.webp`,
     description: c.meta.home.description,
     foundingDate: COMPANY.founded,
-    founder: { '@type': 'Person', name: COMPANY.contact.name, jobTitle: 'Export Manager' },
+    founder: { '@type': 'Person', name: COMPANY.contact.name, jobTitle: 'Export Manager', image: `${SITE_URL}/team/david-ramirez-retrato.webp` },
     email: COMPANY.contact.email,
     telephone: COMPANY.contact.whatsappE164,
     address: {
