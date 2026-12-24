@@ -22,6 +22,21 @@ const BAGS_IMAGE: Record<Language, { alt: string; caption: string }> = {
   ar: { alt: "أكياس Entre Cafés Colombianos بصمام للبن المحمّص حبوبًا كاملة: Pacamara وMango وCoconut وGrape وCherry وCream Caramel وFigs", caption: "أكياسنا بصمام للبن المحمّص حبوبًا كاملة، حسب الدفعة والنكهة. صورة توضيحية." },
 };
 
+/**
+ * Example of a bag line by flavor under a generic "Café Colombiano" banner, next to the private-label
+ * block. Illustrative composition: the small print on the labels (which named farms and regions that are
+ * not ours) is blurred on purpose, and the side badges were cropped out (no certified sustainability claim).
+ */
+const BAGS_LINE_IMAGE: Record<Language, { alt: string; caption: string }> = {
+  en: { alt: "Line of white valve bags (Pacamara, Mango, Coconut, Grape and Cherry) under a Café Colombiano single-origin banner", caption: "Example of a line of bags by flavor, like the one we can make under your brand. Illustrative image." },
+  es: { alt: "Línea de bolsas blancas con válvula (Pacamara, Mango, Coconut, Grape y Cherry) bajo el letrero «Café colombiano de origen único»", caption: "Ejemplo de una línea de bolsas por sabor, como la que podemos hacer con su marca. Imagen ilustrativa." },
+  nl: { alt: "Reeks witte ventielzakken (Pacamara, Mango, Coconut, Grape en Cherry) onder het opschrift ‘Café Colombiano, single origin’", caption: "Voorbeeld van een reeks zakken per smaak, zoals wij die onder uw merk kunnen maken. Illustratieve afbeelding." },
+  de: { alt: "Reihe weißer Ventilbeutel (Pacamara, Mango, Coconut, Grape und Cherry) unter dem Schriftzug „Café Colombiano, Single Origin“", caption: "Beispiel einer Beutelreihe nach Geschmack, wie wir sie unter Ihrer Marke herstellen können. Illustratives Bild." },
+  fr: { alt: "Gamme de sachets blancs à valve (Pacamara, Mango, Coconut, Grape et Cherry) sous l’enseigne « Café Colombiano, origine unique »", caption: "Exemple de gamme de sachets par saveur, comme celle que nous pouvons réaliser sous votre marque. Image d’illustration." },
+  sv: { alt: "Rad med vita ventilpåsar (Pacamara, Mango, Coconut, Grape och Cherry) under skylten ”Café Colombiano, single origin”", caption: "Exempel på en serie påsar per smak, som vi kan ta fram under ditt varumärke. Illustrativ bild." },
+  ar: { alt: "صف من الأكياس البيضاء بصمام (Pacamara وMango وCoconut وGrape وCherry) تحت لافتة «قهوة كولومبية أحادية المنشأ»", caption: "مثال على تشكيلة أكياس حسب النكهة، مثل التي يمكننا إعدادها بعلامتكم التجارية. صورة توضيحية." },
+};
+
 interface Props {
   lang: Language;
   navigate: (tab: Tab) => void;
@@ -138,6 +153,21 @@ export default function Products({ lang, navigate, products, onZoom }: Props) {
               <p className="text-sm text-coffee-700 leading-relaxed">{p.domestic.text}</p>
             </div>
           </div>
+
+          <figure className="mt-10">
+            <img
+              src="/products/bolsas-origen-1250.webp"
+              srcSet="/products/bolsas-origen-800.webp 800w, /products/bolsas-origen-1250.webp 1250w"
+              sizes="(min-width: 1024px) 64rem, 100vw"
+              width={1250}
+              height={1024}
+              loading="lazy"
+              decoding="async"
+              alt={BAGS_LINE_IMAGE[lang].alt}
+              className="w-full h-auto rounded-2xl shadow-md"
+            />
+            <figcaption className="text-center text-xs text-coffee-500 mt-3">{BAGS_LINE_IMAGE[lang].caption}</figcaption>
+          </figure>
         </div>
       </div>
     </section>
