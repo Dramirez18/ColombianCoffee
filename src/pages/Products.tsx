@@ -8,6 +8,20 @@ import { PageHeader, SectionTitle, SpecTable } from '../components/ui';
 /** Real photo of each roasted coffee (public/products/tostado), in display order. */
 const ROASTED_COFFEES: RoastedCoffeeId[] = ['castillo', 'pink-bourbon', 'fresa', 'coco', 'vainilla', 'sandia'];
 
+/**
+ * Line of whole-bean valve bags (illustrative composition, not a product photo: the gallery above is
+ * the one with real photos). Label text in the picture is not legible on purpose.
+ */
+const BAGS_IMAGE: Record<Language, { alt: string; caption: string }> = {
+  en: { alt: "Entre Cafés Colombianos valve bags for whole bean: Pacamara, Mango, Coconut, Grape, Cherry, Cream Caramel and Figs", caption: "Our valve bags for roasted whole bean, by lot and flavor. Illustrative image." },
+  es: { alt: "Bolsas con válvula de Entre Cafés Colombianos para café en grano: Pacamara, Mango, Coconut, Grape, Cherry, Cream Caramel y Figs", caption: "Nuestras bolsas con válvula para café tostado en grano, por lote y sabor. Imagen ilustrativa." },
+  nl: { alt: "Ventielzakken van Entre Cafés Colombianos voor hele bonen: Pacamara, Mango, Coconut, Grape, Cherry, Cream Caramel en Figs", caption: "Onze ventielzakken voor gebrande hele bonen, per partij en smaak. Illustratieve afbeelding." },
+  de: { alt: "Ventilbeutel von Entre Cafés Colombianos für ganze Bohnen: Pacamara, Mango, Coconut, Grape, Cherry, Cream Caramel und Figs", caption: "Unsere Ventilbeutel für geröstete ganze Bohnen, nach Partie und Geschmack. Illustratives Bild." },
+  fr: { alt: "Sachets à valve Entre Cafés Colombianos pour café en grains : Pacamara, Mango, Coconut, Grape, Cherry, Cream Caramel et Figs", caption: "Nos sachets à valve pour café torréfié en grains, par lot et par saveur. Image d’illustration." },
+  sv: { alt: "Ventilpåsar från Entre Cafés Colombianos för hela bönor: Pacamara, Mango, Coconut, Grape, Cherry, Cream Caramel och Figs", caption: "Våra ventilpåsar för rostade hela bönor, per parti och smak. Illustrativ bild." },
+  ar: { alt: "أكياس Entre Cafés Colombianos بصمام للبن المحمّص حبوبًا كاملة: Pacamara وMango وCoconut وGrape وCherry وCream Caramel وFigs", caption: "أكياسنا بصمام للبن المحمّص حبوبًا كاملة، حسب الدفعة والنكهة. صورة توضيحية." },
+};
+
 interface Props {
   lang: Language;
   navigate: (tab: Tab) => void;
@@ -92,6 +106,20 @@ export default function Products({ lang, navigate, products, onZoom }: Props) {
 
         <div className="max-w-5xl mx-auto">
           <SectionTitle sub={p.roastedLead}>{p.roastedTitle}</SectionTitle>
+          <figure className="mb-10">
+            <img
+              src="/products/bolsas-linea-1600.webp"
+              srcSet="/products/bolsas-linea-800.webp 800w, /products/bolsas-linea-1600.webp 1600w"
+              sizes="(min-width: 1024px) 64rem, 100vw"
+              width={1600}
+              height={955}
+              loading="lazy"
+              decoding="async"
+              alt={BAGS_IMAGE[lang].alt}
+              className="w-full h-auto rounded-2xl shadow-md"
+            />
+            <figcaption className="text-center text-xs text-coffee-500 mt-3">{BAGS_IMAGE[lang].caption}</figcaption>
+          </figure>
           <SpecTable rows={p.roasted} />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-10">
