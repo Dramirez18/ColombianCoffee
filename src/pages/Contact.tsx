@@ -1,10 +1,10 @@
-import { MessageCircle, Mail, MapPin, Clock, Languages, CheckCircle2 } from 'lucide-react';
+import { MessageCircle, Mail, MapPin, Clock, Languages, CheckCircle2, Linkedin } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { content } from '../content';
 import { COMPANY } from '../constants';
 import { PageHeader } from '../components/ui';
 import LeadForm from '../components/LeadForm';
-import { FOUNDER_PHOTO, FOUNDER_TEXT } from '../founder';
+import { FOUNDER_LINKEDIN, FOUNDER_PHOTO, FOUNDER_TEXT } from '../founder';
 
 interface Props {
   lang: Language;
@@ -64,6 +64,12 @@ export default function Contact({ lang, navigate }: Props) {
             <p className="flex items-start gap-2"><MapPin className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{COMPANY.contact.city}, {COMPANY.contact.country}</span></p>
             <p className="flex items-start gap-2"><Clock className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{k.responseNote}</span></p>
             <p className="flex items-start gap-2"><Languages className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" /><span>{COMPANY.contact.languages}</span></p>
+            {FOUNDER_LINKEDIN && (
+              <p className="flex items-start gap-2">
+                <Linkedin className="w-4 h-4 text-gold-500 shrink-0 mt-0.5" aria-hidden="true" />
+                <a href={FOUNDER_LINKEDIN} target="_blank" rel="me noopener noreferrer" className="underline underline-offset-4 hover:text-coffee-900">LinkedIn</a>
+              </p>
+            )}
           </address>
 
           <div className="bg-coffee-50 rounded-2xl p-6">

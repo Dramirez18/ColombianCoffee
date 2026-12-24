@@ -5,6 +5,7 @@ import { COMPANY } from './constants';
 import { Language } from './types';
 import { prerenderPages, absoluteUrl, SITE_URL, PRERENDER_LANGS, PublicTab, ROUTES } from './router';
 import { pageMeta } from './pageMeta';
+import { FOUNDER_LINKEDIN } from './founder';
 import { LOTS_TEXT, LotId, isLotTab, lotIdOf, lotById, lotTab } from './lots';
 import { OG_LOCALES } from './locale';
 
@@ -39,7 +40,15 @@ function organization(lang: Language) {
     logo: `${SITE_URL}/logo-entre.webp`,
     description: c.meta.home.description,
     foundingDate: COMPANY.founded,
-    founder: { '@type': 'Person', name: COMPANY.contact.name, jobTitle: 'Export Manager', image: `${SITE_URL}/team/david-ramirez-retrato.webp` },
+    founder: {
+      '@type': 'Person',
+      name: COMPANY.contact.name,
+      jobTitle: 'Founder and Export Manager',
+      image: `${SITE_URL}/team/david-ramirez-retrato.webp`,
+      alumniOf: { '@type': 'CollegeOrUniversity', name: 'Universidad EAN' },
+      knowsLanguage: ['es', 'en'],
+      ...(FOUNDER_LINKEDIN ? { sameAs: [FOUNDER_LINKEDIN] } : {}),
+    },
     email: COMPANY.contact.email,
     telephone: COMPANY.contact.whatsappE164,
     address: {

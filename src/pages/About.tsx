@@ -1,11 +1,11 @@
-import { Globe2, Mountain, Award, Coffee } from 'lucide-react';
+import { Globe2, Mountain, Award, Coffee, Linkedin } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { content } from '../content';
 import { COMPANY } from '../constants';
 import { PageHeader, SectionTitle, SpecTable } from '../components/ui';
 import Link from '../components/Link';
 import { ContactButtons } from '../components/ui';
-import { FOUNDER_PHOTO, FOUNDER_TEXT } from '../founder';
+import { FOUNDER_LINKEDIN, FOUNDER_PHOTO, FOUNDER_TEXT } from '../founder';
 
 interface Props {
   lang: Language;
@@ -24,21 +24,48 @@ export default function About({ lang, navigate }: Props) {
 
         {/* Founder first: buyers want to see who they deal with. */}
         <div className="bg-white rounded-2xl shadow-md overflow-hidden mb-10 grid grid-cols-1 md:grid-cols-[18rem_1fr]">
-          <img
-            src={FOUNDER_PHOTO.portrait}
-            alt={f.alt}
-            width={720}
-            height={900}
-            loading="lazy"
-            decoding="async"
-            className="w-full h-96 md:h-full object-cover object-top"
-          />
+          <div className="bg-coffee-50">
+            <img
+              src={FOUNDER_PHOTO.portrait}
+              alt={f.alt}
+              width={720}
+              height={900}
+              loading="eager"
+              fetchPriority="high"
+              className="w-full h-96 md:h-auto md:aspect-[4/5] object-cover object-top"
+            />
+            <dl className="p-6 space-y-3 text-sm">
+              {f.facts.map((fact) => (
+                <div key={fact.label}>
+                  <dt className="text-xs uppercase tracking-wider text-coffee-500 font-semibold">{fact.label}</dt>
+                  <dd className="text-coffee-800">{fact.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
           <div className="p-8 flex flex-col justify-center">
             <p className="text-xs uppercase tracking-[0.3em] text-gold-500 font-semibold mb-2">{f.title}</p>
             <h2 className="font-display text-2xl md:text-3xl font-bold text-coffee-900">{COMPANY.contact.name}</h2>
-            <p className="text-coffee-500 mb-4">{f.role}</p>
-            <p className="text-coffee-700 leading-relaxed text-lg mb-6">{f.bio}</p>
+            <p className="text-coffee-500 mb-5">{f.role}</p>
+            <div className="space-y-4 mb-7">
+              {f.bio.map((paragraph) => (
+                <p key={paragraph.slice(0, 40)} className="text-coffee-700 leading-relaxed text-lg">
+                  {paragraph}
+                </p>
+              ))}
+            </div>
             <ContactButtons whatsappLabel={c.common.whatsapp} emailLabel={c.common.email} />
+            {FOUNDER_LINKEDIN && (
+              <a
+                href={FOUNDER_LINKEDIN}
+                target="_blank"
+                rel="me noopener noreferrer"
+                className="mt-4 inline-flex items-center justify-center gap-2 text-sm font-semibold text-coffee-700 hover:text-coffee-900 underline underline-offset-4"
+              >
+                <Linkedin className="w-4 h-4" aria-hidden="true" />
+                LinkedIn
+              </a>
+            )}
           </div>
         </div>
 
