@@ -4,7 +4,7 @@
  *
  *   node scripts/check-pricing.mjs
  *
- * 1. El tarifario de la config contra el PDF de DHL (si el PDF y python con pypdf están disponibles).
+ * 1. El tarifario y las zonas de la config contra el PDF de DHL (si el PDF y python con pypdf están disponibles).
  * 2. Las filas ancla de 40/50/60/70 kg se reproducen con las bandas por kilo.
  * 3. El flete nunca queda por debajo del costo DHL estimado, para todo país × producto × kg.
  * 4. Calibración contra ofertas reales de la config: nunca por debajo de su costo y a ±10 % de lo cobrado.
@@ -28,11 +28,15 @@ const ctx = { trm: config.trmFallback.value, trmDate: config.trmFallback.date, t
 const warnings = [];
 
 // 1) Tarifario contra el PDF
-// El PDF vive en la carpeta de logística del proyecto (fuera del repo). Se busca por nombre para no
+// El PDF vive en la carpeta de logística del proyecto (fuera del repo), en Cuenta_Propia_<año>/. Se toma el
+// tarifario más reciente (el nombre del archivo empieza por la fecha) y se busca por nombre para no
 // escribir aquí el número de cuenta DHL, que va en el nombre del archivo.
-const PDF_DIR = fileURLToPath(new URL('../../../../08_Logistica_Aduana/01_DHL_FedEx_UPS/Cuenta_Propia_2026/', import.meta.url));
-const pdfName = existsSync(PDF_DIR) ? readdirSync(PDF_DIR).find((f) => /tarifario.*\.pdf$/i.test(f)) : undefined;
-const PDF = pdfName ? PDF_DIR + pdfName : '';
+const DHL_DIR = fileURLToPath(new URL('../../../../08_Logistica_Aduana/01_DHL_FedEx_UPS/', import.meta.url));
+const tariffPdfs = (existsSync(DHL_DIR) ? readdirSync(DHL_DIR, { withFileTypes: true }) : [])
+  .filter((e) => e.isDirectory() && /^Cuenta_Propia_\d{4}$/.test(e.name))
+  .flatMap((e) => readdirSync(DHL_DIR + e.name).filter((f) => /tarifario.*\.pdf$/i.test(f)).map((f) => `${e.name}/${f}`))
+  .sort();
+const PDF = tariffPdfs.length ? DHL_DIR + tariffPdfs.at(-1) : '';
 const PY = `
 import json, re, sys, pypdf
 r = pypdf.PdfReader(sys.argv[1])
@@ -48,7 +52,13 @@ for l in lines[start:]:
     vals = [float(x) for x in m.group(3).split()]
     if mode is None: rows[m.group(1)] = vals
     else: inc[mode].append([float(m.group(1)), float(m.group(2).replace(',', ''))] + vals)
-print(json.dumps({'rows': rows, 'inc': inc}))
+zones = {}
+for p in r.pages:
+    t = p.extract_text() or ''
+    if 'ZONIFICACI' not in t: continue
+    for m in re.finditer(r'\\(([A-Z]{2})\\)\\s+(\\d)\\b', t): zones[m.group(1)] = int(m.group(2))
+as_of = re.search(r'Ratecard as of:\\s*(\\d{2}-[A-Za-z]{3}-\\d{4})', '\\n'.join(p.extract_text() or '' for p in r.pages[:3]))
+print(json.dumps({'rows': rows, 'inc': inc, 'zones': zones, 'asOf': as_of.group(1) if as_of else None}))
 `;
 if (PDF) {
   const py = spawnSync('python', ['-I', '-c', PY, PDF], { encoding: 'utf8' });
@@ -61,7 +71,19 @@ if (PDF) {
     for (const [k, v] of Object.entries(pdf.rows).filter(([k]) => Number(k) > 30)) {
       assert.deepEqual(tariff.checkRows[String(Number(k))], v, `fila ancla ${k} difiere del PDF`);
     }
-    console.log('1) tarifario idéntico al PDF');
+    // Las zonas no se suponen: la de cada país de la config debe ser la de la tabla de zonificación del PDF.
+    const zonesInPdf = Object.keys(pdf.zones).length > 0;
+    for (const [code, zone] of Object.entries(zonesInPdf ? config.zones : {})) {
+      assert.equal(zone, pdf.zones[code], `zona de ${code}: la config dice ${zone} y el PDF ${pdf.zones[code]}`);
+    }
+    if (!zonesInPdf) warnings.push('no se encontró la tabla de zonificación en el PDF: las zonas quedan sin comprobar');
+    const checked = zonesInPdf ? `tarifario y zonas de ${Object.keys(config.zones).length} países idénticos` : 'tarifario idéntico';
+    console.log(`1) ${checked} al PDF (ratecard del ${pdf.asOf ?? 'fecha no leída'})`);
+    // DHL sube las tarifas cada 1 de enero: la vigencia no debe pasar del año del tarifario comparado.
+    const ratecardYear = Number(String(pdf.asOf ?? '').slice(-4));
+    if (ratecardYear && tariff.validUntil > `${ratecardYear}-12-31`) {
+      warnings.push(`tariff.validUntil (${tariff.validUntil}) pasa del 31-dic-${ratecardYear} y el tarifario comparado es del ${pdf.asOf}: cargar el tarifario nuevo de DHL`);
+    }
   } else warnings.push(`no se pudo leer el PDF con python/pypdf: ${py.stderr.trim().split('\n').pop()}`);
 } else warnings.push('PDF del tarifario no encontrado: se omite la comparación');
 

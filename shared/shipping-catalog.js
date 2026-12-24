@@ -33,6 +33,11 @@ export const DESTINATIONS = [
   { code: 'PL', en: 'Poland', enIn: 'Poland', es: 'Polonia', nl: 'Polen', de: 'Polen', fr: 'Pologne', sv: 'Polen', ar: 'بولندا' },
   { code: 'SE', en: 'Sweden', enIn: 'Sweden', es: 'Suecia', nl: 'Zweden', de: 'Schweden', fr: 'Suède', sv: 'Sverige', ar: 'السويد' },
   { code: 'AE', en: 'United Arab Emirates', enIn: 'the United Arab Emirates', es: 'Emiratos Árabes Unidos', nl: 'Verenigde Arabische Emiraten', de: 'Vereinigte Arabische Emirate', fr: 'Émirats arabes unis', sv: 'Förenade Arabemiraten', ar: 'الإمارات العربية المتحدة' },
+  { code: 'SA', en: 'Saudi Arabia', enIn: 'Saudi Arabia', es: 'Arabia Saudita', nl: 'Saoedi-Arabië', de: 'Saudi-Arabien', fr: 'Arabie saoudite', sv: 'Saudiarabien', ar: 'المملكة العربية السعودية' },
+  { code: 'KW', en: 'Kuwait', enIn: 'Kuwait', es: 'Kuwait', nl: 'Koeweit', de: 'Kuwait', fr: 'Koweït', sv: 'Kuwait', ar: 'الكويت' },
+  { code: 'QA', en: 'Qatar', enIn: 'Qatar', es: 'Catar', nl: 'Qatar', de: 'Katar', fr: 'Qatar', sv: 'Qatar', ar: 'قطر' },
+  { code: 'BH', en: 'Bahrain', enIn: 'Bahrain', es: 'Baréin', nl: 'Bahrein', de: 'Bahrain', fr: 'Bahreïn', sv: 'Bahrain', ar: 'البحرين' },
+  { code: 'OM', en: 'Oman', enIn: 'Oman', es: 'Omán', nl: 'Oman', de: 'Oman', fr: 'Oman', sv: 'Oman', ar: 'عُمان' },
 ];
 
 export const OTHER_COUNTRY = 'OTHER';

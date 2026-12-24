@@ -6,7 +6,7 @@ import { content } from '../content';
 import { PageHeader, ContactButtons, Arrow } from '../components/ui';
 import Link from '../components/Link';
 import { LEAD_FORM_ID } from '../components/LeadForm';
-import { LEAD_FORM_TEXT } from '../leadForm';
+import { GULF_FIRST, LEAD_FORM_TEXT } from '../leadForm';
 import { pathFor } from '../router';
 import {
   CONTAINER,
@@ -158,7 +158,12 @@ export default function Shipping({ lang, navigate }: Props) {
   const num = (n: number) => new Intl.NumberFormat(locale).format(n);
 
   const destName = (d: (typeof SHIPPING_DESTINATIONS)[number]) => destinationName(d, lang);
-  const destinations = [...SHIPPING_DESTINATIONS].sort((a, b) => destName(a).localeCompare(destName(b), lang));
+  const byName = [...SHIPPING_DESTINATIONS].sort((a, b) => destName(a).localeCompare(destName(b), lang));
+  // Arabic page: the Gulf countries first, in the same order as the quote form, then the rest alphabetically.
+  const destinations =
+    lang === 'ar'
+      ? [...GULF_FIRST.flatMap((code) => byName.filter((d) => d.code === code)), ...byName.filter((d) => !GULF_FIRST.includes(d.code))]
+      : byName;
   const destination = SHIPPING_DESTINATIONS.find((d) => d.code === country);
   const countryInText = destination ? destinationInText(destination, lang) : '';
 
@@ -366,7 +371,7 @@ export default function Shipping({ lang, navigate }: Props) {
               {mode === 'courier' && country === OTHER_COUNTRY && (
                 <>
                   <p className="text-coffee-100 leading-relaxed">{s.otherCountryText}</p>
-                  {/* Countries without an instant estimate (Saudi Arabia, Kuwait, Qatar…) go straight to the quote form. */}
+                  {/* Countries without an instant estimate go straight to the quote form. */}
                   <a
                     href={`${pathFor('contact', lang)}#${LEAD_FORM_ID}`}
                     className="mt-5 inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-400 text-coffee-900 px-6 py-3 rounded-full text-sm font-semibold transition-colors shadow-md"
