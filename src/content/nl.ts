@@ -366,7 +366,7 @@ export const nl: SiteContent = {
     roastedTitle: 'Gebrande koffie — specificatie',
     roastedLead: 'Op aanvraag gebrand in Bogotá, zodat de koffie vers Colombia verlaat. Profielen kunnen op uw briefing worden afgestemd.',
     roasted: [
-      { label: 'Brandingsgraad', value: 'Standaard medium (Agtron 55–65) · medium-donker (Agtron 45–55) of lichter op aanvraag.' },
+      { label: 'Brandingsgraad', value: 'Standaard medium (Agtron 55–65) · medium-donker (Agtron 45–55) op aanvraag.' },
       { label: 'Vorm', value: 'Hele bonen of gemalen (filter, espresso, cafetière).' },
       { label: 'Verpakking', value: 'Vacuümverpakte meerlaagse zakken met eenrichtingsventiel: 250 g, 500 g, 1 kg. Groothandel 5–25 kg. Neutrale zakken voor uw eigen label.' },
       { label: 'Versheid', value: 'Per bestelling gebrand, verzonden 1–5 dagen na het branden. Op zijn best binnen 60 dagen na het branden; 12 maanden houdbaar in gesloten verpakking.' },

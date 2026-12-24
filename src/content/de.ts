@@ -366,7 +366,7 @@ export const de: SiteContent = {
     roastedTitle: 'Röstkaffee – Spezifikation',
     roastedLead: 'Auf Bestellung in Bogotá geröstet, damit er Kolumbien frisch verlässt. Die Profile lassen sich nach Ihren Vorgaben einstellen.',
     roasted: [
-      { label: 'Röstgrad', value: 'Mittel (Agtron 55–65) als Standard · mittelstark (Agtron 45–55) oder heller auf Anfrage.' },
+      { label: 'Röstgrad', value: 'Mittel (Agtron 55–65) als Standard · mittelstark (Agtron 45–55) auf Anfrage.' },
       { label: 'Format', value: 'Ganze Bohne oder gemahlen (Filter, Espresso, French Press).' },
       { label: 'Verpackung', value: 'Vakuumversiegelte Mehrschichtbeutel mit Einweg-Aromaventil: 250 g, 500 g, 1 kg. Großhandel 5–25 kg. Neutrale Beutel für Ihre eigene Marke.' },
       { label: 'Frische', value: 'Pro Bestellung geröstet, Versand 1–5 Tage nach der Röstung. Am besten innerhalb von 60 Tagen nach der Röstung; versiegelt 12 Monate haltbar.' },

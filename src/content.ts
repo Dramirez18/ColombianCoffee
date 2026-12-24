@@ -729,7 +729,7 @@ const en: SiteContent = {
     roastedTitle: 'Roasted coffee — specification',
     roastedLead: 'Roasted in Bogotá on demand, so it leaves Colombia fresh. Profiles can be set to your brief.',
     roasted: [
-      { label: 'Roast level', value: 'Medium (Agtron 55–65) as standard · medium-high (Agtron 45–55) or lighter on request.' },
+      { label: 'Roast level', value: 'Medium (Agtron 55–65) as standard · medium-high (Agtron 45–55) on request.' },
       { label: 'Format', value: 'Whole bean or ground (filter, espresso, French press).' },
       { label: 'Packaging', value: 'Vacuum-sealed multilayer bags with one-way valve: 250 g, 500 g, 1 kg. Wholesale 5–25 kg. Unbranded bags for your own label.' },
       { label: 'Freshness', value: 'Roasted per order, shipped 1–5 days after roasting. Best within 60 days of roast; 12 months sealed shelf life.' },
@@ -1793,7 +1793,7 @@ const es: SiteContent = {
     roastedTitle: 'Café tostado — especificación',
     roastedLead: 'Tostado en Bogotá bajo pedido, para que salga fresco de Colombia. Los perfiles se ajustan a su brief.',
     roasted: [
-      { label: 'Nivel de tostión', value: 'Medio (Agtron 55–65) como estándar · medio-alto (Agtron 45–55) o más claro bajo pedido.' },
+      { label: 'Nivel de tostión', value: 'Medio (Agtron 55–65) como estándar · medio-alto (Agtron 45–55) bajo pedido.' },
       { label: 'Formato', value: 'En grano o molido (filtrado, espresso, prensa francesa).' },
       { label: 'Empaque', value: 'Bolsas multicapa al vacío con válvula desgasificadora: 250 g, 500 g, 1 kg. Mayorista 5–25 kg. Bolsas sin marca para su propia etiqueta.' },
       { label: 'Frescura', value: 'Tostado por pedido, despachado 1–5 días después de tostar. Óptimo dentro de 60 días; 12 meses de vida útil sellado.' },

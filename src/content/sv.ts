@@ -366,7 +366,7 @@ export const sv: SiteContent = {
     roastedTitle: 'Rostat kaffe — specifikation',
     roastedLead: 'Rostas i Bogotá på beställning, så att det lämnar Colombia färskt. Profilerna kan anpassas efter dina önskemål.',
     roasted: [
-      { label: 'Rostningsgrad', value: 'Medelrostat (Agtron 55–65) som standard · medelmörkt (Agtron 45–55) eller ljusare på begäran.' },
+      { label: 'Rostningsgrad', value: 'Medelrostat (Agtron 55–65) som standard · medelmörkt (Agtron 45–55) på begäran.' },
       { label: 'Format', value: 'Hela bönor eller malet (filter, espresso, presskanna).' },
       { label: 'Förpackning', value: 'Vakuumförseglade flerskiktspåsar med envägsventil: 250 g, 500 g, 1 kg. Grossist 5–25 kg. Omärkta påsar för ditt eget varumärke.' },
       { label: 'Färskhet', value: 'Rostas per order, skickas 1–5 dagar efter rostning. Bäst inom 60 dagar från rostning; 12 månaders hållbarhet i obruten förpackning.' },

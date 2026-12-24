@@ -366,7 +366,7 @@ export const fr: SiteContent = {
     roastedTitle: 'Café torréfié — spécification',
     roastedLead: 'Torréfié à Bogotá à la demande, il quitte donc la Colombie frais. Les profils peuvent être adaptés à votre cahier des charges.',
     roasted: [
-      { label: 'Degré de torréfaction', value: 'Moyen (Agtron 55–65) en standard · moyen-foncé (Agtron 45–55) ou plus clair sur demande.' },
+      { label: 'Degré de torréfaction', value: 'Moyen (Agtron 55–65) en standard · moyen-foncé (Agtron 45–55) sur demande.' },
       { label: 'Format', value: 'En grains ou moulu (filtre, espresso, cafetière à piston).' },
       { label: 'Emballage', value: 'Sachets multicouches sous vide avec valve unidirectionnelle : 250 g, 500 g, 1 kg. En gros 5–25 kg. Sachets neutres pour votre propre marque.' },
       { label: 'Fraîcheur', value: 'Torréfié à chaque commande, expédié 1 à 5 jours après la torréfaction. À consommer de préférence dans les 60 jours suivant la torréfaction ; conservation de 12 mois sous emballage scellé.' },
