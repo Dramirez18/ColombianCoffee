@@ -1,12 +1,46 @@
+import { Fragment } from 'react';
 import { ChevronDown } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { content } from '../content';
 import { PageHeader, ContactButtons, Arrow } from '../components/ui';
 import Link from '../components/Link';
+import { SITE_URL, parsePath } from '../router';
 
 interface Props {
   lang: Language;
   navigate: (tab: Tab) => void;
+}
+
+/** One of our own page addresses inside an answer. */
+const OWN_URL = new RegExp(`(${SITE_URL.replace(/\./g, '\\.')}[\\w/-]*)`);
+
+/**
+ * The answers are plain text because they also feed the FAQ structured data. Here a page address
+ * becomes a link, and may wrap after each slash so it fits on a phone.
+ */
+function Answer({ text, lang, navigate }: Props & { text: string }) {
+  // split() with one capture group: the odd positions are the addresses.
+  return text.split(OWN_URL).map((part, i) => {
+    if (i % 2 === 0) return part;
+    const [host, ...path] = part.replace('https://www.', '').split('/');
+    return (
+      <Link
+        key={part}
+        tab={parsePath(new URL(part).pathname).tab}
+        lang={lang}
+        navigate={navigate}
+        className="underline underline-offset-2 hover:text-coffee-900"
+      >
+        {host}
+        {path.map((segment) => (
+          <Fragment key={segment}>
+            /<wbr />
+            {segment}
+          </Fragment>
+        ))}
+      </Link>
+    );
+  });
 }
 
 /**
@@ -33,7 +67,9 @@ export default function Faq({ lang, navigate }: Props) {
                 <h2 className="min-w-0 font-display text-lg font-bold text-coffee-900 m-0">{item.q}</h2>
                 <ChevronDown className="w-5 h-5 text-gold-500 shrink-0 transition-transform group-open:rotate-180" />
               </summary>
-              <p className="px-6 pb-6 text-coffee-700 leading-relaxed text-[15px]">{item.a}</p>
+              <p className="px-6 pb-6 text-coffee-700 leading-relaxed text-[15px]">
+                <Answer text={item.a} lang={lang} navigate={navigate} />
+              </p>
             </details>
           ))}
         </div>

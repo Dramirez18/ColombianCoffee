@@ -116,7 +116,7 @@ export default function Home({ lang, navigate, products, onZoom }: HomeProps) {
       <section className="bg-coffee-800 text-white py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-display font-bold text-center mb-12 text-gold-400">{c.home.why.title}</h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {c.home.why.items.map((feature, i) => (
               <div key={feature.title} className="text-center">
                 <div className="w-16 h-16 bg-gold-500/20 rounded-2xl flex items-center justify-center mx-auto mb-4 text-gold-400">

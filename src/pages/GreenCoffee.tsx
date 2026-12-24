@@ -99,7 +99,7 @@ export default function GreenCoffee({ lang, navigate }: Props) {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {g.grades.map((grade) => (
               <div key={grade.title} className="bg-white rounded-2xl shadow-md p-6 border-t-4 border-gold-500">
-                <h3 className="font-display text-xl font-bold text-coffee-900 mb-2">{grade.title}</h3>
+                <h3 className="font-display text-xl md:text-lg lg:text-xl font-bold text-coffee-900 mb-2">{grade.title}</h3>
                 <p className="text-sm text-coffee-700 leading-relaxed">{grade.text}</p>
               </div>
             ))}

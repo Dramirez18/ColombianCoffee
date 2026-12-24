@@ -42,6 +42,14 @@ const RADAR: Partial<Record<CupProfile['id'], { values: number[]; showValues: bo
   huila: { values: [8.5, 7.5, 8, 7.5, 7.5, 10, 10, 10, 10, 8], showValues: false },
 };
 
+/** Where the text opens with one long compound word, a smaller size keeps that word inside its column. */
+const TITLE_SIZE: Partial<Record<Language, string>> = {
+  de: 'lg:text-[2.5rem] xl:text-[2.9rem]',
+  nl: 'lg:text-5xl xl:text-[3.5rem]',
+};
+const LONG_GRADE = 'text-3xl sm:text-5xl lg:text-4xl xl:text-[2.6rem]';
+const GRADE_SIZE: Partial<Record<Language, string>> = { nl: LONG_GRADE, sv: LONG_GRADE };
+
 /** The scale every score is drawn on. */
 const MIN = 80;
 const MAX = 90;
@@ -139,7 +147,7 @@ export default function Profiles({ lang, navigate }: Props) {
       <section className="bg-coffee-900 text-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-24 grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-12 lg:gap-20 items-center">
           <header>
-            <h1 className="text-4xl sm:text-5xl lg:text-[3.5rem] font-display font-bold leading-[1.05] text-balance m-0">
+            <h1 className={`text-4xl sm:text-5xl ${TITLE_SIZE[lang] ?? 'lg:text-[3.5rem]'} font-display font-bold leading-[1.05] text-balance m-0`}>
               {p.title}
             </h1>
             <p className="text-coffee-200 text-base md:text-lg leading-relaxed mt-6 mb-0">{p.lead}</p>
@@ -219,7 +227,7 @@ export default function Profiles({ lang, navigate }: Props) {
                       <p className="m-0 mt-3 text-sm text-coffee-600">{p.scoreLabel}</p>
                     </>
                   ) : (
-                    <p className="m-0 font-display font-bold leading-[1.05] text-4xl sm:text-5xl text-balance" style={{ color: ink }}>
+                    <p className={`m-0 font-display font-bold leading-[1.05] ${GRADE_SIZE[lang] ?? 'text-4xl sm:text-5xl'} text-balance`} style={{ color: ink }}>
                       {item.grade}
                     </p>
                   )}
