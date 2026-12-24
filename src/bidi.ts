@@ -19,7 +19,8 @@ const WORD_JOINER = '\u2060';
 const KEEP_TOGETHER = 18;
 const ARABIC = /[\u0600-\u06FF]/;
 
-const LATIN = 'A-Za-z0-9\\u00C0-\\u024F';
+/** Letters and digits. U+00D7 (×) and U+00F7 (÷) sit among the accented letters but are signs: a fragment never starts with one. */
+const LATIN = 'A-Za-z0-9\\u00C0-\\u00D6\\u00D8-\\u00F6\\u00F8-\\u024F';
 const PLACEHOLDER = '\\{[^{}]+\\}';
 /** A word, code or number: "SCA", "84+", "20'", "+57", "10–60%", "FNC/Almacafé", "{perKg}/kg". */
 const TOKEN = `[+≈$#]?(?:[${LATIN}]|${PLACEHOLDER})(?:[${LATIN}+%°'’./:@&×_,\\-–—]|${PLACEHOLDER})*`;

@@ -1,4 +1,4 @@
-import { LOCALES } from './locale';
+import { LOCALES, usd } from './locale';
 import { destinationName } from './shipping';
 import { Language } from './types';
 import { content } from './content';
@@ -42,7 +42,7 @@ export function quantityLabel(lang: Language, q: Pick<SavedQuote, 'unit' | 'quan
 }
 
 export function moneyLabel(lang: Language, n: number): string {
-  return new Intl.NumberFormat(LOCALES[lang], { style: 'currency', currency: 'USD', minimumFractionDigits: 2 }).format(n);
+  return usd(lang, n);
 }
 
 export function dateLabel(lang: Language, iso: string): string {

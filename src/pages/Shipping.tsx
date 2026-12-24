@@ -25,7 +25,7 @@ import {
   destinationInText,
   destinationName,
 } from '../shipping';
-import { LOCALES } from '../locale';
+import { LOCALES, usd } from '../locale';
 
 interface Props {
   lang: Language;
@@ -154,8 +154,7 @@ export default function Shipping({ lang, navigate }: Props) {
     };
   }, [access, authFetch, refresh, mode, country, product, kg, kgValid, maxKg, cProduct, bags, bagsValid]);
 
-  const money = (n: number) =>
-    new Intl.NumberFormat(locale, { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(n);
+  const money = (n: number) => usd(lang, n);
   const num = (n: number) => new Intl.NumberFormat(locale).format(n);
 
   const destName = (d: (typeof SHIPPING_DESTINATIONS)[number]) => destinationName(d, lang);

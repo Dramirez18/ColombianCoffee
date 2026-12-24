@@ -1,4 +1,5 @@
 import { Language } from './types';
+import { ltr } from './bidi';
 
 /**
  * Every language of the site. English lives at the root, the others under
@@ -24,6 +25,15 @@ export const LOCALES: Record<Language, string> = {
   // Arabic with Latin digits: the usual choice for business documents in the Gulf.
   ar: 'ar-AE-u-nu-latn',
 };
+
+/**
+ * US dollars in the visitor's locale. In Arabic the amount is isolated left to right: alone in a
+ * right-to-left line, "318.80 US$" would be drawn as "$US 318.80".
+ */
+export function usd(lang: Language, amount: number): string {
+  const text = new Intl.NumberFormat(LOCALES[lang], { style: 'currency', currency: 'USD', minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(amount);
+  return dirFor(lang) === 'rtl' ? ltr(text) : text;
+}
 
 /** Open Graph locale of each language. */
 export const OG_LOCALES: Record<Language, string> = {
