@@ -17,9 +17,9 @@ export const sv: SiteContent = {
         'Specifikationer för vårt colombianska råkaffe: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, helt tvättat, 10–12 % fukthalt, 750–800 g/L, 70 kg-säckar med GrainPro-innerpåse. Region: Huila.',
     },
     products: {
-      title: 'Produkter — colombianskt råkaffe, rostat och malet kaffe | Entre Cafés Colombianos',
+      title: 'Produkter — colombianskt råkaffe och rostat kaffe | Entre Cafés Colombianos',
       description:
-        'Råkaffe av specialkvalitet (SCA 84+), råkaffe av kommersiell kvalitet för blandningar, mellanrostade hela bönor och malet kaffe, private label. Prover från 250 g, flygpartier upp till 60 kg, containrar från 10 t.',
+        'Råkaffe av specialkvalitet (SCA 84+), råkaffe av kommersiell kvalitet för blandningar, mellanrostade hela bönor, private label. Prover från 250 g, flygpartier upp till 60 kg, containrar från 10 t.',
     },
     export: {
       title: 'Export och logistik — prover, pallar, containrar, Incoterms, EUDR | Entre Cafés Colombianos',
@@ -74,7 +74,7 @@ export const sv: SiteContent = {
       chips: ['84+ SCA specialkaffe', 'Helt tvättat · 1 500+ m ö.h.'],
     },
     qcImageAlt: 'Kvalitetskontroll vid ursprunget — CoffMeter visar 10,9 % fukthalt och 797 g/L densitet på ett parti råkaffe',
-    productsEyebrow: 'Råkaffe · Rostat · Malet',
+    productsEyebrow: 'Råkaffe · Rostat',
     productsTitle: 'Vad vi levererar',
     productsLead:
       'Råkaffe av specialkvalitet för rosterier och importörer, råkaffe av kommersiell kvalitet för blandningar och rostat kaffe för distributörer och private label. Klicka på ett foto för att granska bönorna.',
@@ -291,7 +291,7 @@ export const sv: SiteContent = {
     eyebrow: 'Grossistkatalog',
     title: 'Produkter',
     lead:
-      'Råkaffe är vår kärnverksamhet; rostat och malet kaffe levereras till distributörer, för private label och till den colombianska marknaden. Kurirpartier har en direkt uppskattning av levererat pris; containrar prissätts på begäran efter ursprungsparti, volym och Incoterm.',
+      'Råkaffe är vår kärnverksamhet; rostat kaffe i hela bönor levereras till distributörer, för private label och till den colombianska marknaden. Kurirpartier har en direkt uppskattning av levererat pris; containrar prissätts på begäran efter ursprungsparti, volym och Incoterm.',
     items: [
       {
         id: 'green-specialty',
@@ -347,9 +347,9 @@ export const sv: SiteContent = {
       },
       {
         id: 'roasted-medium',
-        name: 'Rostat kaffe — hela bönor eller malet, medelrostat',
+        name: 'Rostat kaffe — hela bönor, medelrostat',
         description:
-          'Colombianskt specialkaffe som rostas på beställning i Bogotá av vårt partnerrosteri. Medelrostad (Agtron 55–65) eller medelmörk (45–55) profil; karamell och mjölkchoklad med mjuk syrlighet av röda frukter. Hela bönor eller malet för filter/espresso. Vakuumpåsar med envägsventil, 250 g, 500 g och 1 kg; grossist 5–25 kg. Skickas 1–5 dagar efter rostning. Private label finns.',
+          'Colombianskt specialkaffe som rostas på beställning i Bogotá av vårt partnerrosteri. Medelrostad (Agtron 55–65) eller medelmörk (45–55) profil; karamell och mjölkchoklad med mjuk syrlighet av röda frukter. Endast hela bönor. Vakuumpåsar med envägsventil, 250 g, 500 g och 1 kg; grossist 5–25 kg. Skickas 1–5 dagar efter rostning. Private label finns.',
         origin: 'Huila · Cauca · Valle del Cauca',
         roastLevel: 'medium',
         price: 0,
@@ -367,7 +367,7 @@ export const sv: SiteContent = {
     roastedLead: 'Rostas i Bogotá på beställning, så att det lämnar Colombia färskt. Profilerna kan anpassas efter dina önskemål.',
     roasted: [
       { label: 'Rostningsgrad', value: 'Medelrostat (Agtron 55–65) som standard · medelmörkt (Agtron 45–55) på begäran.' },
-      { label: 'Format', value: 'Hela bönor eller malet (filter, espresso, presskanna).' },
+      { label: 'Format', value: 'Hela bönor. Vi rekommenderar att mala kaffet först på plats, så att det håller sig färskt.' },
       { label: 'Förpackning', value: 'Vakuumförseglade flerskiktspåsar med envägsventil: 250 g, 500 g, 1 kg. Grossist 5–25 kg. Omärkta påsar för ditt eget varumärke.' },
       { label: 'Färskhet', value: 'Rostas per order, skickas 1–5 dagar efter rostning. Bäst inom 60 dagar från rostning; 12 månaders hållbarhet i obruten förpackning.' },
       { label: 'Exportstorlek', value: 'Upp till 50 kg rostat kaffe per kurirförsändelse inom FNC:s regelverk för små kvantiteter; större volymer som ordinarie export med flyg eller båt.' },
@@ -376,7 +376,7 @@ export const sv: SiteContent = {
     privateLabel: {
       title: 'Private label och egna profiler',
       text:
-        'Vi rostar och packar enligt dina önskemål — profil, malningsgrad, påsstorlek, med eller utan tryck — och skickar under ditt varumärke. Minimikvantiteterna beror på påsformatet; be om den aktuella sammanställningen.',
+        'Vi rostar och packar enligt dina önskemål — profil, påsstorlek, med eller utan tryck — och skickar under ditt varumärke. Minimikvantiteterna beror på påsformatet; be om den aktuella sammanställningen.',
     },
     domestic: {
       title: 'Försäljning inom Colombia',
@@ -940,7 +940,7 @@ export const sv: SiteContent = {
     items: [
       {
         q: 'Vilket kaffe exporterar ni?',
-        a: 'Colombianskt råkaffe av arabica: specialkaffekvalitet (Excelso EP, screen 14+, 84+ SCA-poäng cuppat av Q-Grader) och kommersiell kvalitet (SCA 80–83) för blandningar. Vi levererar också rostat kaffe som hela bönor och malet, även private label, rostat på beställning i Bogotá.',
+        a: 'Colombianskt råkaffe av arabica: specialkaffekvalitet (Excelso EP, screen 14+, 84+ SCA-poäng cuppat av Q-Grader) och kommersiell kvalitet (SCA 80–83) för blandningar. Vi levererar också rostat kaffe som hela bönor, även private label, rostat på beställning i Bogotá.',
       },
       {
         q: 'Vilken är minsta order?',

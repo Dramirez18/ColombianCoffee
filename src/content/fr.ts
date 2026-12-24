@@ -17,9 +17,9 @@ export const fr: SiteContent = {
         'Spécifications de notre café vert colombien : Excelso préparation européenne, crible 14+, Castillo/Colombia/Caturra, entièrement lavé, humidité 10–12 %, 750–800 g/L, sacs de 70 kg avec sac intérieur GrainPro. Région : Huila.',
     },
     products: {
-      title: 'Produits — café colombien vert, torréfié et moulu | Entre Cafés Colombianos',
+      title: 'Produits — café colombien vert et torréfié | Entre Cafés Colombianos',
       description:
-        'Café vert de spécialité (SCA 84+), café vert de qualité commerciale pour assemblages, café torréfié moyen en grains et moulu, marque blanche. Échantillons dès 250 g, lots aériens jusqu’à 60 kg, conteneurs dès 10 t.',
+        'Café vert de spécialité (SCA 84+), café vert de qualité commerciale pour assemblages, café torréfié moyen en grains, marque blanche. Échantillons dès 250 g, lots aériens jusqu’à 60 kg, conteneurs dès 10 t.',
     },
     export: {
       title: 'Export et logistique — échantillons, palettes, conteneurs, Incoterms, EUDR | Entre Cafés Colombianos',
@@ -74,7 +74,7 @@ export const fr: SiteContent = {
       chips: ['Spécialité SCA 84+', 'Entièrement lavé · 1 500+ m d’altitude'],
     },
     qcImageAlt: 'Contrôle qualité à l’origine — le CoffMeter indique 10,9 % d’humidité et une densité de 797 g/L sur un lot de café vert',
-    productsEyebrow: 'Vert · Torréfié · Moulu',
+    productsEyebrow: 'Vert · Torréfié',
     productsTitle: 'Ce que nous proposons',
     productsLead:
       'Café vert de spécialité pour torréfacteurs et importateurs, café vert de qualité commerciale pour assemblages, et café torréfié pour distributeurs et marque blanche. Cliquez sur une photo pour examiner les grains.',
@@ -291,7 +291,7 @@ export const fr: SiteContent = {
     eyebrow: 'Catalogue de gros',
     title: 'Produits',
     lead:
-      'Le café vert est notre cœur de métier ; le café torréfié et moulu est fourni aux distributeurs, pour la marque blanche et pour le marché colombien. Les lots express disposent d’une estimation instantanée du prix livré ; les conteneurs sont cotés sur demande selon le lot d’origine, le volume et l’Incoterm.',
+      'Le café vert est notre cœur de métier ; le café torréfié en grains est fourni aux distributeurs, pour la marque blanche et pour le marché colombien. Les lots express disposent d’une estimation instantanée du prix livré ; les conteneurs sont cotés sur demande selon le lot d’origine, le volume et l’Incoterm.',
     items: [
       {
         id: 'green-specialty',
@@ -347,9 +347,9 @@ export const fr: SiteContent = {
       },
       {
         id: 'roasted-medium',
-        name: 'Café torréfié — en grains ou moulu, torréfaction moyenne',
+        name: 'Café torréfié — en grains, torréfaction moyenne',
         description:
-          'Café colombien de spécialité torréfié à la commande à Bogotá par notre torréfacteur partenaire. Profil moyen (Agtron 55–65) ou moyen-foncé (45–55) ; caramel et chocolat au lait avec une douce acidité de fruits rouges. En grains ou moulu pour filtre / espresso. Sachets sous vide avec valve unidirectionnelle, 250 g, 500 g et 1 kg ; en gros 5–25 kg. Expédié 1 à 5 jours après la torréfaction. Marque blanche disponible.',
+          'Café colombien de spécialité torréfié à la commande à Bogotá par notre torréfacteur partenaire. Profil moyen (Agtron 55–65) ou moyen-foncé (45–55) ; caramel et chocolat au lait avec une douce acidité de fruits rouges. En grains uniquement. Sachets sous vide avec valve unidirectionnelle, 250 g, 500 g et 1 kg ; en gros 5–25 kg. Expédié 1 à 5 jours après la torréfaction. Marque blanche disponible.',
         origin: 'Huila · Cauca · Valle del Cauca',
         roastLevel: 'medium',
         price: 0,
@@ -367,7 +367,7 @@ export const fr: SiteContent = {
     roastedLead: 'Torréfié à Bogotá à la demande, il quitte donc la Colombie frais. Les profils peuvent être adaptés à votre cahier des charges.',
     roasted: [
       { label: 'Degré de torréfaction', value: 'Moyen (Agtron 55–65) en standard · moyen-foncé (Agtron 45–55) sur demande.' },
-      { label: 'Format', value: 'En grains ou moulu (filtre, espresso, cafetière à piston).' },
+      { label: 'Format', value: 'En grains. Nous recommandons de moudre à destination pour préserver la fraîcheur.' },
       { label: 'Emballage', value: 'Sachets multicouches sous vide avec valve unidirectionnelle : 250 g, 500 g, 1 kg. En gros 5–25 kg. Sachets neutres pour votre propre marque.' },
       { label: 'Fraîcheur', value: 'Torréfié à chaque commande, expédié 1 à 5 jours après la torréfaction. À consommer de préférence dans les 60 jours suivant la torréfaction ; conservation de 12 mois sous emballage scellé.' },
       { label: 'Volume à l’export', value: 'Jusqu’à 50 kg de café torréfié par envoi express dans le cadre du régime des petites quantités de la FNC ; au-delà, exportation ordinaire par avion ou par mer.' },
@@ -376,7 +376,7 @@ export const fr: SiteContent = {
     privateLabel: {
       title: 'Marque blanche et profils sur mesure',
       text:
-        'Nous torréfions et conditionnons selon votre cahier des charges — profil, mouture, taille de sachet, imprimé ou non — et expédions sous votre marque. Les minimums dépendent du format de sachet ; demandez la grille en vigueur.',
+        'Nous torréfions et conditionnons selon votre cahier des charges — profil, taille de sachet, imprimé ou non — et expédions sous votre marque. Les minimums dépendent du format de sachet ; demandez la grille en vigueur.',
     },
     domestic: {
       title: 'Ventes en Colombie',
@@ -940,7 +940,7 @@ export const fr: SiteContent = {
     items: [
       {
         q: 'Quel café exportez-vous ?',
-        a: 'Du café vert arabica colombien : qualité spécialité (Excelso EP, crible 14+, 84+ points SCA évalué par un Q-Grader) et qualité commerciale (SCA 80–83) pour les assemblages. Nous fournissons aussi du café torréfié en grains et moulu, y compris en marque blanche, torréfié à la commande à Bogotá.',
+        a: 'Du café vert arabica colombien : qualité spécialité (Excelso EP, crible 14+, 84+ points SCA évalué par un Q-Grader) et qualité commerciale (SCA 80–83) pour les assemblages. Nous fournissons aussi du café torréfié en grains, y compris en marque blanche, torréfié à la commande à Bogotá.',
       },
       {
         q: 'Quelle est la commande minimum ?',

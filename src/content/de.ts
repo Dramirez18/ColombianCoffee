@@ -17,9 +17,9 @@ export const de: SiteContent = {
         'Spezifikationen unseres kolumbianischen Rohkaffees: Excelso European Preparation, Siebgröße 14+, Castillo/Colombia/Caturra, vollständig gewaschen, 10–12 % Feuchtigkeit, 750–800 g/L, 70-kg-Säcke mit GrainPro-Innensack. Region: Huila.',
     },
     products: {
-      title: 'Produkte – Kolumbianischer Rohkaffee, Röstkaffee und gemahlener Kaffee | Entre Cafés Colombianos',
+      title: 'Produkte – Kolumbianischer Rohkaffee und Röstkaffee | Entre Cafés Colombianos',
       description:
-        'Spezialitäten-Rohkaffee (SCA 84+), Rohkaffee in Handelsqualität für Blends, Röstkaffee in mittlerer Röstung als ganze Bohne und gemahlen, Private Label. Muster ab 250 g, Luftfrachtpartien bis 60 kg, Container ab 10 t.',
+        'Spezialitäten-Rohkaffee (SCA 84+), Rohkaffee in Handelsqualität für Blends, Röstkaffee in mittlerer Röstung als ganze Bohne, Private Label. Muster ab 250 g, Luftfrachtpartien bis 60 kg, Container ab 10 t.',
     },
     export: {
       title: 'Export & Logistik – Muster, Paletten, Container, Incoterms, EUDR | Entre Cafés Colombianos',
@@ -74,7 +74,7 @@ export const de: SiteContent = {
       chips: ['Spezialitätenkaffee 84+ SCA', 'Vollständig gewaschen · 1.500+ m ü. M.'],
     },
     qcImageAlt: 'Qualitätskontrolle im Ursprung – CoffMeter-Messung mit 10,9 % Feuchtigkeit und 797 g/L Dichte an einer Rohkaffeepartie',
-    productsEyebrow: 'Roh · Geröstet · Gemahlen',
+    productsEyebrow: 'Roh · Geröstet',
     productsTitle: 'Was wir liefern',
     productsLead:
       'Spezialitäten-Rohkaffee für Röstereien und Importeure, Rohkaffee in Handelsqualität für Blends sowie Röstkaffee für Distributoren und Private Label. Klicken Sie auf ein Foto, um die Bohnen genauer anzusehen.',
@@ -291,7 +291,7 @@ export const de: SiteContent = {
     eyebrow: 'Großhandelskatalog',
     title: 'Produkte',
     lead:
-      'Rohkaffee ist unser Kerngeschäft; Röstkaffee und gemahlenen Kaffee liefern wir für Distributoren, Private Label und den kolumbianischen Markt. Für Kurierpartien gibt es eine sofortige Schätzung des Lieferpreises; Container werden auf Anfrage nach Herkunftspartie, Menge und Incoterm kalkuliert.',
+      'Rohkaffee ist unser Kerngeschäft; Röstkaffee als ganze Bohne liefern wir für Distributoren, Private Label und den kolumbianischen Markt. Für Kurierpartien gibt es eine sofortige Schätzung des Lieferpreises; Container werden auf Anfrage nach Herkunftspartie, Menge und Incoterm kalkuliert.',
     items: [
       {
         id: 'green-specialty',
@@ -347,9 +347,9 @@ export const de: SiteContent = {
       },
       {
         id: 'roasted-medium',
-        name: 'Röstkaffee – ganze Bohne oder gemahlen, mittlere Röstung',
+        name: 'Röstkaffee – ganze Bohne, mittlere Röstung',
         description:
-          'Kolumbianischer Spezialitätenkaffee, von unserer Partnerrösterei in Bogotá auf Bestellung geröstet. Mittleres (Agtron 55–65) oder mittelstarkes (45–55) Profil; Karamell und Milchschokolade mit sanfter Säure roter Früchte. Ganze Bohne oder gemahlen für Filter / Espresso. Vakuumbeutel mit Einweg-Aromaventil, 250 g, 500 g und 1 kg; Großhandel 5–25 kg. Versand 1–5 Tage nach der Röstung. Private Label möglich.',
+          'Kolumbianischer Spezialitätenkaffee, von unserer Partnerrösterei in Bogotá auf Bestellung geröstet. Mittleres (Agtron 55–65) oder mittelstarkes (45–55) Profil; Karamell und Milchschokolade mit sanfter Säure roter Früchte. Nur als ganze Bohne. Vakuumbeutel mit Einweg-Aromaventil, 250 g, 500 g und 1 kg; Großhandel 5–25 kg. Versand 1–5 Tage nach der Röstung. Private Label möglich.',
         origin: 'Huila · Cauca · Valle del Cauca',
         roastLevel: 'medium',
         price: 0,
@@ -367,7 +367,7 @@ export const de: SiteContent = {
     roastedLead: 'Auf Bestellung in Bogotá geröstet, damit er Kolumbien frisch verlässt. Die Profile lassen sich nach Ihren Vorgaben einstellen.',
     roasted: [
       { label: 'Röstgrad', value: 'Mittel (Agtron 55–65) als Standard · mittelstark (Agtron 45–55) auf Anfrage.' },
-      { label: 'Format', value: 'Ganze Bohne oder gemahlen (Filter, Espresso, French Press).' },
+      { label: 'Format', value: 'Ganze Bohne. Wir empfehlen, den Kaffee erst am Zielort zu mahlen, damit er frisch bleibt.' },
       { label: 'Verpackung', value: 'Vakuumversiegelte Mehrschichtbeutel mit Einweg-Aromaventil: 250 g, 500 g, 1 kg. Großhandel 5–25 kg. Neutrale Beutel für Ihre eigene Marke.' },
       { label: 'Frische', value: 'Pro Bestellung geröstet, Versand 1–5 Tage nach der Röstung. Am besten innerhalb von 60 Tagen nach der Röstung; versiegelt 12 Monate haltbar.' },
       { label: 'Exportmenge', value: 'Bis zu 50 kg Röstkaffee pro Kuriersendung im FNC-Kleinmengenverfahren; größere Mengen als regulärer Export per Luft- oder Seefracht.' },
@@ -376,7 +376,7 @@ export const de: SiteContent = {
     privateLabel: {
       title: 'Private Label und individuelle Profile',
       text:
-        'Wir rösten und verpacken nach Ihren Vorgaben – Profil, Mahlgrad, Beutelgröße, bedruckt oder unbedruckt – und versenden unter Ihrer Marke. Die Mindestmengen hängen vom Beutelformat ab; fragen Sie nach der aktuellen Übersicht.',
+        'Wir rösten und verpacken nach Ihren Vorgaben – Profil, Beutelgröße, bedruckt oder unbedruckt – und versenden unter Ihrer Marke. Die Mindestmengen hängen vom Beutelformat ab; fragen Sie nach der aktuellen Übersicht.',
     },
     domestic: {
       title: 'Verkauf innerhalb Kolumbiens',
@@ -940,7 +940,7 @@ export const de: SiteContent = {
     items: [
       {
         q: 'Welchen Kaffee exportieren Sie?',
-        a: 'Kolumbianischen Arabica-Rohkaffee: Spezialitätenqualität (Excelso EP, Siebgröße 14+, 84+ SCA-Punkte, von einem Q-Grader bewertet) und Handelsqualität (SCA 80–83) für Blends. Außerdem liefern wir Röstkaffee als ganze Bohne und gemahlen, auch als Private Label, auf Bestellung in Bogotá geröstet.',
+        a: 'Kolumbianischen Arabica-Rohkaffee: Spezialitätenqualität (Excelso EP, Siebgröße 14+, 84+ SCA-Punkte, von einem Q-Grader bewertet) und Handelsqualität (SCA 80–83) für Blends. Außerdem liefern wir Röstkaffee als ganze Bohne, auch als Private Label, auf Bestellung in Bogotá geröstet.',
       },
       {
         q: 'Wie hoch ist die Mindestbestellmenge?',

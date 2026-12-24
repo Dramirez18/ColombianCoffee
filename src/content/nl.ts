@@ -17,9 +17,9 @@ export const nl: SiteContent = {
         'Specificaties van onze Colombiaanse groene koffie: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, volledig gewassen, 10–12% vocht, 750–800 g/L, zakken van 70 kg met GrainPro-binnenzak. Regio: Huila.',
     },
     products: {
-      title: 'Producten — groene, gebrande en gemalen Colombiaanse koffie | Entre Cafés Colombianos',
+      title: 'Producten — groene en gebrande Colombiaanse koffie | Entre Cafés Colombianos',
       description:
-        'Specialty groene koffie (SCA 84+), commerciële groene koffie voor blends, middelgebrande hele bonen en gemalen koffie, private label. Monsters vanaf 250 g, partijen per luchtvracht tot 60 kg, containers vanaf 10 t.',
+        'Specialty groene koffie (SCA 84+), commerciële groene koffie voor blends, middelgebrande hele bonen, private label. Monsters vanaf 250 g, partijen per luchtvracht tot 60 kg, containers vanaf 10 t.',
     },
     export: {
       title: 'Export en logistiek — monsters, pallets, containers, Incoterms, EUDR | Entre Cafés Colombianos',
@@ -74,7 +74,7 @@ export const nl: SiteContent = {
       chips: ['84+ SCA specialty', 'Volledig gewassen · 1.500+ m hoogte'],
     },
     qcImageAlt: 'Kwaliteitscontrole aan de bron — CoffMeter-meting van 10,9% vocht en een dichtheid van 797 g/L bij een partij groene koffie',
-    productsEyebrow: 'Groen · Gebrand · Gemalen',
+    productsEyebrow: 'Groen · Gebrand',
     productsTitle: 'Wat wij leveren',
     productsLead:
       'Specialty groene koffie voor branderijen en importeurs, commerciële groene koffie voor blends, en gebrande koffie voor distributeurs en private label. Klik op een foto om de bonen van dichtbij te bekijken.',
@@ -291,7 +291,7 @@ export const nl: SiteContent = {
     eyebrow: 'Groothandelscatalogus',
     title: 'Producten',
     lead:
-      'Groene koffie is onze kernactiviteit; gebrande en gemalen koffie leveren wij aan distributeurs, voor private label en op de Colombiaanse markt. Voor koerierspartijen is er een directe raming van de geleverde prijs; containers worden op aanvraag geprijsd per herkomstpartij, volume en Incoterm.',
+      'Groene koffie is onze kernactiviteit; gebrande koffie in hele bonen leveren wij aan distributeurs, voor private label en op de Colombiaanse markt. Voor koerierspartijen is er een directe raming van de geleverde prijs; containers worden op aanvraag geprijsd per herkomstpartij, volume en Incoterm.',
     items: [
       {
         id: 'green-specialty',
@@ -347,9 +347,9 @@ export const nl: SiteContent = {
       },
       {
         id: 'roasted-medium',
-        name: 'Gebrande koffie — hele bonen of gemalen, medium branding',
+        name: 'Gebrande koffie — hele bonen, medium branding',
         description:
-          'Colombiaanse specialty koffie, op bestelling gebrand in Bogotá door onze partnerbranderij. Medium (Agtron 55–65) of medium-donker (45–55) profiel; karamel en melkchocolade met een zachte aciditeit van rood fruit. Hele bonen of gemalen voor filter / espresso. Vacuümzakken met eenrichtingsventiel, 250 g, 500 g en 1 kg; groothandel 5–25 kg. Verzonden 1–5 dagen na het branden. Private label mogelijk.',
+          'Colombiaanse specialty koffie, op bestelling gebrand in Bogotá door onze partnerbranderij. Medium (Agtron 55–65) of medium-donker (45–55) profiel; karamel en melkchocolade met een zachte aciditeit van rood fruit. Alleen hele bonen. Vacuümzakken met eenrichtingsventiel, 250 g, 500 g en 1 kg; groothandel 5–25 kg. Verzonden 1–5 dagen na het branden. Private label mogelijk.',
         origin: 'Huila · Cauca · Valle del Cauca',
         roastLevel: 'medium',
         price: 0,
@@ -367,7 +367,7 @@ export const nl: SiteContent = {
     roastedLead: 'Op aanvraag gebrand in Bogotá, zodat de koffie vers Colombia verlaat. Profielen kunnen op uw briefing worden afgestemd.',
     roasted: [
       { label: 'Brandingsgraad', value: 'Standaard medium (Agtron 55–65) · medium-donker (Agtron 45–55) op aanvraag.' },
-      { label: 'Vorm', value: 'Hele bonen of gemalen (filter, espresso, cafetière).' },
+      { label: 'Vorm', value: 'Hele bonen. Wij raden aan de koffie pas op de plaats van bestemming te malen, zodat hij vers blijft.' },
       { label: 'Verpakking', value: 'Vacuümverpakte meerlaagse zakken met eenrichtingsventiel: 250 g, 500 g, 1 kg. Groothandel 5–25 kg. Neutrale zakken voor uw eigen label.' },
       { label: 'Versheid', value: 'Per bestelling gebrand, verzonden 1–5 dagen na het branden. Op zijn best binnen 60 dagen na het branden; 12 maanden houdbaar in gesloten verpakking.' },
       { label: 'Exportomvang', value: 'Tot 50 kg gebrande koffie per koerierszending onder de FNC-regeling voor kleine hoeveelheden; grotere volumes als gewone export per lucht of zee.' },
@@ -376,7 +376,7 @@ export const nl: SiteContent = {
     privateLabel: {
       title: 'Private label en profielen op maat',
       text:
-        'Wij branden en verpakken volgens uw briefing — profiel, maling, zakformaat, bedrukt of onbedrukt — en verzenden onder uw merk. Minimumafnames hangen af van het zakformaat; vraag naar het actuele overzicht.',
+        'Wij branden en verpakken volgens uw briefing — profiel, zakformaat, bedrukt of onbedrukt — en verzenden onder uw merk. Minimumafnames hangen af van het zakformaat; vraag naar het actuele overzicht.',
     },
     domestic: {
       title: 'Verkoop binnen Colombia',
@@ -940,7 +940,7 @@ export const nl: SiteContent = {
     items: [
       {
         q: 'Welke koffie exporteert u?',
-        a: 'Colombiaanse groene arabicakoffie: specialty kwaliteit (Excelso EP, screen 14+, 84+ SCA-punten gecupt door een Q-Grader) en commerciële kwaliteit (SCA 80–83) voor blends. Wij leveren ook gebrande hele bonen en gemalen koffie, ook onder private label, op bestelling gebrand in Bogotá.',
+        a: 'Colombiaanse groene arabicakoffie: specialty kwaliteit (Excelso EP, screen 14+, 84+ SCA-punten gecupt door een Q-Grader) en commerciële kwaliteit (SCA 80–83) voor blends. Wij leveren ook gebrande koffie in hele bonen, ook onder private label, op bestelling gebrand in Bogotá.',
       },
       {
         q: 'Wat is de minimale bestelling?',

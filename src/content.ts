@@ -381,9 +381,9 @@ const en: SiteContent = {
         'Specifications of our Colombian green coffee: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, fully washed, 10–12% moisture, 750–800 g/L, 70 kg bags with GrainPro liner. Region: Huila.',
     },
     products: {
-      title: 'Products — Green, Roasted & Ground Colombian Coffee | Entre Cafés Colombianos',
+      title: 'Products — Green & Roasted Colombian Coffee | Entre Cafés Colombianos',
       description:
-        'Specialty green coffee (SCA 84+), commercial-grade green coffee for blends, medium-roast whole bean and ground coffee, private label. Samples from 250 g, air lots up to 60 kg, containers from 10 t.',
+        'Specialty green coffee (SCA 84+), commercial-grade green coffee for blends, medium-roast whole bean coffee, private label. Samples from 250 g, air lots up to 60 kg, containers from 10 t.',
     },
     export: {
       title: 'Export & Logistics — Samples, Pallets, Containers, Incoterms, EUDR | Entre Cafés Colombianos',
@@ -438,7 +438,7 @@ const en: SiteContent = {
       chips: ['84+ SCA specialty', 'Fully washed · 1,500+ MASL'],
     },
     qcImageAlt: 'Quality control at origin — CoffMeter reading 10.9% moisture and 797 g/L density on a green coffee lot',
-    productsEyebrow: 'Green · Roasted · Ground',
+    productsEyebrow: 'Green · Roasted',
     productsTitle: 'What we supply',
     productsLead:
       'Specialty green coffee for roasters and importers, commercial-grade green coffee for blends, and roasted coffee for distributors and private label. Click any photo to inspect the beans.',
@@ -655,7 +655,7 @@ const en: SiteContent = {
     eyebrow: 'Wholesale catalogue',
     title: 'Products',
     lead:
-      'Green coffee is our core business; roasted and ground coffee are supplied for distributors, private label and the Colombian market. Courier lots have an instant delivered estimate; containers are priced on request by origin lot, volume and Incoterm.',
+      'Green coffee is our core business; roasted whole bean coffee is supplied for distributors, private label and the Colombian market. Courier lots have an instant delivered estimate; containers are priced on request by origin lot, volume and Incoterm.',
     items: [
       {
         id: 'green-specialty',
@@ -711,9 +711,9 @@ const en: SiteContent = {
       },
       {
         id: 'roasted-medium',
-        name: 'Roasted coffee — whole bean or ground, medium roast',
+        name: 'Roasted coffee — whole bean, medium roast',
         description:
-          'Specialty Colombian coffee roasted to order in Bogotá by our partner roastery. Medium (Agtron 55–65) or medium-high (45–55) profile; caramel and milk chocolate with soft red-fruit acidity. Whole bean or ground for filter / espresso. Vacuum bags with one-way valve, 250 g, 500 g and 1 kg; wholesale 5–25 kg. Shipped 1–5 days after roasting. Private label available.',
+          'Specialty Colombian coffee roasted to order in Bogotá by our partner roastery. Medium (Agtron 55–65) or medium-high (45–55) profile; caramel and milk chocolate with soft red-fruit acidity. Whole bean only. Vacuum bags with one-way valve, 250 g, 500 g and 1 kg; wholesale 5–25 kg. Shipped 1–5 days after roasting. Private label available.',
         origin: 'Huila · Cauca · Valle del Cauca',
         roastLevel: 'medium',
         price: 0,
@@ -731,7 +731,7 @@ const en: SiteContent = {
     roastedLead: 'Roasted in Bogotá on demand, so it leaves Colombia fresh. Profiles can be set to your brief.',
     roasted: [
       { label: 'Roast level', value: 'Medium (Agtron 55–65) as standard · medium-high (Agtron 45–55) on request.' },
-      { label: 'Format', value: 'Whole bean or ground (filter, espresso, French press).' },
+      { label: 'Format', value: 'Whole bean. We recommend grinding at destination to keep it fresh.' },
       { label: 'Packaging', value: 'Vacuum-sealed multilayer bags with one-way valve: 250 g, 500 g, 1 kg. Wholesale 5–25 kg. Unbranded bags for your own label.' },
       { label: 'Freshness', value: 'Roasted per order, shipped 1–5 days after roasting. Best within 60 days of roast; 12 months sealed shelf life.' },
       { label: 'Export size', value: 'Up to 50 kg roasted per courier shipment under the FNC small-quantity regime; larger volumes as ordinary export by air or sea.' },
@@ -740,7 +740,7 @@ const en: SiteContent = {
     privateLabel: {
       title: 'Private label and custom profiles',
       text:
-        'We roast and pack to your brief — profile, grind, bag size, printed or unprinted — and ship under your brand. Minimums depend on bag format; ask for the current schedule.',
+        'We roast and pack to your brief — profile, bag size, printed or unprinted — and ship under your brand. Minimums depend on bag format; ask for the current schedule.',
     },
     domestic: {
       title: 'Sales within Colombia',
@@ -1304,7 +1304,7 @@ const en: SiteContent = {
     items: [
       {
         q: 'What coffee do you export?',
-        a: 'Colombian Arabica green coffee: specialty grade (Excelso EP, screen 14+, 84+ SCA points cupped by Q-Grader) and commercial grade (SCA 80–83) for blends. We also supply roasted whole bean and ground coffee, including private label, roasted to order in Bogotá.',
+        a: 'Colombian Arabica green coffee: specialty grade (Excelso EP, screen 14+, 84+ SCA points cupped by Q-Grader) and commercial grade (SCA 80–83) for blends. We also supply roasted whole bean coffee, including private label, roasted to order in Bogotá.',
       },
       {
         q: 'What is the minimum order?',
@@ -1452,7 +1452,7 @@ const es: SiteContent = {
     products: {
       title: 'Café colombiano al por mayor: verde, tostado y marca propia | Entre Cafés Colombianos',
       description:
-        'Café verde de especialidad (SCA 84+), café verde comercial para mezclas, café tostado en grano y molido, marca propia. Muestras desde 250 g, lotes aéreos hasta 60 kg, contenedores desde 10 t.',
+        'Café verde de especialidad (SCA 84+), café verde comercial para mezclas, café tostado en grano, marca propia. Muestras desde 250 g, lotes aéreos hasta 60 kg, contenedores desde 10 t.',
     },
     export: {
       title: 'Exportación y logística — Muestras, pallets, contenedores, Incoterms, EUDR | Entre Cafés Colombianos',
@@ -1507,7 +1507,7 @@ const es: SiteContent = {
       chips: ['Especialidad SCA 84+', 'Lavado · más de 1.500 m s. n. m.'],
     },
     qcImageAlt: 'Control de calidad en origen — lectura del CoffMeter: 10,9 % de humedad y 797 g/L de densidad en un lote de café verde',
-    productsEyebrow: 'Verde · Tostado · Molido',
+    productsEyebrow: 'Verde · Tostado',
     productsTitle: 'Qué suministramos',
     productsLead:
       'Café verde de especialidad para tostadores e importadores, café verde comercial para mezclas, y café tostado para distribuidores y marca propia. Haga clic en cualquier foto para ver el grano de cerca.',
@@ -1724,7 +1724,7 @@ const es: SiteContent = {
     eyebrow: 'Catálogo mayorista',
     title: 'Productos',
     lead:
-      'El café verde es nuestro negocio principal; el tostado y el molido los suministramos a distribuidores, marca propia y el mercado colombiano. Los lotes courier tienen un estimado instantáneo puesto en destino; los contenedores se cotizan bajo solicitud según lote de origen, volumen e Incoterm.',
+      'El café verde es nuestro negocio principal; el tostado en grano lo suministramos a distribuidores, marca propia y el mercado colombiano. Los lotes courier tienen un estimado instantáneo puesto en destino; los contenedores se cotizan bajo solicitud según lote de origen, volumen e Incoterm.',
     items: [
       {
         id: 'green-specialty',
@@ -1780,9 +1780,9 @@ const es: SiteContent = {
       },
       {
         id: 'roasted-medium',
-        name: 'Café tostado — en grano o molido, tostión media',
+        name: 'Café tostado — en grano, tostión media',
         description:
-          'Café colombiano de especialidad tostado bajo pedido en Bogotá por nuestra tostadora aliada. Perfil medio (Agtron 55–65) o medio-alto (45–55); caramelo y chocolate de leche con acidez suave de frutos rojos. En grano o molido para filtrado / espresso. Bolsas al vacío con válvula, 250 g, 500 g y 1 kg; mayorista 5–25 kg. Se despacha 1–5 días después de tostar. Marca propia disponible.',
+          'Café colombiano de especialidad tostado bajo pedido en Bogotá por nuestra tostadora aliada. Perfil medio (Agtron 55–65) o medio-alto (45–55); caramelo y chocolate de leche con acidez suave de frutos rojos. Solo en grano. Bolsas al vacío con válvula, 250 g, 500 g y 1 kg; mayorista 5–25 kg. Se despacha 1–5 días después de tostar. Marca propia disponible.',
         origin: 'Huila · Cauca · Valle del Cauca',
         roastLevel: 'medium',
         price: 0,
@@ -1800,7 +1800,7 @@ const es: SiteContent = {
     roastedLead: 'Tostado en Bogotá bajo pedido, para que salga fresco de Colombia. Los perfiles se ajustan a su brief.',
     roasted: [
       { label: 'Nivel de tostión', value: 'Medio (Agtron 55–65) como estándar · medio-alto (Agtron 45–55) bajo pedido.' },
-      { label: 'Formato', value: 'En grano o molido (filtrado, espresso, prensa francesa).' },
+      { label: 'Formato', value: 'En grano. Recomendamos moler en destino para conservar la frescura.' },
       { label: 'Empaque', value: 'Bolsas multicapa al vacío con válvula desgasificadora: 250 g, 500 g, 1 kg. Mayorista 5–25 kg. Bolsas sin marca para su propia etiqueta.' },
       { label: 'Frescura', value: 'Tostado por pedido, despachado 1–5 días después de tostar. Óptimo dentro de 60 días; 12 meses de vida útil sellado.' },
       { label: 'Tamaño de exportación', value: 'Hasta 50 kg de tostado por envío courier bajo el régimen de pequeñas cantidades de la FNC; volúmenes mayores como exportación ordinaria aérea o marítima.' },
@@ -1809,7 +1809,7 @@ const es: SiteContent = {
     privateLabel: {
       title: 'Marca propia y perfiles a la medida',
       text:
-        'Tostamos y empacamos según su brief — perfil, molienda, tamaño de bolsa, impresa o sin imprimir — y despachamos con su marca. Los mínimos dependen del formato; pida el cuadro vigente.',
+        'Tostamos y empacamos según su brief — perfil, tamaño de bolsa, impresa o sin imprimir — y despachamos con su marca. Los mínimos dependen del formato; pida el cuadro vigente.',
     },
     domestic: {
       title: 'Ventas dentro de Colombia',
@@ -2372,7 +2372,7 @@ const es: SiteContent = {
     items: [
       {
         q: '¿Qué café exportan?',
-        a: 'Café verde arábica colombiano: grado de especialidad (Excelso EP, malla 14+, 84+ puntos SCA catados por Q-Grader) y grado comercial (SCA 80–83) para mezclas. También suministramos café tostado en grano y molido, incluida marca propia, tostado bajo pedido en Bogotá.',
+        a: 'Café verde arábica colombiano: grado de especialidad (Excelso EP, malla 14+, 84+ puntos SCA catados por Q-Grader) y grado comercial (SCA 80–83) para mezclas. También suministramos café tostado en grano, incluida marca propia, tostado bajo pedido en Bogotá.',
       },
       {
         q: '¿Cuál es el pedido mínimo?',
