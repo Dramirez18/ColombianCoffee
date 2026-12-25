@@ -16,7 +16,7 @@ const OWN_URL = new RegExp(`(${SITE_URL.replace(/\./g, '\\.')}[\\w/-]*)`);
 
 /**
  * The answers are plain text because they also feed the FAQ structured data. Here a page address
- * becomes a link, and may wrap after each slash so it fits on a phone.
+ * becomes a link that wraps after a slash, never with an automatic hyphen inside the address.
  */
 function Answer({ text, lang, navigate }: Props & { text: string }) {
   // split() with one capture group: the odd positions are the addresses.
@@ -29,7 +29,7 @@ function Answer({ text, lang, navigate }: Props & { text: string }) {
         tab={parsePath(new URL(part).pathname).tab}
         lang={lang}
         navigate={navigate}
-        className="underline underline-offset-2 hover:text-coffee-900"
+        className="underline underline-offset-2 hyphens-none hover:text-coffee-900"
       >
         {host}
         {path.map((segment) => (
