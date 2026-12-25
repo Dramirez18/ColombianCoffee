@@ -36,11 +36,11 @@ export default function Contact({ lang, navigate }: Props) {
           </a>
           <a
             href={`mailto:${COMPANY.contact.email}`}
-            className="bg-coffee-800 hover:bg-coffee-700 text-white rounded-2xl p-8 shadow-md hover:shadow-xl transition-[background-color,box-shadow] flex flex-col items-center text-center"
+            className="bg-coffee-800 hover:bg-coffee-700 text-white rounded-2xl px-4 py-8 shadow-md hover:shadow-xl transition-[background-color,box-shadow] flex flex-col items-center text-center"
           >
             <Mail className="w-10 h-10 mb-3 text-gold-400" />
             <span className="text-sm uppercase tracking-wider font-semibold text-coffee-200">{k.email}</span>
-            <span className="text-base sm:text-xl md:text-2xl font-display font-bold mt-1 break-all"><Ltr>{COMPANY.contact.email}</Ltr></span>
+            <span className="text-base sm:text-xl md:text-lg lg:text-2xl font-display font-bold mt-1"><Ltr>{COMPANY.contact.email}</Ltr></span>
           </a>
         </div>
 
