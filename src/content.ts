@@ -1286,6 +1286,7 @@ const en: SiteContent = {
         title: '9. Cookies',
         paragraphs: [
           'The website uses only the cookies needed to keep your session open when you sign in. We do not use advertising cookies.',
+          'We count visits and clicks on the contact buttons with Vercel Web Analytics, which sets no cookies and shows us totals, not who each visitor is.',
         ],
       },
       {
@@ -2354,6 +2355,7 @@ const es: SiteContent = {
         title: '9. Cookies',
         paragraphs: [
           'La página usa solo las cookies necesarias para mantener su sesión abierta cuando ingresa. No usamos cookies publicitarias.',
+          'Contamos las visitas y los clics en los botones de contacto con Vercel Web Analytics, que no usa cookies y nos muestra totales, no quién es cada visitante.',
         ],
       },
       {

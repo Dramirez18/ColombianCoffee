@@ -96,8 +96,9 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 /* Arabic: Arabic-script fonts (Latin text keeps Inter / Playfair as fallback) and no
-   letter-spacing, which breaks the joining of Arabic letters. */
-html[lang="ar"] {
+   letter-spacing, which breaks the joining of Arabic letters. Also for a block marked lang="ar"
+   inside a page in another language (ArabicNotice). */
+[lang="ar"] {
   --font-display: 'Noto Kufi Arabic', 'Playfair Display', serif;
   --font-body: 'Noto Sans Arabic', 'Inter', sans-serif;
 }

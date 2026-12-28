@@ -6,6 +6,7 @@ import { parsePath, pathFor, PublicTab } from './router';
 import Navbar from './components/Navbar';
 import ImageLightbox from './components/ImageLightbox';
 import Footer from './components/Footer';
+import ArabicNotice from './components/ArabicNotice';
 import Home from './pages/Home';
 import GreenCoffee from './pages/GreenCoffee';
 import Profiles from './pages/Profiles';
@@ -25,6 +26,7 @@ import Account from './pages/Account';
 import Admin from './pages/Admin';
 import NotFound, { NOT_FOUND_TEXT } from './pages/NotFound';
 import { AuthProvider } from './auth';
+import { countPage } from './analytics';
 
 const isBrowser = typeof window !== 'undefined';
 
@@ -80,7 +82,9 @@ function App({ initialPath, initialLang }: AppProps) {
     localStorage.setItem('huila-lang', next);
     if (activeTab === 'notfound') return;
     const path = pathFor(activeTab, next);
-    if (window.location.pathname !== path) window.history.replaceState({ tab: activeTab }, '', path);
+    if (window.location.pathname === path) return;
+    window.history.replaceState({ tab: activeTab }, '', path);
+    countPage();
   }, [activeTab]);
 
   useEffect(() => {
@@ -146,6 +150,7 @@ function App({ initialPath, initialLang }: AppProps) {
       </main>
 
       <Footer lang={lang} navigate={navigate} />
+      <ArabicNotice lang={lang} activeTab={activeTab} setLang={setLang} />
 
       <ImageLightbox
         src={lightboxProduct?.image || null}

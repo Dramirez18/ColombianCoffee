@@ -2,6 +2,7 @@ import { ReactNode, useEffect, useMemo, useState } from 'react';
 import { MessageCircle, Mail, Copy, Check, Ship, Package, Info } from 'lucide-react';
 import { Language, Tab } from '../types';
 import { COMPANY } from '../constants';
+import { countClick } from '../analytics';
 import { LOCALES } from '../locale';
 import Link from './Link';
 import { isLotId, lotById, LOTS_TEXT } from '../lots';
@@ -108,17 +109,20 @@ export default function LeadForm({ lang, navigate }: Props) {
   const sendWhatsapp = () => {
     if (!ready()) return;
     window.open(`${COMPANY.contact.whatsappLink}?text=${encodeURIComponent(message())}`, '_blank', 'noopener,noreferrer');
+    countClick('formulario');
     setSent('whatsapp');
   };
   const sendEmail = () => {
     if (!ready()) return;
     window.location.href = `mailto:${COMPANY.contact.email}?subject=${encodeURIComponent(leadSubject(v))}&body=${encodeURIComponent(message())}`;
+    countClick('formulario');
     setSent('email');
   };
   const copy = async () => {
     if (!ready()) return;
     try {
       await navigator.clipboard.writeText(message());
+      countClick('formulario');
       setCopied(true);
     } catch {
       setCopied(false);

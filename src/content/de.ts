@@ -922,6 +922,7 @@ export const de: SiteContent = {
         title: '9. Cookies',
         paragraphs: [
           'Die Website verwendet nur die Cookies, die nötig sind, um Ihre Sitzung nach der Anmeldung aufrechtzuerhalten. Wir verwenden keine Werbe-Cookies.',
+          'Besuche und Klicks auf die Kontaktschaltflächen zählen wir mit Vercel Web Analytics. Der Dienst setzt keine Cookies und zeigt uns nur Gesamtzahlen, nicht, wer die einzelnen Besucher sind.',
         ],
       },
       {

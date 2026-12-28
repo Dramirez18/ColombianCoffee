@@ -922,6 +922,7 @@ export const nl: SiteContent = {
         title: '9. Cookies',
         paragraphs: [
           'De website gebruikt alleen de cookies die nodig zijn om uw sessie open te houden wanneer u inlogt. Wij gebruiken geen advertentiecookies.',
+          'Wij tellen bezoeken en klikken op de contactknoppen met Vercel Web Analytics, dat geen cookies plaatst en ons totalen laat zien, niet wie elke bezoeker is.',
         ],
       },
       {

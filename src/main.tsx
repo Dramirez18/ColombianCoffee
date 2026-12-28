@@ -1,15 +1,13 @@
 import { StrictMode } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
-import { inject } from '@vercel/analytics';
 import './index.css';
 import App from './App';
 import { parsePath, pathFor } from './router';
-import { installWhatsappSource } from './whatsappSource';
+import { startAnalytics } from './analytics';
+import { installContactLinks } from './contactLinks';
 
-// Vercel Web Analytics: sin cookies, solo en el navegador (no toca el pre-render). Mide visitas y referentes.
-inject();
-// Etiqueta «[web: /ruta]» en los mensajes de WhatsApp para saber qué página trae cada contacto.
-installWhatsappSource();
+startAnalytics();
+installContactLinks();
 
 const container = document.getElementById('root')!;
 const path = window.location.pathname;

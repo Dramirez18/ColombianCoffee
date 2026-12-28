@@ -922,6 +922,7 @@ export const sv: SiteContent = {
         title: '9. Cookies',
         paragraphs: [
           'Webbplatsen använder endast de cookies som behövs för att hålla din session öppen när du loggar in. Vi använder inga reklamcookies.',
+          'Vi räknar besök och klick på kontaktknapparna med Vercel Web Analytics, som inte använder cookies och visar oss totalsummor, inte vem varje besökare är.',
         ],
       },
       {
