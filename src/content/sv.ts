@@ -7,34 +7,34 @@ export const sv: SiteContent = {
   meta: {
     reviews: REVIEWS_TEXT.sv.meta,
     home: {
-      title: 'Entre Cafés Colombianos | Colombiansk exportör av råkaffe — Excelso EP, SCA 84+',
+      title: 'Exportör av colombianskt kaffe | Entre Cafés Colombianos',
       description:
-        'Exportör av colombianskt råkaffe och rostat kaffe i Bogotá. Excelso EP screen 14+, SCA 84+ cuppat av Q-Grader, helt tvättat, från Huila. Prover med DHL, pallar och 20\'-containrar FOB Cartagena (Atlantrutter) eller Buenaventura (Stillahavsrutter) / CIF. Engelska och spanska.',
+        'Råkaffe och rostat kaffe från Huila, direkt från en registrerad exportör i Bogotá: prover, partier från 10 kg till din dörr och 20\'-containrar.',
     },
     green: {
-      title: 'Colombianskt råkaffe — Excelso EP, screen 14+, SCA 84+ | Entre Cafés Colombianos',
+      title: 'Colombianskt råkaffe i parti: köp gröna bönor från 10 kg',
       description:
-        'Specifikationer för vårt colombianska råkaffe: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, helt tvättat, 10–12 % fukthalt, 750–800 g/L, 70 kg-säckar med GrainPro-innerpåse. Region: Huila.',
+        'Tvättad arabica från Huila, SCA 84+, Excelso EP screen 14+. Först prover, sedan 10–60 kg med kurir eller 20\'-containrar. Direkt från exportören.',
     },
     products: {
-      title: 'Produkter — colombianskt råkaffe och rostat kaffe | Entre Cafés Colombianos',
+      title: 'Colombianskt kaffe i parti: råkaffe och rostade bönor',
       description:
-        'Råkaffe av specialkvalitet (SCA 84+), råkaffe av kommersiell kvalitet för blandningar, mellanrostade hela bönor, private label. Prover från 250 g, flygpartier upp till 60 kg, containrar från 10 t.',
+        'Råkaffe av specialkvalitet (SCA 84+), råkaffe för blandningar, rostade hela bönor och private label. Prover från 250 g, partier från 10 kg, containrar.',
     },
     export: {
-      title: 'Export och logistik — prover, pallar, containrar, Incoterms, EUDR | Entre Cafés Colombianos',
+      title: 'Importera kaffe från Colombia: frakt, dokument och EUDR',
       description:
-        'Så skickar vi colombianskt kaffe: DHL Express för prover och partier upp till 60 kg, pallar med flygfrakt, 20\'-containrar (275 × 70 kg) FOB Cartagena (Atlanten) eller Buenaventura (Stilla havet), eller CIF. Dokument, kvalitetskontroll av FNC/Almacafé, EU-tullar och EUDR-spårbarhet förklarade.',
+        'Så reser ditt kaffe: små partier med kurir till dörren, flygpallar och 20\'-containrar FOB eller CIF. Dokument, kvalitetskontroll, EU-tullar och EUDR.',
     },
     shipping: {
-      title: 'Fraktkalkylator — colombianskt kaffe levererat med DHL Express | Entre Cafés Colombianos',
+      title: 'Priskalkylator: colombianskt kaffe levererat till dörren',
       description:
-        'Beräkna det levererade priset för colombianskt råkaffe (10–60 kg) eller rostat kaffe (10–50 kg) med DHL Express till USA, Spanien, Tyskland, Frankrike, Nederländerna, Belgien, Sverige, Polen, Förenade Arabemiraten, Saudiarabien, Kuwait, Qatar, Bahrain eller Oman: kaffe, förpackning och frakt i en totalsumma i USD. Även 20\'-containrar med råkaffe, FOB Cartagena.',
+        'Välj land, kaffe och antal kilo och se totalpriset i USD, med kaffe, förpackning och frakt. Från 10 kg till 14 länder, eller en 20\'-container FOB.',
     },
     profiles: {
-      title: 'Smakprofiler — colombianskt råkaffe: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
+      title: 'Smakprofiler för colombianskt råkaffe, med cuppingpoäng',
       description:
-        'Smakprofiler för det colombianska råkaffe vi erbjuder: Huila (Acevedo) 86+, Selecto 84+ från Huila, Tolima Castillo 84,75 och ett parti från Nariño på 84,5. Smaknoter, cuppingpoäng, ursprung och process.',
+        'Jämför våra colombianska råkaffesorter: smaknoter, ursprung, process och cuppingpoäng för varje parti som redan har ett cuppingprotokoll.',
     },
     privacy: {
       title: 'Policy för skydd av personuppgifter | Entre Cafés Colombianos',
@@ -42,19 +42,19 @@ export const sv: SiteContent = {
         'Hur Entre Cafés Colombianos samlar in, använder och skyddar personuppgifter enligt colombiansk lag 1581 från 2012: ändamål, tjänsteleverantörer, dina rättigheter och hur du utövar dem.',
     },
     faq: {
-      title: 'Vanliga frågor — köpa råkaffe från Colombia | Entre Cafés Colombianos',
+      title: 'Köpa råkaffe från Colombia: minsta order, prover och pris',
       description:
-        'Minsta order, provpolicy, prissättning mot NY ”C” plus differential, Incoterms, transittider, dokument, krav på sundhetscertifikat och EUDR, rostning och private label. Svar från en colombiansk kaffeexportör.',
+        'Minsta order, prover, prissättning, Incoterms, transittider, dokument, EU-tullar, EUDR, betalning och private label: svar från exportören.',
     },
     about: {
-      title: 'Om oss — colombiansk kaffeexportör i Bogotá | Entre Cafés Colombianos',
+      title: 'Om oss: colombiansk kaffeexportör i Bogotá',
       description:
-        'Entre Cafés Colombianos är en registrerad colombiansk kaffeexportör med bas i Bogotá, grundad 2026. Vi köper från odlarfamiljer och kvalitetsinriktade leverantörer i Huila, Cauca, Valle del Cauca, Nariño och Quindío och exporterar till Europa, Mellanöstern, Afrika och Amerika.',
+        'Registrerad exportör i Bogotá, driven av grundaren David Ramírez. Råkaffe och rostat kaffe från Huila. Skickat till Sverige, Emiraten och Nederländerna.',
     },
     contact: {
-      title: 'Kontakt — beställ prover eller en offert | Entre Cafés Colombianos',
+      title: 'Kontakt: prover och offerter på colombianskt kaffe',
       description:
-        'Prata med David Ramírez, exportchef på Entre Cafés Colombianos, Bogotá. WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Engelska och spanska. Svar inom 24 timmar på arbetsdagar.',
+        'WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Ange land, kaffe och mängd; grundaren David Ramírez svarar på engelska eller spanska.',
     },
   },
 
@@ -289,7 +289,7 @@ export const sv: SiteContent = {
       },
     },
     eyebrow: 'Grossistkatalog',
-    title: 'Produkter',
+    title: 'Colombianskt råkaffe och rostat kaffe',
     lead:
       'Råkaffe är vår kärnverksamhet; rostat kaffe i hela bönor levereras till distributörer, för private label och till den colombianska marknaden. Kurirpartier har en direkt uppskattning av levererat pris; containrar prissätts på begäran efter ursprungsparti, volym och Incoterm.',
     items: [

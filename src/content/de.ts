@@ -7,34 +7,34 @@ export const de: SiteContent = {
   meta: {
     reviews: REVIEWS_TEXT.de.meta,
     home: {
-      title: 'Entre Cafés Colombianos | Exporteur von kolumbianischem Rohkaffee – Excelso EP, SCA 84+',
+      title: 'Kaffee-Exporteur aus Kolumbien | Entre Cafés Colombianos',
       description:
-        'Exporteur von kolumbianischem Roh- und Röstkaffee in Bogotá. Excelso EP, Siebgröße 14+, SCA 84+, von einem Q-Grader bewertet, vollständig gewaschen, aus Huila. Muster per DHL, Paletten und 20\'-Container FOB Cartagena (Atlantikrouten) oder Buenaventura (Pazifikrouten) / CIF. Englisch und Spanisch.',
+        'Roh- und Röstkaffee aus Huila, direkt vom registrierten Exporteur in Bogotá: Muster, Partien ab 10 kg bis vor Ihre Tür, 20\'-Container FOB oder CIF.',
     },
     green: {
-      title: 'Kolumbianischer Rohkaffee – Excelso EP, Siebgröße 14+, SCA 84+ | Entre Cafés Colombianos',
+      title: 'Rohkaffee aus Kolumbien kaufen: Arabica ab 10 kg',
       description:
-        'Spezifikationen unseres kolumbianischen Rohkaffees: Excelso European Preparation, Siebgröße 14+, Castillo/Colombia/Caturra, vollständig gewaschen, 10–12 % Feuchtigkeit, 750–800 g/L, 70-kg-Säcke mit GrainPro-Innensack. Region: Huila.',
+        'Gewaschener Arabica aus Huila, SCA 84+, Excelso EP, Siebgröße 14+. Erst Muster, dann 10–60 kg per Kurier oder 20\'-Container. Direkt vom Exporteur.',
     },
     products: {
-      title: 'Produkte – Kolumbianischer Rohkaffee und Röstkaffee | Entre Cafés Colombianos',
+      title: 'Kolumbianischer Kaffee im Großhandel: Roh- und Röstkaffee',
       description:
-        'Spezialitäten-Rohkaffee (SCA 84+), Rohkaffee in Handelsqualität für Blends, Röstkaffee in mittlerer Röstung als ganze Bohne, Private Label. Muster ab 250 g, Luftfrachtpartien bis 60 kg, Container ab 10 t.',
+        'Spezialitäten-Rohkaffee (SCA 84+), Rohkaffee für Blends, Röstkaffee als ganze Bohne, Private Label. Muster ab 250 g, Partien ab 10 kg, Container.',
     },
     export: {
-      title: 'Export & Logistik – Muster, Paletten, Container, Incoterms, EUDR | Entre Cafés Colombianos',
+      title: 'Kaffee aus Kolumbien importieren: Versand, Dokumente, EUDR',
       description:
-        'So versenden wir kolumbianischen Kaffee: DHL Express für Muster und Partien bis 60 kg, Luftfrachtpaletten, 20\'-Container (275 × 70 kg) FOB Cartagena (Atlantik) oder Buenaventura (Pazifik) oder CIF. Dokumente, Qualitätskontrolle durch FNC/Almacafé, EU-Zölle und EUDR-Rückverfolgbarkeit erklärt.',
+        'So reist Ihr Kaffee: kleine Partien per Kurier bis vor Ihre Tür, Luftfrachtpaletten und 20\'-Container FOB oder CIF. Dokumente, EU-Zölle und EUDR.',
     },
     shipping: {
-      title: 'Versandrechner – Kolumbianischer Kaffee per DHL Express geliefert | Entre Cafés Colombianos',
+      title: 'Preisrechner: kolumbianischer Kaffee bis vor Ihre Tür',
       description:
-        'Ermitteln Sie den voraussichtlichen Lieferpreis für kolumbianischen Rohkaffee (10–60 kg) oder Röstkaffee (10–50 kg) per DHL Express in die USA, nach Spanien, Deutschland, Frankreich, in die Niederlande, nach Belgien, Schweden, Polen, in die VAE, nach Saudi-Arabien, Kuwait, Katar, Bahrain oder Oman: Kaffee, Verpackung und Fracht in einer Gesamtsumme in USD. Außerdem 20\'-Container mit Rohkaffee, FOB Cartagena.',
+        'Land, Kaffee und Menge wählen und den Gesamtpreis in USD sehen, mit Verpackung und Fracht. Ab 10 kg in 14 Länder oder ein 20\'-Container FOB.',
     },
     profiles: {
-      title: 'Geschmacksprofile – Kolumbianischer Rohkaffee: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
+      title: 'Geschmacksprofile unserer kolumbianischen Rohkaffees',
       description:
-        'Geschmacksprofile der kolumbianischen Rohkaffees, die wir anbieten: Huila (Acevedo) 86+, Selecto 84+ aus Huila, Tolima Castillo 84,75 und eine Partie aus Nariño mit 84,5. Aromanoten, Cupping-Scores, Herkunft und Aufbereitung.',
+        'Vergleichen Sie unsere kolumbianischen Rohkaffees: Aromanoten, Herkunft, Aufbereitung und der Cupping-Score jeder Partie, die schon bewertet ist.',
     },
     privacy: {
       title: 'Richtlinie zum Schutz personenbezogener Daten | Entre Cafés Colombianos',
@@ -42,19 +42,19 @@ export const de: SiteContent = {
         'Wie Entre Cafés Colombianos personenbezogene Daten nach dem kolumbianischen Gesetz 1581 von 2012 erhebt, verwendet und schützt: Zwecke, Dienstleister, Ihre Rechte und wie Sie sie ausüben.',
     },
     faq: {
-      title: 'Häufige Fragen – Rohkaffee aus Kolumbien kaufen | Entre Cafés Colombianos',
+      title: 'Rohkaffee aus Kolumbien: Mindestmenge, Muster und Preise',
       description:
-        'Mindestbestellmenge, Musterregelung, Preisbildung auf Basis des New Yorker „C“-Kontrakts plus Differenzial, Incoterms, Transitzeiten, Dokumente, Anforderungen an Pflanzengesundheit und EUDR, Röstung und Private Label. Antworten eines kolumbianischen Kaffeeexporteurs.',
+        'Mindestbestellmenge, Muster, Preisbildung, Incoterms, Transitzeiten, Dokumente, EU-Zölle, EUDR, Zahlung und Private Label: Antworten vom Exporteur.',
     },
     about: {
-      title: 'Über uns – Kolumbianischer Kaffeeexporteur in Bogotá | Entre Cafés Colombianos',
+      title: 'Über uns: kolumbianischer Kaffeeexporteur in Bogotá',
       description:
-        'Entre Cafés Colombianos ist ein registrierter kolumbianischer Kaffeeexporteur mit Sitz in Bogotá, gegründet 2026. Wir beziehen unseren Kaffee von Kaffeebauernfamilien und qualitätsorientierten Lieferanten in Huila, Cauca, Valle del Cauca, Nariño und Quindío und exportieren nach Europa, in den Nahen Osten, nach Afrika und auf den amerikanischen Kontinent.',
+        'Registrierter Exporteur in Bogotá, geführt vom Gründer David Ramírez. Roh- und Röstkaffee aus Huila. Versand nach Schweden, in die VAE und die Niederlande.',
     },
     contact: {
-      title: 'Kontakt – Muster oder Angebot anfordern | Entre Cafés Colombianos',
+      title: 'Kontakt: Muster und Angebote für kolumbianischen Kaffee',
       description:
-        'Sprechen Sie mit David Ramírez, Exportleiter von Entre Cafés Colombianos, Bogotá. WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Englisch und Spanisch. Antwort innerhalb von 24 Stunden an Werktagen.',
+        'WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Nennen Sie Land, Kaffee und Menge. David Ramírez antwortet auf Englisch oder Spanisch.',
     },
   },
 
@@ -289,7 +289,7 @@ export const de: SiteContent = {
       },
     },
     eyebrow: 'Großhandelskatalog',
-    title: 'Produkte',
+    title: 'Kolumbianischer Rohkaffee und Röstkaffee',
     lead:
       'Rohkaffee ist unser Kerngeschäft; Röstkaffee als ganze Bohne liefern wir für Distributoren, Private Label und den kolumbianischen Markt. Für Kurierpartien gibt es eine sofortige Schätzung des Lieferpreises; Container werden auf Anfrage nach Herkunftspartie, Menge und Incoterm kalkuliert.',
     items: [

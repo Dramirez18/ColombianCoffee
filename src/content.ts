@@ -371,34 +371,34 @@ const en: SiteContent = {
   meta: {
     reviews: REVIEWS_TEXT.en.meta,
     home: {
-      title: 'Entre Cafés Colombianos | Colombian Green Coffee Exporter — Excelso EP, SCA 84+',
+      title: 'Colombian Coffee Exporter, from 10 kg | Entre Cafés Colombianos',
       description:
-        'Colombian green and roasted coffee exporter in Bogotá. Excelso EP screen 14+, SCA 84+ cupped by Q-Grader, fully washed, from Huila. Samples by DHL, pallets and 20\' containers FOB Cartagena (Atlantic routes) or Buenaventura (Pacific routes) / CIF. English & Spanish.',
+        'Green and roasted coffee from Huila, direct from a registered exporter in Bogotá: samples, lots from 10 kg to your door, 20\' containers FOB or CIF.',
     },
     green: {
-      title: 'Colombian Green Coffee — Excelso EP, Screen 14+, SCA 84+ | Entre Cafés Colombianos',
+      title: 'Colombian Arabica Green Coffee Beans, Wholesale from 10 kg',
       description:
-        'Specifications of our Colombian green coffee: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, fully washed, 10–12% moisture, 750–800 g/L, 70 kg bags with GrainPro liner. Region: Huila.',
+        'Washed Arabica from Huila, SCA 84+, Excelso EP screen 14+. Samples first, then 10–60 kg by courier or 20\' containers. Buy direct from the exporter.',
     },
     products: {
-      title: 'Products — Green & Roasted Colombian Coffee | Entre Cafés Colombianos',
+      title: 'Buy Colombian Coffee Wholesale: Green and Roasted Beans',
       description:
-        'Specialty green coffee (SCA 84+), commercial-grade green coffee for blends, medium-roast whole bean coffee, private label. Samples from 250 g, air lots up to 60 kg, containers from 10 t.',
+        'Specialty green (SCA 84+), commercial green for blends, roasted whole bean and private label. Samples from 250 g, lots from 10 kg, containers from 10 t.',
     },
     export: {
-      title: 'Export & Logistics — Samples, Pallets, Containers, Incoterms, EUDR | Entre Cafés Colombianos',
+      title: 'Importing Coffee from Colombia: Shipping, Documents, EUDR',
       description:
-        'How we ship Colombian coffee: DHL Express for samples and lots up to 60 kg, air cargo pallets, 20\' containers (275 × 70 kg) FOB Cartagena (Atlantic) or Buenaventura (Pacific), or CIF. Documents, FNC/Almacafé quality control, EU tariffs and EUDR traceability explained.',
+        'How your coffee travels: small lots by courier to your door, air pallets, 20\' containers FOB or CIF. Documents, quality control, EU duty and EUDR.',
     },
     shipping: {
-      title: 'Shipping Estimate — Colombian Coffee Delivered by DHL Express | Entre Cafés Colombianos',
+      title: 'Colombian Coffee Price Calculator: Delivered Total in USD',
       description:
-        'Estimate the delivered price of Colombian green coffee (10–60 kg) or roasted coffee (10–50 kg) by DHL Express to the US, Spain, Germany, France, the Netherlands, Belgium, Sweden, Poland, the UAE, Saudi Arabia, Kuwait, Qatar, Bahrain or Oman: coffee, packing and freight in one USD total. Also 20\' containers of green coffee, FOB Cartagena.',
+        'Pick your country, the coffee and the kilos: the total shows in USD, with coffee, packing and freight. From 10 kg to 14 countries, or a 20\' container.',
     },
     profiles: {
-      title: 'Cup Profiles — Colombian Green Coffee: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
+      title: 'Colombian Green Coffee Cup Profiles: Scores and Notes',
       description:
-        'Cup profiles of the Colombian green coffees we offer: Huila (Acevedo) 86+, Selecto 84+ from Huila, Tolima Castillo 84.75 and a Nariño lot at 84.5. Flavour notes, cupping scores, origin and process.',
+        'Compare the Colombian green coffees we offer: cup notes, origin, process and the cupping score of every lot that already has its sheet.',
     },
     privacy: {
       title: 'Personal Data Protection Policy | Entre Cafés Colombianos',
@@ -406,19 +406,19 @@ const en: SiteContent = {
         'How Entre Cafés Colombianos collects, uses and protects personal data under Colombian Law 1581 of 2012: purposes, service providers, your rights and how to exercise them.',
     },
     faq: {
-      title: 'FAQ — Buying Green Coffee from Colombia | Entre Cafés Colombianos',
+      title: 'Buying Green Coffee from Colombia: Minimums, Samples, Prices',
       description:
-        'Minimum order, sample policy, pricing against the NY "C" plus differential, Incoterms, transit times, documents, phytosanitary and EUDR requirements, roasting and private label. Answers from a Colombian coffee exporter.',
+        'Minimum order, samples, how prices are set, Incoterms, transit times, documents, EU duty, EUDR, payment and private label, answered by the exporter.',
     },
     about: {
-      title: 'About Us — Colombian Coffee Exporter in Bogotá | Entre Cafés Colombianos',
+      title: 'About Us: Registered Colombian Coffee Exporter in Bogotá',
       description:
-        'Entre Cafés Colombianos is a registered Colombian coffee exporter based in Bogotá, founded in 2026. We source from farming families and quality-focused suppliers in Huila, Cauca, Valle del Cauca, Nariño and Quindío and export to Europe, the Middle East, Africa and the Americas.',
+        'Registered exporter in Bogotá, run by its founder, David Ramírez. Green and roasted coffee from Huila. Shipped to Sweden, the UAE and the Netherlands.',
     },
     contact: {
-      title: 'Contact — Request Samples or a Quote | Entre Cafés Colombianos',
+      title: 'Contact: Colombian Coffee Samples and Quotes',
       description:
-        'Talk to David Ramírez, export manager at Entre Cafés Colombianos, Bogotá. WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. English and Spanish. Replies within 24 hours on business days.',
+        'WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Tell us country, coffee and quantity; David Ramírez, the founder, answers in English or Spanish.',
     },
   },
 
@@ -653,7 +653,7 @@ const en: SiteContent = {
       },
     },
     eyebrow: 'Wholesale catalogue',
-    title: 'Products',
+    title: 'Colombian coffee, green and roasted',
     lead:
       'Green coffee is our core business; roasted whole bean coffee is supplied for distributors, private label and the Colombian market. Courier lots have an instant delivered estimate; containers are priced on request by origin lot, volume and Incoterm.',
     items: [
@@ -1440,34 +1440,34 @@ const es: SiteContent = {
   meta: {
     reviews: REVIEWS_TEXT.es.meta,
     home: {
-      title: 'Exportador de café verde colombiano: muestras, lotes y contenedores | Entre Cafés Colombianos',
+      title: 'Exportador de café verde y tostado | Entre Cafés Colombianos',
       description:
-        'Compre café verde y tostado de Colombia directo al exportador: Excelso EP SCA 84+, lotes de especialidad del Huila, muestras por DHL, lotes de 10–60 kg y contenedores FOB Cartagena o Buenaventura. Respuesta en 24 horas.',
+        'Café verde y tostado del Huila, directo de un exportador registrado en Bogotá: muestras, lotes desde 10 kg hasta su puerta y contenedores FOB o CIF.',
     },
     green: {
-      title: 'Café verde colombiano — Excelso EP, malla 14+, SCA 84+ | Entre Cafés Colombianos',
+      title: 'Café verde colombiano Excelso, al por mayor desde 10 kg',
       description:
-        'Especificaciones de nuestro café verde: Excelso preparación europea, malla 14+, Castillo/Colombia/Caturra, lavado, humedad 10–12 %, 750–800 g/L, sacos de 70 kg con GrainPro. Región: Huila.',
+        'Arábica lavado del Huila, SCA 84+, Excelso EP malla 14+. Primero muestras; después, de 10 a 60 kg por courier o contenedores. Directo del exportador.',
     },
     products: {
-      title: 'Café colombiano al por mayor: verde, tostado y marca propia | Entre Cafés Colombianos',
+      title: 'Café colombiano al por mayor: verde, tostado y marca propia',
       description:
-        'Café verde de especialidad (SCA 84+), café verde comercial para mezclas, café tostado en grano, marca propia. Muestras desde 250 g, lotes aéreos hasta 60 kg, contenedores desde 10 t.',
+        'Verde de especialidad (SCA 84+), verde comercial para mezclas, tostado en grano y marca propia. Muestras desde 250 g y lotes desde 10 kg.',
     },
     export: {
-      title: 'Exportación y logística — Muestras, pallets, contenedores, Incoterms, EUDR | Entre Cafés Colombianos',
+      title: 'Importar café de Colombia: envío, documentos y EUDR',
       description:
-        'Cómo despachamos café colombiano: DHL Express para muestras y lotes hasta 60 kg, pallets por carga aérea, contenedores de 20\' (275 × 70 kg) FOB Cartagena (Atlántico) o Buenaventura (Pacífico), o CIF. Documentos, control de calidad FNC/Almacafé, aranceles UE y trazabilidad EUDR.',
+        'Cómo viaja su café: lotes pequeños por courier a su puerta, pallets aéreos y contenedores FOB o CIF. Documentos, calidad, aranceles de la UE y EUDR.',
     },
     shipping: {
-      title: 'Cotizador de envío — Café colombiano entregado por DHL Express | Entre Cafés Colombianos',
+      title: 'Cotizador: precio del café colombiano hasta su puerta',
       description:
-        'Calcule el precio puesto en destino de café colombiano verde (10–60 kg) o tostado (10–50 kg) por DHL Express a Estados Unidos, España, Alemania, Francia, Países Bajos, Bélgica, Suecia, Polonia, Emiratos, Arabia Saudita, Kuwait, Catar, Baréin u Omán: café, empaque y flete en un solo total en USD. También contenedores de 20\' de café verde, FOB Cartagena.',
+        'Elija país, café y kilos y vea el total en USD, con café, empaque y flete. Desde 10 kg a 14 países, o un contenedor de 20\' de café verde FOB Cartagena.',
     },
     profiles: {
-      title: 'Perfiles de taza — Café verde colombiano: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
+      title: 'Perfiles de taza de café verde colombiano: puntaje y notas',
       description:
-        'Perfiles de taza de los cafés verdes colombianos que ofrecemos: Huila (Acevedo) 86+, Selecto 84+ de Huila, Tolima Castillo 84,75 y un lote de Nariño de 84,5. Notas en taza, puntaje de cata, origen y proceso.',
+        'Compare los cafés verdes colombianos que ofrecemos: notas de taza, origen, proceso y puntaje de cada lote que ya tiene su ficha de cata.',
     },
     privacy: {
       title: 'Política de tratamiento de datos personales | Entre Cafés Colombianos',
@@ -1475,19 +1475,19 @@ const es: SiteContent = {
         'Cómo Entre Cafés Colombianos recoge, usa y protege los datos personales conforme a la Ley 1581 de 2012: finalidades, encargados, sus derechos y cómo ejercerlos.',
     },
     faq: {
-      title: 'Preguntas frecuentes — Comprar café verde de Colombia | Entre Cafés Colombianos',
+      title: 'Comprar café verde de Colombia: mínimos, muestras y precios',
       description:
-        'Pedido mínimo, muestras, precio sobre la bolsa de Nueva York más diferencial, Incoterms, tiempos de tránsito, documentos, fitosanitario y EUDR, tostión y marca propia. Respuestas de un exportador de café colombiano.',
+        'Pedido mínimo, muestras, cómo se fija el precio, Incoterms, tiempos de tránsito, documentos, aranceles de la UE, EUDR, pago y marca propia.',
     },
     about: {
-      title: 'Exportador directo de café colombiano en Bogotá — quiénes somos | Entre Cafés Colombianos',
+      title: 'Exportadores de café colombiano en Bogotá: quiénes somos',
       description:
-        'Exportador de café registrado en Bogotá: café verde y tostado de Huila, Cauca, Valle del Cauca, Nariño y Quindío para importadores, tostadores y marcas en Europa, Medio Oriente, Asia y América. Cotización en 24 horas.',
+        'Exportador registrado en Bogotá, dirigido por su fundador, David Ramírez. Café verde y tostado del Huila. Despachos a Suecia, Emiratos y Países Bajos.',
     },
     contact: {
-      title: 'Contacto — Solicite muestras o cotización | Entre Cafés Colombianos',
+      title: 'Contacto: muestras y cotización de café colombiano',
       description:
-        'Hable con David Ramírez, gerente de exportaciones de Entre Cafés Colombianos, Bogotá. WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Español e inglés. Respuesta en 24 horas hábiles.',
+        'WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Cuéntenos país, café y cantidad; le responde David Ramírez, el fundador, en español o inglés.',
     },
   },
 
@@ -1722,7 +1722,7 @@ const es: SiteContent = {
       },
     },
     eyebrow: 'Catálogo mayorista',
-    title: 'Productos',
+    title: 'Café colombiano, verde y tostado',
     lead:
       'El café verde es nuestro negocio principal; el tostado en grano lo suministramos a distribuidores, marca propia y el mercado colombiano. Los lotes courier tienen un estimado instantáneo puesto en destino; los contenedores se cotizan bajo solicitud según lote de origen, volumen e Incoterm.',
     items: [

@@ -170,10 +170,12 @@ export function head(tab: PublicTab, lang: Language): string {
   const graph: unknown[] = [
     organization(lang),
     {
+      // Google takes the site name shown above each result from here; without it, it shows the bare domain.
       '@type': 'WebSite',
       '@id': `${SITE_URL}/#website`,
-      url: SITE_URL,
+      url: `${SITE_URL}/`,
       name: COMPANY.name,
+      alternateName: ['Entre Cafes Colombianos', 'entrecafescolombianos.coffee'],
       publisher: { '@id': `${SITE_URL}/#organization` },
       inLanguage: PRERENDER_LANGS,
     },

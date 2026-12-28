@@ -7,34 +7,34 @@ export const fr: SiteContent = {
   meta: {
     reviews: REVIEWS_TEXT.fr.meta,
     home: {
-      title: 'Entre Cafés Colombianos | Exportateur de café vert colombien — Excelso EP, SCA 84+',
+      title: 'Exportateur de café colombien | Entre Cafés Colombianos',
       description:
-        'Exportateur de café vert et torréfié colombien basé à Bogotá. Excelso EP crible 14+, SCA 84+ évalué par un Q-Grader, entièrement lavé, du Huila. Échantillons par DHL, palettes et conteneurs 20\' FOB Cartagena (routes atlantiques) ou Buenaventura (routes pacifiques) / CIF. Service en anglais et en espagnol.',
+        'Café vert et torréfié du Huila, en direct d’un exportateur enregistré à Bogotá : échantillons, lots dès 10 kg jusqu’à votre porte, conteneurs.',
     },
     green: {
-      title: 'Café vert colombien — Excelso EP, crible 14+, SCA 84+ | Entre Cafés Colombianos',
+      title: 'Acheter du café vert de Colombie en gros, dès 10 kg',
       description:
-        'Spécifications de notre café vert colombien : Excelso préparation européenne, crible 14+, Castillo/Colombia/Caturra, entièrement lavé, humidité 10–12 %, 750–800 g/L, sacs de 70 kg avec sac intérieur GrainPro. Région : Huila.',
+        'Arabica lavé du Huila, SCA 84+, Excelso EP crible 14+. D’abord des échantillons, puis 10 à 60 kg par coursier ou des conteneurs 20\'. Direct exportateur.',
     },
     products: {
-      title: 'Produits — café colombien vert et torréfié | Entre Cafés Colombianos',
+      title: 'Café colombien en gros : vert, torréfié et marque blanche',
       description:
-        'Café vert de spécialité (SCA 84+), café vert de qualité commerciale pour assemblages, café torréfié moyen en grains, marque blanche. Échantillons dès 250 g, lots aériens jusqu’à 60 kg, conteneurs dès 10 t.',
+        'Café vert de spécialité (SCA 84+), vert pour assemblages, torréfié en grains et marque blanche. Échantillons dès 250 g, lots dès 10 kg, conteneurs.',
     },
     export: {
-      title: 'Export et logistique — échantillons, palettes, conteneurs, Incoterms, EUDR | Entre Cafés Colombianos',
+      title: 'Importer du café de Colombie : transport, documents, EUDR',
       description:
-        'Comment nous expédions le café colombien : DHL Express pour les échantillons et les lots jusqu’à 60 kg, palettes en fret aérien, conteneurs 20\' (275 × 70 kg) FOB Cartagena (Atlantique) ou Buenaventura (Pacifique), ou CIF. Documents, contrôle qualité FNC/Almacafé, droits de douane de l’UE et traçabilité EUDR expliqués.',
+        'Comment voyage votre café : petits lots par coursier jusqu’à votre porte, palettes aériennes et conteneurs 20\' FOB ou CIF. Documents, douane UE et EUDR.',
     },
     shipping: {
-      title: 'Devis d’expédition — café colombien livré par DHL Express | Entre Cafés Colombianos',
+      title: 'Calculateur : prix du café colombien livré chez vous',
       description:
-        'Estimez le prix livré du café vert colombien (10–60 kg) ou du café torréfié (10–50 kg) par DHL Express vers les États-Unis, l’Espagne, l’Allemagne, la France, les Pays-Bas, la Belgique, la Suède, la Pologne, les Émirats arabes unis, l’Arabie saoudite, le Koweït, le Qatar, Bahreïn ou Oman : café, emballage et fret en un seul total en USD. Également des conteneurs 20\' de café vert, FOB Cartagena.',
+        'Choisissez le pays, le café et les kilos : le total s’affiche en USD, avec café, emballage et fret. Dès 10 kg vers 14 pays, ou un conteneur 20\' FOB.',
     },
     profiles: {
-      title: 'Profils en tasse — café vert colombien : Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
+      title: 'Profils en tasse de nos cafés verts de Colombie',
       description:
-        'Profils en tasse des cafés verts colombiens que nous proposons : Huila (Acevedo) 86+, Selecto 84+ du Huila, Tolima Castillo 84,75 et un lot du Nariño à 84,5. Notes aromatiques, scores de dégustation, origine et procédé.',
+        'Comparez nos cafés verts de Colombie : notes en tasse, origine, procédé et score de dégustation de chaque lot qui a déjà sa fiche.',
     },
     privacy: {
       title: 'Politique de protection des données personnelles | Entre Cafés Colombianos',
@@ -42,19 +42,19 @@ export const fr: SiteContent = {
         'Comment Entre Cafés Colombianos collecte, utilise et protège les données personnelles conformément à la loi colombienne 1581 de 2012 : finalités, prestataires de services, vos droits et comment les exercer.',
     },
     faq: {
-      title: 'FAQ — acheter du café vert de Colombie | Entre Cafés Colombianos',
+      title: 'Café vert de Colombie : minimum, échantillons et prix',
       description:
-        'Commande minimum, politique d’échantillons, prix fixé sur le contrat « C » de New York plus un différentiel, Incoterms, délais de transit, documents, exigences phytosanitaires et EUDR, torréfaction et marque blanche. Les réponses d’un exportateur de café colombien.',
+        'Commande minimum, échantillons, calcul du prix, Incoterms, délais de transit, documents, droits de douane UE, EUDR, paiement et marque blanche.',
     },
     about: {
-      title: 'À propos — exportateur de café colombien à Bogotá | Entre Cafés Colombianos',
+      title: 'À propos : exportateur de café colombien à Bogotá',
       description:
-        'Entre Cafés Colombianos est un exportateur de café colombien enregistré, basé à Bogotá et fondé en 2026. Nous nous approvisionnons auprès de familles de caféiculteurs et de fournisseurs axés sur la qualité dans le Huila, le Cauca, le Valle del Cauca, le Nariño et le Quindío, et exportons vers l’Europe, le Moyen-Orient, l’Afrique et les Amériques.',
+        'Exportateur enregistré à Bogotá, dirigé par son fondateur, David Ramírez. Café vert et torréfié du Huila. Expédié en Suède, aux Émirats et aux Pays-Bas.',
     },
     contact: {
-      title: 'Contact — demander des échantillons ou un devis | Entre Cafés Colombianos',
+      title: 'Contact : échantillons et devis pour du café colombien',
       description:
-        'Échangez avec David Ramírez, responsable export d’Entre Cafés Colombianos, Bogotá. WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Anglais et espagnol. Réponse sous 24 heures les jours ouvrés.',
+        'WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Indiquez pays, café et quantité ; David Ramírez, le fondateur, répond en anglais ou en espagnol.',
     },
   },
 
@@ -289,7 +289,7 @@ export const fr: SiteContent = {
       },
     },
     eyebrow: 'Catalogue de gros',
-    title: 'Produits',
+    title: 'Café colombien, vert et torréfié',
     lead:
       'Le café vert est notre cœur de métier ; le café torréfié en grains est fourni aux distributeurs, pour la marque blanche et pour le marché colombien. Les lots express disposent d’une estimation instantanée du prix livré ; les conteneurs sont cotés sur demande selon le lot d’origine, le volume et l’Incoterm.',
     items: [

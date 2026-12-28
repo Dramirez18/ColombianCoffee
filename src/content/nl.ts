@@ -7,34 +7,34 @@ export const nl: SiteContent = {
   meta: {
     reviews: REVIEWS_TEXT.nl.meta,
     home: {
-      title: 'Entre Cafés Colombianos | Exporteur van Colombiaanse groene koffie — Excelso EP, SCA 84+',
+      title: 'Exporteur van Colombiaanse koffie | Entre Cafés Colombianos',
       description:
-        'Exporteur van Colombiaanse groene en gebrande koffie in Bogotá. Excelso EP screen 14+, SCA 84+ gecupt door een Q-Grader, volledig gewassen, uit Huila. Monsters via DHL, pallets en 20\'-containers FOB Cartagena (Atlantische routes) of Buenaventura (Pacifische routes) / CIF. Engels en Spaans.',
+        'Groene en gebrande koffie uit Huila, direct van een geregistreerde exporteur in Bogotá: monsters, partijen vanaf 10 kg tot aan uw deur, containers.',
     },
     green: {
-      title: 'Colombiaanse groene koffie — Excelso EP, screen 14+, SCA 84+ | Entre Cafés Colombianos',
+      title: 'Groene koffiebonen uit Colombia kopen, vanaf 10 kg',
       description:
-        'Specificaties van onze Colombiaanse groene koffie: Excelso European Preparation, screen 14+, Castillo/Colombia/Caturra, volledig gewassen, 10–12% vocht, 750–800 g/L, zakken van 70 kg met GrainPro-binnenzak. Regio: Huila.',
+        'Gewassen arabica uit Huila, SCA 84+, Excelso EP screen 14+. Eerst monsters, daarna 10–60 kg per koerier of 20\'-containers. Direct van de exporteur.',
     },
     products: {
-      title: 'Producten — groene en gebrande Colombiaanse koffie | Entre Cafés Colombianos',
+      title: 'Groothandel Colombiaanse koffie: groene en gebrande bonen',
       description:
-        'Specialty groene koffie (SCA 84+), commerciële groene koffie voor blends, middelgebrande hele bonen, private label. Monsters vanaf 250 g, partijen per luchtvracht tot 60 kg, containers vanaf 10 t.',
+        'Specialty groen (SCA 84+), commercieel groen voor blends, gebrande hele bonen en private label. Monsters vanaf 250 g, partijen vanaf 10 kg, containers.',
     },
     export: {
-      title: 'Export en logistiek — monsters, pallets, containers, Incoterms, EUDR | Entre Cafés Colombianos',
+      title: 'Koffie importeren uit Colombia: transport, documenten, EUDR',
       description:
-        'Hoe wij Colombiaanse koffie verzenden: DHL Express voor monsters en partijen tot 60 kg, luchtvrachtpallets, 20\'-containers (275 × 70 kg) FOB Cartagena (Atlantisch) of Buenaventura (Pacifisch), of CIF. Documenten, kwaliteitscontrole door FNC/Almacafé, EU-invoerrechten en EUDR-traceerbaarheid uitgelegd.',
+        'Zo reist uw koffie: kleine partijen per koerier tot aan uw deur, luchtvrachtpallets en 20\'-containers FOB of CIF. Documenten, EU-invoerrechten en EUDR.',
     },
     shipping: {
-      title: 'Verzendcalculator — Colombiaanse koffie geleverd door DHL Express | Entre Cafés Colombianos',
+      title: 'Prijscalculator: Colombiaanse koffie tot aan uw deur',
       description:
-        'Krijg een raming van de geleverde prijs van Colombiaanse groene koffie (10–60 kg) of gebrande koffie (10–50 kg) per DHL Express naar de VS, Spanje, Duitsland, Frankrijk, Nederland, België, Zweden, Polen, de VAE, Saoedi-Arabië, Koeweit, Qatar, Bahrein of Oman: koffie, verpakking en vracht in één totaalbedrag in USD. Ook 20\'-containers groene koffie, FOB Cartagena.',
+        'Kies land, koffie en kilo’s en zie het totaal in USD, met koffie, verpakking en vracht. Vanaf 10 kg naar 14 landen, of een 20\'-container FOB Cartagena.',
     },
     profiles: {
-      title: 'Smaakprofielen — Colombiaanse groene koffie: Huila 86+, Selecto 84+, Tolima, Nariño | Entre Cafés Colombianos',
+      title: 'Smaakprofielen van Colombiaanse groene koffie, met scores',
       description:
-        'Smaakprofielen van de Colombiaanse groene koffies die wij aanbieden: Huila (Acevedo) 86+, Selecto 84+ uit Huila, Tolima Castillo 84,75 en een partij uit Nariño met 84,5. Smaaknoten, cuppingscores, herkomst en proces.',
+        'Vergelijk onze Colombiaanse groene koffies: smaaknoten, herkomst, proces en de cuppingscore van elke partij die al een cuppingformulier heeft.',
     },
     privacy: {
       title: 'Beleid voor de bescherming van persoonsgegevens | Entre Cafés Colombianos',
@@ -42,19 +42,19 @@ export const nl: SiteContent = {
         'Hoe Entre Cafés Colombianos persoonsgegevens verzamelt, gebruikt en beschermt volgens de Colombiaanse Wet 1581 van 2012: doeleinden, dienstverleners, uw rechten en hoe u die uitoefent.',
     },
     faq: {
-      title: 'Veelgestelde vragen — groene koffie kopen in Colombia | Entre Cafés Colombianos',
+      title: 'Groene koffie kopen in Colombia: minimum, monsters, prijs',
       description:
-        'Minimale bestelling, monsterbeleid, prijsvorming op basis van de NY "C" plus differentieel, Incoterms, transittijden, documenten, fytosanitaire en EUDR-eisen, branden en private label. Antwoorden van een Colombiaanse koffie-exporteur.',
+        'Minimale bestelling, monsters, prijsvorming, Incoterms, transittijden, documenten, EU-invoerrechten, EUDR, betaling en private label.',
     },
     about: {
-      title: 'Over ons — Colombiaanse koffie-exporteur in Bogotá | Entre Cafés Colombianos',
+      title: 'Over ons: Colombiaanse koffie-exporteur in Bogotá',
       description:
-        'Entre Cafés Colombianos is een geregistreerde Colombiaanse koffie-exporteur, gevestigd in Bogotá en opgericht in 2026. Wij kopen in bij boerenfamilies en kwaliteitsgerichte leveranciers in Huila, Cauca, Valle del Cauca, Nariño en Quindío en exporteren naar Europa, het Midden-Oosten, Afrika en het Amerikaanse continent.',
+        'Geregistreerde exporteur in Bogotá, geleid door oprichter David Ramírez. Groene en gebrande koffie uit Huila. Verzonden naar Zweden, de VAE en Nederland.',
     },
     contact: {
-      title: 'Contact — vraag monsters of een offerte aan | Entre Cafés Colombianos',
+      title: 'Contact: monsters en offertes voor Colombiaanse koffie',
       description:
-        'Neem contact op met David Ramírez, exportmanager van Entre Cafés Colombianos, Bogotá. WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Engels en Spaans. Antwoord binnen 24 uur op werkdagen.',
+        'WhatsApp +57 315 067 0591 · cafecolombiano889@proton.me. Noem land, koffie en hoeveelheid; oprichter David Ramírez antwoordt in het Engels of Spaans.',
     },
   },
 
@@ -289,7 +289,7 @@ export const nl: SiteContent = {
       },
     },
     eyebrow: 'Groothandelscatalogus',
-    title: 'Producten',
+    title: 'Colombiaanse koffie, groen en gebrand',
     lead:
       'Groene koffie is onze kernactiviteit; gebrande koffie in hele bonen leveren wij aan distributeurs, voor private label en op de Colombiaanse markt. Voor koerierspartijen is er een directe raming van de geleverde prijs; containers worden op aanvraag geprijsd per herkomstpartij, volume en Incoterm.',
     items: [

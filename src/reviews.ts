@@ -101,7 +101,7 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     ctaText: 'Tell us what you need and we will send price, samples and the shipping option for your country.',
     ctaButton: 'Request a quote',
     meta: {
-      title: 'Client Reviews — Importers and Roasters of Colombian Coffee | Entre Cafés Colombianos',
+      title: 'Client Reviews — Importers and Roasters of Colombian Coffee',
       description:
         'Real reviews from importers, roasters and brands who buy Colombian green and roasted coffee from Entre Cafés Colombianos, published with their permission.',
     },
@@ -119,7 +119,7 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     ctaText: 'Cuéntenos qué necesita y le enviamos precio, muestras y la opción de envío para su país.',
     ctaButton: 'Pedir cotización',
     meta: {
-      title: 'Reseñas de clientes — Importadores y tostadores de café colombiano | Entre Cafés Colombianos',
+      title: 'Reseñas de clientes — Importadores y tostadores de café colombiano',
       description:
         'Reseñas reales de importadores, tostadores y marcas que compran café colombiano verde y tostado a Entre Cafés Colombianos, publicadas con su permiso.',
     },
@@ -137,7 +137,7 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     ctaText: 'Vertel ons wat u nodig hebt en wij sturen prijs, monsters en de verzendoptie voor uw land.',
     ctaButton: 'Offerte aanvragen',
     meta: {
-      title: 'Klantervaringen — Importeurs en branders van Colombiaanse koffie | Entre Cafés Colombianos',
+      title: 'Klantervaringen — Importeurs en branders van Colombiaanse koffie',
       description:
         'Echte ervaringen van importeurs, branders en merken die Colombiaanse groene en gebrande koffie kopen bij Entre Cafés Colombianos, gepubliceerd met hun toestemming.',
     },
@@ -155,7 +155,7 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     ctaText: 'Sagen Sie uns, was Sie brauchen, und wir senden Ihnen Preis, Muster und die Versandoption für Ihr Land.',
     ctaButton: 'Angebot anfragen',
     meta: {
-      title: 'Kundenstimmen — Importeure und Röstereien von kolumbianischem Kaffee | Entre Cafés Colombianos',
+      title: 'Kundenstimmen — Importeure und Röstereien von kolumbianischem Kaffee',
       description:
         'Echte Bewertungen von Importeuren, Röstereien und Marken, die kolumbianischen Roh- und Röstkaffee bei Entre Cafés Colombianos kaufen, mit ihrer Erlaubnis veröffentlicht.',
     },
@@ -173,7 +173,7 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     ctaText: 'Dites-nous ce dont vous avez besoin et nous vous enverrons le prix, des échantillons et l’option d’expédition pour votre pays.',
     ctaButton: 'Demander un devis',
     meta: {
-      title: 'Avis clients — Importateurs et torréfacteurs de café colombien | Entre Cafés Colombianos',
+      title: 'Avis clients — Importateurs et torréfacteurs de café colombien',
       description:
         'Avis réels d’importateurs, de torréfacteurs et de marques qui achètent du café vert et torréfié colombien à Entre Cafés Colombianos, publiés avec leur autorisation.',
     },
@@ -191,7 +191,7 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     ctaText: 'Berätta vad du behöver så skickar vi pris, prover och fraktalternativet för ditt land.',
     ctaButton: 'Begär offert',
     meta: {
-      title: 'Kundomdömen — Importörer och rosterier av colombianskt kaffe | Entre Cafés Colombianos',
+      title: 'Kundomdömen — Importörer och rosterier av colombianskt kaffe',
       description:
         'Äkta omdömen från importörer, rosterier och varumärken som köper colombianskt råkaffe och rostat kaffe av Entre Cafés Colombianos, publicerade med deras tillstånd.',
     },
@@ -209,7 +209,7 @@ export const REVIEWS_TEXT: Record<Language, ReviewsText> = {
     ctaText: 'أخبرونا بما تحتاجون وسنرسل لكم السعر والعينات وخيار الشحن المناسب لبلدكم.',
     ctaButton: 'اطلبوا عرض سعر',
     meta: {
-      title: 'آراء العملاء — مستوردو ومحامص البن الكولومبي | Entre Cafés Colombianos',
+      title: 'آراء العملاء — مستوردو ومحامص البن الكولومبي',
       description:
         'آراء حقيقية من مستوردين ومحامص وعلامات تجارية تشتري البن الكولومبي الأخضر والمحمّص من Entre Cafés Colombianos، منشورة بإذنهم.',
     },

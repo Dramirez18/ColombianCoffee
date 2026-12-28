@@ -228,8 +228,6 @@ export interface LotsText {
   lotMeta: (name: string, score: string, process: string, fermentation: string, altitude: string, notes: string) => PageMeta;
 }
 
-const BRAND = 'Entre Cafés Colombianos';
-
 export const LOTS_TEXT: Record<Language, LotsText> = {
   en: {
     nav: 'Specialty lots',
@@ -252,11 +250,11 @@ export const LOTS_TEXT: Record<Language, LotsText> = {
     intro: (n, p, f, a, s, notes) => `${n} is a limited specialty lot from Huila, Colombia: ${lowerFirst(p, 'en')}, ${f}, grown at ${a} and cupped at SCA ${s}. In the cup: ${notes}.`,
     subtitle: (s) => `Colombian specialty coffee · Huila · SCA ${s}`,
     hubMeta: {
-      title: `Specialty Coffee Lots from Huila, Colombia — SCA 86+ to 87+ | ${BRAND}`,
+      title: `Specialty Coffee Lots from Huila, Colombia — SCA 86+ to 87+`,
       description: 'Nine limited specialty lots from Huila: Coconut Bourbon, Chiroso, Bourbon Ají, Pacamara and more, with long controlled fermentations and SCA 86+ to 87+. Roasted whole bean to order; samples available.',
     },
     lotMeta: (n, s, p, f, a, notes) => ({
-      title: `${n} — Colombian Specialty Coffee, SCA ${s}, Huila | ${BRAND}`,
+      title: `${n} — Colombian Specialty Coffee, SCA ${s}, Huila`,
       description: `${n} from Huila, Colombia: ${lowerFirst(p, 'en')}, ${f}, ${a}. Cup notes: ${notes}. Roasted whole bean to order; samples and courier lots.`,
     }),
   },
@@ -281,11 +279,11 @@ export const LOTS_TEXT: Record<Language, LotsText> = {
     intro: (n, p, f, a, s, notes) => `${n} es un lote de especialidad limitado del Huila, Colombia: ${lowerFirst(p, 'es')}, ${f}, cultivado a ${a} y catado en SCA ${s}. En taza: ${notes}.`,
     subtitle: (s) => `Café de especialidad colombiano · Huila · SCA ${s}`,
     hubMeta: {
-      title: `Lotes de café de especialidad del Huila, Colombia — SCA 86+ a 87+ | ${BRAND}`,
+      title: `Lotes de café de especialidad del Huila, Colombia — SCA 86+ a 87+`,
       description: 'Nueve lotes de especialidad del Huila: Coconut Bourbon, Chiroso, Bourbon Ají, Pacamara y más, con fermentaciones largas y SCA 86+ a 87+. Tostados en grano por encargo; hay muestras.',
     },
     lotMeta: (n, s, p, f, a, notes) => ({
-      title: `${n} — Café de especialidad colombiano, SCA ${s}, Huila | ${BRAND}`,
+      title: `${n} — Café de especialidad colombiano, SCA ${s}, Huila`,
       description: `${n} del Huila, Colombia: ${lowerFirst(p, 'es')}, ${f}, ${a}. Notas de taza: ${notes}. Tostado en grano por encargo; muestras y lotes courier.`,
     }),
   },
@@ -310,11 +308,11 @@ export const LOTS_TEXT: Record<Language, LotsText> = {
     intro: (n, p, f, a, s, notes) => `${n} is een beperkte specialty-partij uit Huila, Colombia: ${lowerFirst(p, 'nl')}, ${f}, geteeld op ${a} en gecupt op SCA ${s}. In de kop: ${notes}.`,
     subtitle: (s) => `Colombiaanse specialty koffie · Huila · SCA ${s}`,
     hubMeta: {
-      title: `Specialty koffiepartijen uit Huila, Colombia — SCA 86+ tot 87+ | ${BRAND}`,
+      title: `Specialty koffiepartijen uit Huila, Colombia — SCA 86+ tot 87+`,
       description: 'Negen beperkte specialty-partijen uit Huila: Coconut Bourbon, Chiroso, Bourbon Ají, Pacamara en meer, met lange gecontroleerde fermentaties en SCA 86+ tot 87+. Op bestelling gebrande hele bonen; monsters beschikbaar.',
     },
     lotMeta: (n, s, p, f, a, notes) => ({
-      title: `${n} — Colombiaanse specialty koffie, SCA ${s}, Huila | ${BRAND}`,
+      title: `${n} — Colombiaanse specialty koffie, SCA ${s}, Huila`,
       description: `${n} uit Huila, Colombia: ${lowerFirst(p, 'nl')}, ${f}, ${a}. Smaaknotities: ${notes}. Op bestelling gebrande hele bonen; monsters en koerierspartijen.`,
     }),
   },
@@ -339,11 +337,11 @@ export const LOTS_TEXT: Record<Language, LotsText> = {
     intro: (n, p, f, a, s, notes) => `${n} ist eine limitierte Spezialitäten-Partie aus Huila, Kolumbien: ${p}, ${f}, angebaut auf ${a} und mit SCA ${s} bewertet. In der Tasse: ${notes}.`,
     subtitle: (s) => `Kolumbianischer Spezialitätenkaffee · Huila · SCA ${s}`,
     hubMeta: {
-      title: `Spezialitätenkaffee-Partien aus Huila, Kolumbien — SCA 86+ bis 87+ | ${BRAND}`,
+      title: `Spezialitätenkaffee-Partien aus Huila, Kolumbien — SCA 86+ bis 87+`,
       description: 'Neun limitierte Spezialitäten-Partien aus Huila: Coconut Bourbon, Chiroso, Bourbon Ají, Pacamara und mehr, mit langen kontrollierten Fermentationen und SCA 86+ bis 87+. Auf Bestellung geröstete ganze Bohnen; Muster erhältlich.',
     },
     lotMeta: (n, s, p, f, a, notes) => ({
-      title: `${n} — Kolumbianischer Spezialitätenkaffee, SCA ${s}, Huila | ${BRAND}`,
+      title: `${n} — Kolumbianischer Spezialitätenkaffee, SCA ${s}, Huila`,
       description: `${n} aus Huila, Kolumbien: ${p}, ${f}, ${a}. Geschmacksnoten: ${notes}. Auf Bestellung geröstete ganze Bohnen; Muster und Kurierpartien.`,
     }),
   },
@@ -368,11 +366,11 @@ export const LOTS_TEXT: Record<Language, LotsText> = {
     intro: (n, p, f, a, s, notes) => `${n} est un lot de spécialité limité du Huila, en Colombie : ${lowerFirst(p, 'fr')}, ${f}, cultivé à ${a} et noté SCA ${s}. En tasse : ${notes}.`,
     subtitle: (s) => `Café de spécialité colombien · Huila · SCA ${s}`,
     hubMeta: {
-      title: `Lots de café de spécialité du Huila, Colombie — SCA 86+ à 87+ | ${BRAND}`,
+      title: `Lots de café de spécialité du Huila, Colombie — SCA 86+ à 87+`,
       description: 'Neuf lots de spécialité limités du Huila : Coconut Bourbon, Chiroso, Bourbon Ají, Pacamara et plus, aux fermentations longues et contrôlées, SCA 86+ à 87+. Torréfiés en grains à la commande ; échantillons disponibles.',
     },
     lotMeta: (n, s, p, f, a, notes) => ({
-      title: `${n} — Café de spécialité colombien, SCA ${s}, Huila | ${BRAND}`,
+      title: `${n} — Café de spécialité colombien, SCA ${s}, Huila`,
       description: `${n} du Huila, Colombie : ${lowerFirst(p, 'fr')}, ${f}, ${a}. Notes en tasse : ${notes}. Torréfié en grains à la commande ; échantillons et lots express.`,
     }),
   },
@@ -397,11 +395,11 @@ export const LOTS_TEXT: Record<Language, LotsText> = {
     intro: (n, p, f, a, s, notes) => `${n} är ett begränsat specialparti från Huila, Colombia: ${lowerFirst(p, 'sv')}, ${f}, odlat på ${a} och cuppat till SCA ${s}. I koppen: ${notes}.`,
     subtitle: (s) => `Colombianskt specialkaffe · Huila · SCA ${s}`,
     hubMeta: {
-      title: `Specialkaffepartier från Huila, Colombia — SCA 86+ till 87+ | ${BRAND}`,
+      title: `Specialkaffepartier från Huila, Colombia — SCA 86+ till 87+`,
       description: 'Nio begränsade specialpartier från Huila: Coconut Bourbon, Chiroso, Bourbon Ají, Pacamara med flera, med långa kontrollerade fermenteringar och SCA 86+ till 87+. Rostade hela bönor på beställning; prover finns.',
     },
     lotMeta: (n, s, p, f, a, notes) => ({
-      title: `${n} — Colombianskt specialkaffe, SCA ${s}, Huila | ${BRAND}`,
+      title: `${n} — Colombianskt specialkaffe, SCA ${s}, Huila`,
       description: `${n} från Huila, Colombia: ${lowerFirst(p, 'sv')}, ${f}, ${a}. Smaknoter: ${notes}. Rostade hela bönor på beställning; prover och kurirpartier.`,
     }),
   },
@@ -426,12 +424,12 @@ export const LOTS_TEXT: Record<Language, LotsText> = {
     intro: (n, p, f, a, s, notes) => `${n} محصول مختص محدود من هويلا في كولومبيا. المعالجة: ${p}، ${f}، على ارتفاع ${a}، والتقييم ${s} نقطة SCA. الإيحاءات: ${notes}.`,
     subtitle: (s) => `قهوة كولومبية مختصة · هويلا · SCA ${s}`,
     hubMeta: {
-      title: `محاصيل قهوة مختصة من هويلا، كولومبيا — تقييم SCA 86 فأكثر | ${BRAND}`,
+      title: `محاصيل قهوة مختصة من هويلا، كولومبيا — تقييم SCA 86 فأكثر`,
       description: 'تسعة محاصيل مختصة محدودة من هويلا: Coconut Bourbon وChiroso وBourbon Ají وPacamara وغيرها، بتخمير طويل ومضبوط وتقييم SCA 86 فأكثر. حبوب محمّصة حسب الطلب؛ العينات متوفرة.',
     },
     lotMeta: (n, s, p, f, a, notes) => ({
       // \u200E keeps the «+» of the score on its right side when the title is shown in a right-to-left line (search results).
-      title: `${n} — قهوة كولومبية مختصة، SCA ${s}\u200E، هويلا | ${BRAND}`,
+      title: `${n} — قهوة كولومبية مختصة، SCA ${s}\u200E، هويلا`,
       description: `${n} من هويلا، كولومبيا: ${p}، ${f}، ${a}. الإيحاءات: ${notes}. حبوب كاملة محمّصة حسب الطلب؛ عينات وشحنات سريعة.`,
     }),
   },
